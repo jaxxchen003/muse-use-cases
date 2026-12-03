@@ -5,7 +5,7 @@
 > Meta 个人 AI 智能体 **Muse** 的真实高价值玩法合集。
 > 收录标准：**收录 X / Reddit / Instagram / Facebook / Threads 上的真实用户分享**，优先收录结果明确、有数字、可复制的案例。
 
-📊 **收录案例：679** ｜ 🕐 **最后更新：2026-12-03** ｜ 🤖 每日 0 点自动更新 ｜ 🌐 **在线预览站（支持中英双语）：https://jaxxchen003.github.io/muse-use-cases/**
+📊 **收录案例：692** ｜ 🕐 **最后更新：2026-12-04** ｜ 🤖 每日 0 点自动更新 ｜ 🌐 **在线预览站（支持中英双语）：https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -49,12 +49,12 @@
 ## 📑 目录
 
 - [💰 省钱 · 账单 · 索赔](#-省钱--账单--索赔)（104）
-- [✈️ 出行 · 旅行](#️-出行--旅行)（71）
-- [🛒 购物](#-购物)（79）
-- [⚡ 效率 · 自动化](#-效率--自动化)（227）
-- [🎨 内容 · 创作](#-内容--创作)（51）
-- [🛠️ 开发 · 建站](#️-开发--建站)（85）
-- [💼 生意 · 维权](#-生意--维权)（62）
+- [✈️ 出行 · 旅行](#️-出行--旅行)（73）
+- [🛒 购物](#-购物)（82）
+- [⚡ 效率 · 自动化](#-效率--自动化)（231）
+- [🎨 内容 · 创作](#-内容--创作)（52）
+- [🛠️ 开发 · 建站](#️-开发--建站)（87）
+- [💼 生意 · 维权](#-生意--维权)（63）
 - [🤝 参与方式](#-参与方式)
 - [⚠️ 免责声明](#️-免责声明)
 
@@ -760,6 +760,24 @@
 </details>
 
 ## ✈️ 出行 · 旅行
+**🆕 今日新增（2026-12-04）—— 2 条**
+
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+
+### 684. 50 多岁，跟 Muse 相处两周：整个山口旅行都交给它跑 ✅
+- **作者**：れのこ（@renoko_biyori，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@renoko_biyori/post/Dgdpej9E2oJ（2026-12-03）
+- **做法**：跟 Muse 相处两周（8 篇系列之 2）：11 月连休去山口旅行，全程拿它当记事本——打包清单、酒店退房清单、旅行开销记录、周末活动看板、旅行指南；想说什么就说什么，来回两三轮就长成她想要的样子；越问越上瘾，一个接一个
+- **结果**：**山口旅行全程用 Muse 跑：打包与退房清单、开销记录、活动看板、旅行指南**
+- **可复制性**：⭐⭐⭐ "旅行全程记事本 + 来回两三轮就成形"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
+
+### 686. 在泰国也能用 Muse：本地 SIM 卡的平板照常用 ✅
+- **作者**：ぼぼ（@bobo023c，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@bobo023c/post/Dgd7DMnn8Up（2026-12-03）
+- **做法**：在泰国也用 Muse：本来以为是 ahamo 漫游才行，结果不是——拿一台插着泰国 SIM 卡的 8 英寸平板试了，也能用；行程改动与追加都能交给它，接下来还打算让它订票
+- **结果**：**泰国本地 SIM 卡的平板上 Muse 照常用：行程改动追加都能交代**
+- **可复制性**：⭐⭐⭐ "海外本地卡照常用"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
+
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
 <!-- Top 5 精选规则：✅ 有原帖直链 + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ 可复制性 + 结果明确；仅在用户要求或出现明显更强的案例时更换；新案例默认追加进下方折叠区。 -->
@@ -1233,28 +1251,28 @@
 </details>
 
 ## 🛒 购物
-**🆕 今日新增（2026-12-03）—— 3 条**
+**🆕 今日新增（2026-12-04）—— 3 条**
 
-<!-- 今日新增（2026-12-03）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
 
-### 665. 支付老兵第一次让软件替他刷卡：四件直播设备 $155.78，10 分钟办完、还拿 $25 返现 🟡
-- **作者**：Chaintech 作者（支付行业老兵，1989 年入行，自称把虚拟卡引入中国第一人；博客，2026-11-30）
-- **做法**：黑五周末让 Muse 去沃尔玛买入门级直播设备——耳机、麦克风、补光灯、悬臂架，四件合计 $155.78；结账前 Muse 发现购物车里还躺着一瓶此前留下的 $27.99 洗发水，主动移出、只留四件设备；下单全程约 10 分钟，大半时间花在身份验证上；付款前只让他在聊天里确认一个 $180 的 spending cap，钱走 Stripe Link 发的一次性虚拟万事达卡，Muse 全程没碰到真卡号；当晚 Link 发来邮件：首单返现 $25 到账
-- **结果**：**四件直播设备 $155.78，10 分钟办完、一次性虚拟卡付款、首单返现 $25 到账**
-- **可复制性**：⭐⭐⭐ "第一次让软件刷卡 + 清购物车 + 一次性虚拟卡 + $25 返现"的样本；博客长文，按规则不附链接，仅保留作者文本；与第 65 期 Brandon Tidd"遛狗 30 分钟买两台打印机"对照看：这回是"支付视角"的版本——挑货只占一半篇幅，另一半在讲授权、发卡与风控；金额与流程为作者原文、未独立核验；细节以 cwybruce 第 68 期摘要为准
+### 680. 问了句“能不能买”，3 分钟，$318.81 到手：下单的不是网站，是 Muse 自己 🟡
+- **作者**：Ryan Gould（All About Muse 博客，2026-12-01）
+- **做法**：发售日当天实测：看到 Alexandr Wang 的开售帖后，把帖子发给自己的 Muse "HANK"，问了一句 "Can I order?"——HANK 确认已开售、拉出详情：$299、Smoke 配色有货、免费快递 2–3 天、30 天免费退货、每单限 5 台、仅限美国；他想换张卡，HANK 让他在 Link 安全页自己输卡号，全程没看到卡号；随后弹出 "Meta Store Official" 的批准卡——是精确总额不是上限，点开有明细：$299 + $19.81 新泽西销售税 = $318.81，免费 Express、次日发货；他点 Allow，约一分钟后 HANK 回来确认：已下单。从问到下单约 3 分钟，大半时间是他自己加卡
+- **结果**：**问一句 "Can I order?"，3 分钟，$318.81 精确到分下单 Muse Charm**
+- **可复制性**：⭐⭐⭐ "问一句就下单 + $318.81 精确总额"的样本；博客长文，按规则不附链接，仅保留作者文本；与第 27 期 Charm 设备发布、第 66 期 $300 定价对照看：这回是"买 Charm 这件事本身就是一次 Muse 下单实测"——Meta 让 agent 卖自己的硬件，批准卡上写的是 Meta Store 的隐私与退款条款、与 Muse 的条款分开；金额与流程为作者原文、未独立核验；细节以 cwybruce 第 69 期摘要为准
 
-### 666. 路透社购物实测：$200 预算给 5 人买礼物，11 次结账撞墙、只有 2 件准时到 🟡
-- **作者**：路透社（Moneywise 11-30 转载；实测 2026-11-09 至 11-20）
-- **做法**：给 Muse $200 预算、5 位家庭成员、要求 11-23 前送达，每笔购买前先问批准；运动鞋先设 $60 上限却只推 Skechers，被提示加预算才想起 Nike 与 Adidas 也有 $60 以下款；教育玩具绕不过沃尔玛登录要求，最后在 Michaels 买了一只分拣积木；结账一共撞墙 11 次：Kohl's 不支持第三方 agent 下单，Ulta 的 $25.99 护肤套装试了 3 次都被网站安全防护拦下、最后改在合作店 Sephora 买到
-- **结果**：**$200 预算买成 3 件（Lowe's 装饰枕 $32.64、Nike 鞋 $68、Best Buy 耳机 $33.73），5 件里 2 件准时到、2 件晚一天、1 件截至发稿仍未到**
-- **可复制性**：⭐⭐⭐⭐ "媒体实测 + 结账撞墙 11 次"的样本；路透社原创实测经 Moneywise 转载，按规则不附链接，仅保留作者文本；与第 65 期多伦多星报"找货满分、结账撞墙"、CNBC Maia Bittner"雨刮 17 小时被取消"对照看：三家媒体测出同一堵墙，只是这回连"合作店 Ulta"也没放行；金额与次数为报道原文、未独立核验；细节以 cwybruce 第 68 期摘要为准
+### 681. 快 14 岁的儿子，圣诞礼物 $300 预算：手柄 + Nerf 枪，它跨三家店下完了单 🟡
+- **作者**：Kristina Vega（@kristina_vega_，Instagram，2026-12-01）
+- **做法**：今年不想自己跑圣诞采购，把快 14 岁儿子的礼物交给 Muse——孩子喜欢游戏和 Nerf；她给了 $300 预算，Muse 先追问了关系、送达与兴趣，再推荐了具体商品：Sony DualSense 无线手柄与 Nerf Pro Gelfire Mythic Blaster；随后画面显示它在 Amazon、Target 与沃尔玛三家店的商品页之间比对、下单；她最后只等收货
+- **结果**：**$300 预算，快 14 岁儿子的圣诞礼物：手柄 + Nerf 枪，跨三家店下完了单**
+- **可复制性**：⭐⭐⭐ "$300 预算 + 跨三家店下单"的样本；IG reel 直链未公开，仅保留作者文本；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 67 期 Premal Tailor "三个人 $150、2 分钟列清单"对照看：这回是"清单之外、真下完了单"的版本；金额与商品为视频显示、未独立核验；细节以 cwybruce 第 69 期摘要为准
 
-### 668. 全家五人的圣诞清单交给它，拍张照就能加一件 ✅
-- **作者**：Kelsey Miller Simas（@kelseysimas，Instagram，2026-12-01）
-- **原帖**：https://www.instagram.com/reel/Dga6d4CS7qs/（2026-12-01）
-- **做法**：把全家人的圣诞购物清单交给自己的 Muse"Remy"做测试——Remy 先搭了一个节日礼物追踪表，买前先确认、买完逐项打勾；她给了孩子们的圣诞愿望单，Remy 按折扣去找；关键一处是它"记得以前买过什么"——她拍了一张浅粉色麂皮 Crocs 洞洞鞋的照片，Remy 确认加进女儿 Charlotte 的追踪表、并提示更新预算；追踪表按人分好：Wyatt、Charlotte、Vivienne、妈妈、爸爸五个人，各有想法与已购清单
-- **结果**：**五个人圣诞礼物追踪表搭好，拍张照就能加一件、买完逐项打勾**
-- **可复制性**：⭐⭐⭐ "五个人、拍照就能加、已购的它都记得"的样本；与第 67 期 Maria Arriaga"两个娃各 $75、买完打勾"对照看：这回是"五个人、拍照加清单"的版本；IG reel 页 curl 实读 200、含 shortcode 与作者 handle；细节以 cwybruce 第 68 期摘要为准
+### 685. 让 Muse 买 3 天的菜，当天晚上就送到了：晚上还提醒该做饭了 ✅
+- **作者**：AIハカセ（@aihakase99，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@aihakase99/post/DgblEpjoKXC（2026-12-03）
+- **做法**：在网上超市让 Muse 买 3 天的菜，当天晚上就送到了；到了晚上，它还会在该做饭的时候提醒她
+- **结果**：**3 天的菜交给 Muse，当天晚上送到、晚上还提醒该做饭了**
+- **可复制性**：⭐⭐⭐ "三天菜一次买齐、当晚送到 + 做饭提醒"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
 
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
@@ -1295,7 +1313,7 @@
 - **可复制性**：⭐⭐⭐⭐ Marketplace 代卖的最小闭环：议价 + 约取货 + 汇报
 
 <details>
-<summary>展开查看其余 71 条案例</summary>
+<summary>展开查看其余 74 条案例</summary>
 
 ### 39. 拍照一键上架 Marketplace（定价 + 文案一次搞定）
 - **作者**：于为畅（台湾创作者）
@@ -1762,26 +1780,58 @@
 - **结果**：**两个娃各 $75、总预算 $150 卡着，买完逐项打勾、剩多少随时能对**
 - **可复制性**：⭐⭐⭐ "按娃分预算 + 真实价格 + 打勾记账"的样本；与 #477 同作者 11-20 礼物单为不同 reel（本条 DgWn9doREdb，11-20 那条 Df93Jv5AEDX），本条新增"买完逐项打勾"与"每日礼物规划晨间语音简报"；金额为视频显示、未独立核验；细节以 cwybruce 第 67 期摘要为准
 
+### 665. 支付老兵第一次让软件替他刷卡：四件直播设备 $155.78，10 分钟办完、还拿 $25 返现 🟡
+- **作者**：Chaintech 作者（支付行业老兵，1989 年入行，自称把虚拟卡引入中国第一人；博客，2026-11-30）
+- **做法**：黑五周末让 Muse 去沃尔玛买入门级直播设备——耳机、麦克风、补光灯、悬臂架，四件合计 $155.78；结账前 Muse 发现购物车里还躺着一瓶此前留下的 $27.99 洗发水，主动移出、只留四件设备；下单全程约 10 分钟，大半时间花在身份验证上；付款前只让他在聊天里确认一个 $180 的 spending cap，钱走 Stripe Link 发的一次性虚拟万事达卡，Muse 全程没碰到真卡号；当晚 Link 发来邮件：首单返现 $25 到账
+- **结果**：**四件直播设备 $155.78，10 分钟办完、一次性虚拟卡付款、首单返现 $25 到账**
+- **可复制性**：⭐⭐⭐ "第一次让软件刷卡 + 清购物车 + 一次性虚拟卡 + $25 返现"的样本；博客长文，按规则不附链接，仅保留作者文本；与第 65 期 Brandon Tidd"遛狗 30 分钟买两台打印机"对照看：这回是"支付视角"的版本——挑货只占一半篇幅，另一半在讲授权、发卡与风控；金额与流程为作者原文、未独立核验；细节以 cwybruce 第 68 期摘要为准
+
+### 666. 路透社购物实测：$200 预算给 5 人买礼物，11 次结账撞墙、只有 2 件准时到 🟡
+- **作者**：路透社（Moneywise 11-30 转载；实测 2026-11-09 至 11-20）
+- **做法**：给 Muse $200 预算、5 位家庭成员、要求 11-23 前送达，每笔购买前先问批准；运动鞋先设 $60 上限却只推 Skechers，被提示加预算才想起 Nike 与 Adidas 也有 $60 以下款；教育玩具绕不过沃尔玛登录要求，最后在 Michaels 买了一只分拣积木；结账一共撞墙 11 次：Kohl's 不支持第三方 agent 下单，Ulta 的 $25.99 护肤套装试了 3 次都被网站安全防护拦下、最后改在合作店 Sephora 买到
+- **结果**：**$200 预算买成 3 件（Lowe's 装饰枕 $32.64、Nike 鞋 $68、Best Buy 耳机 $33.73），5 件里 2 件准时到、2 件晚一天、1 件截至发稿仍未到**
+- **可复制性**：⭐⭐⭐⭐ "媒体实测 + 结账撞墙 11 次"的样本；路透社原创实测经 Moneywise 转载，按规则不附链接，仅保留作者文本；与第 65 期多伦多星报"找货满分、结账撞墙"、CNBC Maia Bittner"雨刮 17 小时被取消"对照看：三家媒体测出同一堵墙，只是这回连"合作店 Ulta"也没放行；金额与次数为报道原文、未独立核验；细节以 cwybruce 第 68 期摘要为准
+
+### 668. 全家五人的圣诞清单交给它，拍张照就能加一件 ✅
+- **作者**：Kelsey Miller Simas（@kelseysimas，Instagram，2026-12-01）
+- **原帖**：https://www.instagram.com/reel/Dga6d4CS7qs/（2026-12-01）
+- **做法**：把全家人的圣诞购物清单交给自己的 Muse"Remy"做测试——Remy 先搭了一个节日礼物追踪表，买前先确认、买完逐项打勾；她给了孩子们的圣诞愿望单，Remy 按折扣去找；关键一处是它"记得以前买过什么"——她拍了一张浅粉色麂皮 Crocs 洞洞鞋的照片，Remy 确认加进女儿 Charlotte 的追踪表、并提示更新预算；追踪表按人分好：Wyatt、Charlotte、Vivienne、妈妈、爸爸五个人，各有想法与已购清单
+- **结果**：**五个人圣诞礼物追踪表搭好，拍张照就能加一件、买完逐项打勾**
+- **可复制性**：⭐⭐⭐ "五个人、拍照就能加、已购的它都记得"的样本；与第 67 期 Maria Arriaga"两个娃各 $75、买完打勾"对照看：这回是"五个人、拍照加清单"的版本；IG reel 页 curl 实读 200、含 shortcode 与作者 handle；细节以 cwybruce 第 68 期摘要为准
+
 </details>
 
 ## ⚡ 效率 · 自动化
-**🆕 今日新增（2026-12-03）—— 2 条**
+**🆕 今日新增（2026-12-04）—— 4 条**
 
-<!-- 今日新增（2026-12-03）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
 
-### 667. 56,110 封未读邮件，它先告诉你总数其实是 73,224 封 ✅
-- **作者**：Harry Jowsey（@harryjowsey，Instagram，2026-12-01）
-- **原帖**：https://www.instagram.com/reel/Dga5WotBt5Q/（2026-12-01）
-- **做法**：他有 56,110 封未读个人邮件，让自己的 Muse"Kimchi"去收拾——Kimchi 先拆出总数：未读对话其实是 73,224 封，分在 Promotions、Updates、Social 几个桶里，大部分是群发邮件；再按重要性排序、起草回复；顺带还帮他写了一份喜剧概念文档、找了圣诞节去澳大利亚/新西兰的机票；他说 Kimchi 会越用越懂他的语气、每周发报告、先干活再汇报
-- **结果**：**56,110 封未读邮件，拆出总数其实是 73,224 封、分桶排序起草回复**
-- **可复制性**：⭐⭐⭐ "先告诉你总数比你以为的多、再分桶"的样本；与第 67 期 @otomo_restart_log"37,000 封 Gmail 大扫除"对照看：这回是"先数清楚再分好类"的版本；IG reel 页 curl 实读 200、含 shortcode 与作者 handle；数字为视频显示、未独立核验；细节以 cwybruce 第 68 期摘要为准
+### 683. 每天替他找本地 civic engagement 的机会：坑洼很快填上，今天为反对燃煤电厂发声 ✅
+- **作者**：Alexander McCoy（@AlexanderMcCoy4，X，2026-12-02）
+- **原帖**：https://x.com/AlexanderMcCoy4/status/2128125885454704865（2026-12-02）
+- **做法**：和自己的 Muse 立了个每天跑的流程：每天替他找本地 civic engagement 的机会，围绕他关心的议题；前几天刚让一个坑洼很快填上了；今天在为反对一家燃煤电厂发声
+- **结果**：**每天替他找本地 civic engagement 机会：坑洼很快填上、今天为反对燃煤电厂发声**
+- **可复制性**：⭐⭐⭐ "每天找本地议题 + 坑洼填上"的样本；X 原帖 Snowflake 推算发帖为 2026-12-02 21:55（北京时间），帖页 curl 实读 200、正文含 "civic engagement"；细节以 musewins 12-03 批次归档为准
 
-### 679. 一年的收据，几分钟变成完美台账：零错误 ✅
-- **作者**：おむ（@omu1340，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@omu1340/post/DgX4CwpE6Re（2026-12-02）
-- **做法**：以前每天在家计簿 App 里输收据、年末再手打进 Excel；这次把 App 的 CSV 数据丢给 Muse，几分钟直接生成 Excel 台账，而且完全没错
-- **结果**：**一年收据的 Excel 台账几分钟生成，而且完全没错**
-- **可复制性**：⭐⭐⭐⭐ "CSV 喂进去、Excel 台账几分钟出、零错误"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+### 687. 用 Muse 一周：旅行计划聊到订票、补剂提醒准时准点 ✅
+- **作者**：むらさき（@mofu.smile，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@mofu.smile/post/DgcfDDMGLfz（2026-12-03）
+- **做法**：用 Muse 一周了：旅行计划一路聊到订票那一步，边聊边定；补剂提醒也准时准点
+- **结果**：**用 Muse 一周：旅行计划聊到订票、补剂提醒准时准点**
+- **可复制性**：⭐⭐⭐ "一周日用：旅行边聊边定 + 补剂提醒"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
+
+### 688. 让 Muse 读一段 TimeTree 日程录屏，搬进 Google 日历 ✅
+- **作者**：taca.lab（@taca.lab，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@taca.lab/post/DgbWJy4jz1D（2026-12-03）
+- **做法**：让 Muse 读一段 TimeTree 日程的录屏，把日程搬进 Google 日历
+- **结果**：**Muse 读 TimeTree 日程录屏，搬进 Google 日历**
+- **可复制性**：⭐⭐⭐ "读录屏搬日历"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
+
+### 689. 让一个 AI 助手跑了一个月的工作日：表格重算查错、提醒跟进，短板也照实写 🟡
+- **作者**：Changyu（@changyu23，Medium，2026-12-03）
+- **做法**：私立医院咨询团队负责人（约 20 人），不会写代码；一个月前开始把 Muse 当真正助手用、而不是闲聊聊天机器人：表格与报告是最大头——丢一张专家绩效表过去，它重算、核对总数、标出对不上的地方，几次抓出他自己的错（重复计了一行总数、排名漏了该排第三的人）；提醒不靠记忆（周一 13:30 的会 13:15 提醒、15 天后要回访的病人到日子自己回来）；每周跟进线索、已约、已到、还缺哪些数字，不用他翻聊天记录；查政策、平台规则、竞品时先搜先读、回来给结论和出处；最意外的是跨天记得上下文、会自己跟进（盯着看板、截止日、等回复，有动静自己回来）；坦言的短板：要本人到场的事做不了（手机验证、"我是人类"复选框、登录账号），网站拦住云端浏览器时会明说并停下、不会硬闯，表格做错了要人送回去改
+- **结果**：**一个月的真实工作交给 Muse：表格重算查错、提醒跟进、查资料给出处，短板也照实写**
+- **可复制性**：⭐⭐⭐⭐ "一个月真实工作实测 + 坦言短板"的样本；Medium 长文，按规则不附链接，仅保留作者文本；金额与流程为作者原文、未独立核验；细节以 musewins 12-03 批次归档为准
 
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
@@ -1823,7 +1873,7 @@
 - **可复制性**：⭐⭐⭐⭐⭐ “非技术用户 + 六周 + 96 项”的完整方法论样本；用户自述口径；原帖列全 96 项做法，本条为代表性节选
 
 <details>
-<summary>展开查看其余 220 条案例</summary>
+<summary>展开查看其余 222 条案例</summary>
 
 ### 47. 邮箱大扫除：退订 / 重订 / 每日简报
 - **作者**：于为畅（台湾创作者）
@@ -3291,19 +3341,33 @@
 - **结果**：**AI 教练 Lamont 编好每次三级跳训练：取教练 App 计划、按时间体感排优先级**
 - **可复制性**：⭐⭐⭐ "AI 教练编三级跳训练"的样本；英文原帖；Threads 帖页 curl 只返回 JS 壳、作者与直链以 musewins 站内卡片为准；日期按 musewins 12-01 批次归档计；细节以 musewins 归档为准
 
+### 667. 56,110 封未读邮件，它先告诉你总数其实是 73,224 封 ✅
+- **作者**：Harry Jowsey（@harryjowsey，Instagram，2026-12-01）
+- **原帖**：https://www.instagram.com/reel/Dga5WotBt5Q/（2026-12-01）
+- **做法**：他有 56,110 封未读个人邮件，让自己的 Muse"Kimchi"去收拾——Kimchi 先拆出总数：未读对话其实是 73,224 封，分在 Promotions、Updates、Social 几个桶里，大部分是群发邮件；再按重要性排序、起草回复；顺带还帮他写了一份喜剧概念文档、找了圣诞节去澳大利亚/新西兰的机票；他说 Kimchi 会越用越懂他的语气、每周发报告、先干活再汇报
+- **结果**：**56,110 封未读邮件，拆出总数其实是 73,224 封、分桶排序起草回复**
+- **可复制性**：⭐⭐⭐ "先告诉你总数比你以为的多、再分桶"的样本；与第 67 期 @otomo_restart_log"37,000 封 Gmail 大扫除"对照看：这回是"先数清楚再分好类"的版本；IG reel 页 curl 实读 200、含 shortcode 与作者 handle；数字为视频显示、未独立核验；细节以 cwybruce 第 68 期摘要为准
+
+### 679. 一年的收据，几分钟变成完美台账：零错误 ✅
+- **作者**：おむ（@omu1340，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@omu1340/post/DgX4CwpE6Re（2026-12-02）
+- **做法**：以前每天在家计簿 App 里输收据、年末再手打进 Excel；这次把 App 的 CSV 数据丢给 Muse，几分钟直接生成 Excel 台账，而且完全没错
+- **结果**：**一年收据的 Excel 台账几分钟生成，而且完全没错**
+- **可复制性**：⭐⭐⭐⭐ "CSV 喂进去、Excel 台账几分钟出、零错误"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
 </details>
 
 ## 🎨 内容 · 创作
-**🆕 今日新增（2026-12-03）—— 1 条**
+**🆕 今日新增（2026-12-04）—— 1 条**
 
-<!-- 今日新增（2026-12-03）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
 
-### 676. 投稿流程交给 Muse，每天只要 30 分钟：以前独自熬夜到凌晨 2 点 ✅
-- **作者**：NICO（@_nico.style_，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@_nico.style_/post/DgXddfRCd2m（2026-12-02）
-- **做法**：以前一个人想稿、改稿、看数据，熬夜到凌晨 2 点；现在和 Muse 一起跑：起草、打分、拉数据都由它分担
-- **结果**：**投稿工作从每天熬夜到凌晨 2 点，变成每天 30 分钟到 1 小时**
-- **可复制性**：⭐⭐⭐⭐ "发帖全流程分担 + 每天 30 分钟"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+### 692. 女儿的噘嘴表情变成 LINE 贴纸角色“小小悲伤兔”：约 40 次尝试才成一张 ✅
+- **作者**：Yoshitaka Shibahara（@yoshi_watercolor，Instagram，2026-12-03）
+- **原帖**：https://www.instagram.com/reel/DgYwc5dTM5o/（2026-12-03）
+- **做法**：女儿快哭时会做出可爱的噘嘴表情，他很喜欢，就成了角色"小小悲伤兔"的灵感，现在要做成一套 LINE 贴纸、Muse 帮忙；但不是一句话就能成：先做了 3D 模型，水彩画转 3D 不满意，又亲手捏了个玩偶当参考；即便如此，一张贴纸也试了约 40 次才成，最后还是自己用绘画软件画的；他说从零自己做要花太多时间，很感谢这份帮忙
+- **结果**：**女儿的噘嘴表情变成 LINE 贴纸角色"小小悲伤兔"：约 40 次尝试才成一张**
+- **可复制性**：⭐⭐⭐ "40 次才成一张、最后还是自己画"的诚实样本；IG reel 页 curl 返回 200、含 shortcode；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
 
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
@@ -3345,7 +3409,7 @@
 - **可复制性**：⭐⭐⭐⭐ “竞品扫描 + 双 agent 写稿 + 定时发布”的内容系统样本；数字出自视频摘要，未独立核验；评论领完整配置口径不采纳
 
 <details>
-<summary>展开查看其余 45 条案例</summary>
+<summary>展开查看其余 46 条案例</summary>
 
 ### 59. 每天早上 8 点的 AI 新闻播客
 - **作者**：于为畅（台湾创作者）
@@ -3630,61 +3694,33 @@
 - **结果**：**IG 文案写好、20 图同一对话排期发出，文案太长自动生成 Threads 精简版发布**
 - **可复制性**：⭐⭐⭐⭐ "IG 文案 + 20 图排期 + Threads 精简版自动发布"的样本；Threads 帖页 curl 返回 200、作者与帖 ID 核实，日期 2026-11-30 经搜索结果核实；细节以原帖与搜索摘要为准
 
+### 676. 投稿流程交给 Muse，每天只要 30 分钟：以前独自熬夜到凌晨 2 点 ✅
+- **作者**：NICO（@_nico.style_，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@_nico.style_/post/DgXddfRCd2m（2026-12-02）
+- **做法**：以前一个人想稿、改稿、看数据，熬夜到凌晨 2 点；现在和 Muse 一起跑：起草、打分、拉数据都由它分担
+- **结果**：**投稿工作从每天熬夜到凌晨 2 点，变成每天 30 分钟到 1 小时**
+- **可复制性**：⭐⭐⭐⭐ "发帖全流程分担 + 每天 30 分钟"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
 </details>
 
 ## 🛠️ 开发 · 建站
-**🆕 今日新增（2026-12-03）—— 7 条**
+**🆕 今日新增（2026-12-04）—— 2 条**
 
-<!-- 今日新增（2026-12-03）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
 
-### 671. 她的第一个 Ray-Ban Display 应用完全用 Muse 搭建，还进了社区合集 ✅
-- **作者**：Amy Erz（@amy.wm.erz，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@amy.wm.erz/post/DgawlxSE452（2026-12-02）
-- **做法**：直接用 Muse 搭建自己的第一个 Meta Ray-Ban Display 应用并分享，被 @oscarfalmer 的 Ray-Ban Display 应用合集收录
-- **结果**：**首个 Ray-Ban Display 应用完全用 Muse 建成，还进了社区合集**
-- **可复制性**：⭐⭐⭐ "Ray-Ban Display 应用 + 社区合集收录"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+### 690. 护肤品 Shopify 店，Muse 约 15 分钟搭出来 ✅
+- **作者**：Monique | AI For Business（@moniquewilsondebriano，Instagram，2026-12-03）
+- **原帖**：https://www.instagram.com/reel/DgY2brItARy/（2026-12-03）
+- **做法**：她用 Claude 搭过蜡烛店、狗狗精品店等几个 Shopify 店、一行代码没写；其中护肤品店是 Muse 搭的，约 15 分钟建成；周五开 Website Builder Lab，教人自己搭
+- **结果**：**护肤品 Shopify 店，Muse 约 15 分钟搭出来**
+- **可复制性**：⭐⭐⭐ "15 分钟搭出 Shopify 店"的样本；IG reel 页 curl 返回 200、含 shortcode；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
 
-### 672. 做任务赚积分，给 AI 角色换装：首购一杯奶油苏打 ✅
-- **作者**：yuka / yuka Log（@yukalog.318，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@yukalog.318/post/DgWG6xQDw-I（2026-12-02）
-- **做法**：在 Muse 里做了个任务管理 App：做完一个任务赚一分，积分给 AI 角色 Myu-chan 买东西，买完会生图、还会替她发帖，第一次买了杯奶油苏打
-- **结果**：**任务赚积分、积分给 AI 角色换装，首购一杯奶油苏打、还会生图发帖**
-- **可复制性**：⭐⭐⭐ "任务积分 + 角色换装 + 生图发帖"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
-
-### 673. 想要个 2chan 风格 App，结果得了个日本史年表：794 年迁都平安京 ✅
-- **作者**：そうこ（@souko123，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@souko123/post/DgXT9-3k8Bj（2026-12-02）
-- **做法**：跟 Muse 描述想要的 App——输年份、看节日和年表，做成 2chan 风格；做出来却是个带点串文风格的朴素日本史年表，例：794 年迁都平安京
-- **结果**：**想要 2chan 风 App，得了个日本史年表：794 年迁都平安京**
-- **可复制性**：⭐⭐⭐ "描述需求、让它生成"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
-
-### 674. Muse 给他做了个课后兴趣班搜索 App ✅
-- **作者**：江村淳平（@jun_beloved_y，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@jun_beloved_y/post/DgXbbJLk-uc（2026-12-02）
-- **做法**：用 Muse 搭建了一个课后兴趣班发现 App，并分享了链接请人试用（作者自己也不确定链接能不能打开）
-- **结果**：**课后兴趣班搜索 App 建成并分享**
-- **可复制性**：⭐⭐⭐ "兴趣班发现 App"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
-
-### 675. DJ 歌单转换器，专治 DJ 的痛点 ✅
-- **作者**：Mitsuhiro Kamano（@dj.kamano_official，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@dj.kamano_official/post/DgYhONpReLs（2026-12-02）
-- **做法**：用 Muse 做了个 DJ 歌单转换器，解决 DJ 实际痛点，分享出来请人试用提意见
-- **结果**：**DJ 歌单转换器做出来了，分享出来征求反馈**
-- **可复制性**：⭐⭐⭐ "DJ 歌单转换器"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
-
-### 677. 自己的娱乐 App「SAEMI PLAY」：热门视频和音乐榜一处看 ✅
-- **作者**：ｻｴﾐ（@saem.i73，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@saem.i73/post/DgXWrXnDYgh（2026-12-02）
-- **做法**：用 ChatGPT × Muse 一起做了自己的娱乐 App「SAEMI PLAY」：热门视频和音乐排行榜一个 App 全包；搭档羊驼 PAKA 出道当 DJ
-- **结果**：**专属娱乐 App「SAEMI PLAY」完成，热榜视频和音乐榜一处看**
-- **可复制性**：⭐⭐⭐ "娱乐 App + 热榜聚合"的样本；作者说明是 ChatGPT 与 Muse 合做，非 Muse 独力；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
-
-### 678. 孩子的日记 App，连手写作业抄没抄都能标记 ✅
-- **作者**：aym（@aym.1102，Threads，2026-12-02）
-- **原帖**：https://www.threads.com/@aym.1102/post/DgY1J7-Elv4（2026-12-02）
-- **做法**：跟 Muse 像聊天一样描述需求——想要个收集孩子日记点子的本子，它按喜好做出了日记选题本 App，还能点一下标记某条是否已抄进手写本
-- **结果**：**孩子的日记选题本 App 做好了，还能标记"有没有抄写字"**
-- **可复制性**：⭐⭐⭐ "聊天描述需求、直接做出 App"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+### 691. App 入口列表加上自家角色 Momoka 的插画，一下子有了原创感 ✅
+- **作者**：minimini（@amiko_no_muse，Threads，2026-12-03）
+- **原帖**：https://www.threads.com/@amiko_no_muse/post/DgY85VBE0qH（2026-12-03）
+- **做法**：让 Muse 给自己做的 App 入口列表加上原创角色 Momoka 的插画，一下子有了自己的味道；每个房间也都加了 Momoka 的插画，玩得很开心
+- **结果**：**App 入口列表加上自家角色 Momoka 的插画，一下子有了原创感**
+- **可复制性**：⭐⭐⭐ "自家角色插画 + App 入口列表"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-03 批次归档计；细节以 musewins 归档为准
 
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
@@ -3726,7 +3762,7 @@
 - **可复制性**：⭐⭐⭐⭐ “Muse Code + Lily 接力、4 个 MR 项目附真实费用”的样本；Reddit 原帖经浏览器实读全文；正文未明写 Meta，但发在 r/MuseAgent、带 Built With Muse 标签；费用为作者自述
 
 <details>
-<summary>展开查看其余 73 条案例</summary>
+<summary>展开查看其余 80 条案例</summary>
 
 ### 66. 一晚建成的案例站 17muse.com 本身
 - **作者**：于为畅（台湾创作者）
@@ -4229,25 +4265,67 @@
 - **结果**：**11 月 10 日随口做的 Threads 分析看板早就建好了：最近 30 天数据全对**
 - **可复制性**：⭐⭐⭐ "忘了的 Threads 分析看板（Spaces）"的样本；博客文章（note），按规则不附链接，仅保留作者文本；日期按 musewins 12-01 批次归档计；与 #653 damonh "Spaces 四工作台"对照看：这回是"忘了自己建过"的版本；细节以 musewins 归档为准
 
+### 671. 她的第一个 Ray-Ban Display 应用完全用 Muse 搭建，还进了社区合集 ✅
+- **作者**：Amy Erz（@amy.wm.erz，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@amy.wm.erz/post/DgawlxSE452（2026-12-02）
+- **做法**：直接用 Muse 搭建自己的第一个 Meta Ray-Ban Display 应用并分享，被 @oscarfalmer 的 Ray-Ban Display 应用合集收录
+- **结果**：**首个 Ray-Ban Display 应用完全用 Muse 建成，还进了社区合集**
+- **可复制性**：⭐⭐⭐ "Ray-Ban Display 应用 + 社区合集收录"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 672. 做任务赚积分，给 AI 角色换装：首购一杯奶油苏打 ✅
+- **作者**：yuka / yuka Log（@yukalog.318，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@yukalog.318/post/DgWG6xQDw-I（2026-12-02）
+- **做法**：在 Muse 里做了个任务管理 App：做完一个任务赚一分，积分给 AI 角色 Myu-chan 买东西，买完会生图、还会替她发帖，第一次买了杯奶油苏打
+- **结果**：**任务赚积分、积分给 AI 角色换装，首购一杯奶油苏打、还会生图发帖**
+- **可复制性**：⭐⭐⭐ "任务积分 + 角色换装 + 生图发帖"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 673. 想要个 2chan 风格 App，结果得了个日本史年表：794 年迁都平安京 ✅
+- **作者**：そうこ（@souko123，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@souko123/post/DgXT9-3k8Bj（2026-12-02）
+- **做法**：跟 Muse 描述想要的 App——输年份、看节日和年表，做成 2chan 风格；做出来却是个带点串文风格的朴素日本史年表，例：794 年迁都平安京
+- **结果**：**想要 2chan 风 App，得了个日本史年表：794 年迁都平安京**
+- **可复制性**：⭐⭐⭐ "描述需求、让它生成"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 674. Muse 给他做了个课后兴趣班搜索 App ✅
+- **作者**：江村淳平（@jun_beloved_y，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@jun_beloved_y/post/DgXbbJLk-uc（2026-12-02）
+- **做法**：用 Muse 搭建了一个课后兴趣班发现 App，并分享了链接请人试用（作者自己也不确定链接能不能打开）
+- **结果**：**课后兴趣班搜索 App 建成并分享**
+- **可复制性**：⭐⭐⭐ "兴趣班发现 App"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 675. DJ 歌单转换器，专治 DJ 的痛点 ✅
+- **作者**：Mitsuhiro Kamano（@dj.kamano_official，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@dj.kamano_official/post/DgYhONpReLs（2026-12-02）
+- **做法**：用 Muse 做了个 DJ 歌单转换器，解决 DJ 实际痛点，分享出来请人试用提意见
+- **结果**：**DJ 歌单转换器做出来了，分享出来征求反馈**
+- **可复制性**：⭐⭐⭐ "DJ 歌单转换器"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 677. 自己的娱乐 App「SAEMI PLAY」：热门视频和音乐榜一处看 ✅
+- **作者**：ｻｴﾐ（@saem.i73，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@saem.i73/post/DgXWrXnDYgh（2026-12-02）
+- **做法**：用 ChatGPT × Muse 一起做了自己的娱乐 App「SAEMI PLAY」：热门视频和音乐排行榜一个 App 全包；搭档羊驼 PAKA 出道当 DJ
+- **结果**：**专属娱乐 App「SAEMI PLAY」完成，热榜视频和音乐榜一处看**
+- **可复制性**：⭐⭐⭐ "娱乐 App + 热榜聚合"的样本；作者说明是 ChatGPT 与 Muse 合做，非 Muse 独力；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
+### 678. 孩子的日记 App，连手写作业抄没抄都能标记 ✅
+- **作者**：aym（@aym.1102，Threads，2026-12-02）
+- **原帖**：https://www.threads.com/@aym.1102/post/DgY1J7-Elv4（2026-12-02）
+- **做法**：跟 Muse 像聊天一样描述需求——想要个收集孩子日记点子的本子，它按喜好做出了日记选题本 App，还能点一下标记某条是否已抄进手写本
+- **结果**：**孩子的日记选题本 App 做好了，还能标记"有没有抄写字"**
+- **可复制性**：⭐⭐⭐ "聊天描述需求、直接做出 App"的样本；Threads 帖页 curl 返回 200；日期按 musewins 12-02 批次归档计；细节以 musewins 归档为准
+
 </details>
 
 ## 💼 生意 · 维权
-**🆕 今日新增（2026-12-03）—— 2 条**
+**🆕 今日新增（2026-12-04）—— 1 条**
 
-<!-- 今日新增（2026-12-03）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
+<!-- 今日新增（2026-12-04）：仅当天展示；次日日更时把以下条目移入下方 details 块末尾，并删除本块（标题行+注释+条目）。 -->
 
-### 669. 87,000 条顾客评价，它几分钟就做完了 SWOT 🟡
-- **作者**：Live Bearded 增长营销策略师 Nathan Daggett（Inc. 报道，2026-09-29）
-- **做法**：他让 Muse 读完公司网站上的 87,000 条顾客评价，做了一份完整的优势/劣势/机会/威胁（SWOT）分析——"手工做得花几个月，Muse 几分钟就做完了"
-- **结果**：**87,000 条顾客评价读完做完整 SWOT，"手工做得花几个月，Muse 几分钟就做完了"**
-- **可复制性**：⭐⭐⭐ "一次性啃掉几个月手工活"的样本；Inc. 报道引自 Meta"Muse for Small Business"发布，按规则不附链接，仅保留作者文本；2026-09-29 旧闻，cwybruce 第 68 期补录；与第 66 期 Fast Frigate"每天早上 9 点站会草稿在等我"对照看：这回是小企业线的另一头——不是"每天管"，是"一次性啃掉几个月的手工活"；数字为作者自报、经 Inc. 引用，未独立核验；细节以 cwybruce 第 68 期摘要为准
-
-### 670. 他用 Muse 搭了个六角色 AI 销售部：找客、研究、开场、写信、跟进、约会 ✅
-- **作者**：Clifford 'Silq' Shannon（@clifford.shannon，Instagram，2026-12-01）
-- **原帖**：https://www.instagram.com/p/DgZh8wTj9zE/（2026-12-01）
-- **做法**：用 Muse 搭了一个六角色销售部、一个 outbound 系统：Scout 找买家、Researcher 研究客户、Connector 开场、Writer 起草消息、Follow-Up 跟进、Booker 把回复变成预约；Writer 起草的每条消息不经他批准不发出
-- **结果**：**6 个角色、一个外联体系，一条线索进去，他只负责审、批、成交**
-- **可复制性**：⭐⭐⭐⭐ "六角色销售部 + 每条消息须批准才发出"的样本；IG 页内日期核实为 2026-12-01，帖页 curl 返回 200；细节以 musewins 12-02 批次归档为准
+### 682. 拿 Muse 跟 Claude 比着管广告和网店：手机上直连广告账户，拉各斯免邮、科吉州 ₦9,990 🟡
+- **作者**：Sandra Iheuwa（@sandraiheuwa，Instagram，2026-12-02）
+- **做法**：尼日利亚创作者，拿 Meta 的 Muse 跟 Claude 对比着管自己的 Meta 广告与电商店——Muse 直接在手机上免费连上 Meta 广告账户，不用像 Claude 那样走官方 MCP 连接器；她更愿意留在 Meta 生态内；轮播里演示了按地区配运费（拉各斯、阿布贾、哈科特港免邮，其他地区 ₦9,990，切换城市后价格实时变）、手机端结账页（₦47,520.00，含折扣与多种支付方式）、店铺分析面板（实时 12 人、会话 399、+12%）；她还让 Muse 直接在 iPhone 上跑广告、每天出报告并给优化建议
+- **结果**：**Muse 直连广告账户管广告和网店：按地区配运费、每天出报告给优化建议**
+- **可复制性**：⭐⭐⭐ "广告账户直连 + 按地区配运费 + 每日广告报告"的样本；IG 轮播直链未公开，仅保留作者文本；与第 66 期 Fast Frigate "小企业 5 周日用"对照看：这回是小企业线的另一头——不是"每天管"，是"广告投放 + 店铺运营都交给它"，也是本库少见的尼日利亚一手分享；金额为尼日利亚奈拉、视频显示，未独立核验；细节以 cwybruce 第 69 期摘要为准
 
 > ⭐ 精选 Top 5：本分类结果最明确、可复制性最高的 5 条；其余案例见下方折叠区。
 
@@ -4290,7 +4368,7 @@
 - **可复制性**：⭐⭐⭐⭐ “广告投放全权托管”的生意样本；数字出自帖子正文；第三方转述的案例研究、非作者本人第一人称
 
 <details>
-<summary>展开查看其余 55 条案例</summary>
+<summary>展开查看其余 57 条案例</summary>
 
 ### 70. 水管公司早晨运营全自动 🟡
 - **作者**：Jon ONeill（@HouseHackerJon）
@@ -4652,6 +4730,19 @@
 - **结果**：**账号停用申诉无门，Muse 替她问到了 Meta 人工客服；是否恢复原帖未说明**
 - **可复制性**：⭐⭐⭐⭐ "账号停用申诉、Muse 帮她接通 Meta 人工客服"的样本；日文原帖，musewins 英文/中文为原文直译；Threads 帖页 curl 只返回 JS 壳、作者与直链以 musewins 站内卡片为准；日期按 musewins 12-01 批次归档计；细节以 musewins 归档为准
 
+### 669. 87,000 条顾客评价，它几分钟就做完了 SWOT 🟡
+- **作者**：Live Bearded 增长营销策略师 Nathan Daggett（Inc. 报道，2026-09-29）
+- **做法**：他让 Muse 读完公司网站上的 87,000 条顾客评价，做了一份完整的优势/劣势/机会/威胁（SWOT）分析——"手工做得花几个月，Muse 几分钟就做完了"
+- **结果**：**87,000 条顾客评价读完做完整 SWOT，"手工做得花几个月，Muse 几分钟就做完了"**
+- **可复制性**：⭐⭐⭐ "一次性啃掉几个月手工活"的样本；Inc. 报道引自 Meta"Muse for Small Business"发布，按规则不附链接，仅保留作者文本；2026-09-29 旧闻，cwybruce 第 68 期补录；与第 66 期 Fast Frigate"每天早上 9 点站会草稿在等我"对照看：这回是小企业线的另一头——不是"每天管"，是"一次性啃掉几个月的手工活"；数字为作者自报、经 Inc. 引用，未独立核验；细节以 cwybruce 第 68 期摘要为准
+
+### 670. 他用 Muse 搭了个六角色 AI 销售部：找客、研究、开场、写信、跟进、约会 ✅
+- **作者**：Clifford 'Silq' Shannon（@clifford.shannon，Instagram，2026-12-01）
+- **原帖**：https://www.instagram.com/p/DgZh8wTj9zE/（2026-12-01）
+- **做法**：用 Muse 搭了一个六角色销售部、一个 outbound 系统：Scout 找买家、Researcher 研究客户、Connector 开场、Writer 起草消息、Follow-Up 跟进、Booker 把回复变成预约；Writer 起草的每条消息不经他批准不发出
+- **结果**：**6 个角色、一个外联体系，一条线索进去，他只负责审、批、成交**
+- **可复制性**：⭐⭐⭐⭐ "六角色销售部 + 每条消息须批准才发出"的样本；IG 页内日期核实为 2026-12-01，帖页 curl 返回 200；细节以 musewins 12-02 批次归档为准
+
 </details>
 
 ## 🤝 参与方式
@@ -4682,10 +4773,12 @@
 ---
 
 ## 🗒️ 更新日志
-- **2026-12-03**：新增 15 个案例（cwybruce 第 68 期 5 条 + musewins 12-02 批次 10 条：Chaintech 支付老兵第一次让软件刷卡、四件直播设备 $155.78、10 分钟办完、首单返现 $25；路透社购物实测 $200 预算给 5 人买礼物、11 次结账撞墙、只有 2 件准时到；Harry Jowsey 56,110 封未读邮件、总数其实是 73,224 封；Kelsey Miller Simas 全家五人圣诞清单、拍张照就能加一件；Live Bearded 87,000 条顾客评价、几分钟做完 SWOT（9-29 补录）；Clifford 'Silq' Shannon 六角色 AI 销售部；Amy Erz 首个 Ray-Ban Display 应用完全用 Muse 搭建；yuka 任务赚积分、给 AI 角色换装、首购一杯奶油苏打；そうこ 想要 2chan 风 App、得了个日本史年表；江村淳平课后兴趣班搜索 App；Mitsuhiro Kamano DJ 歌单转换器；NICO 投稿流程每天只要 30 分钟；ｻｴﾐ 自己的娱乐 App「SAEMI PLAY」；aym 孩子的日记 App、连手写作业抄没抄都能标记；おむ 一年收据、几分钟变成完美台账、零错误）。12 条标 ✅、3 条标 🟡（Chaintech 博客、路透社实测与 Live Bearded Inc. 报道均为纯网页文章来源、按规则不附链接，仅保留作者文本）。核验：cwybruce 5 条内容经 digest 原始 HTML 逐条位置校验、与作者一一对应（Harry Jowsey 与 Kelsey Simas 两条 reel 页 curl 实读 200、含 shortcode 与作者 handle；Chaintech、路透社、Live Bearded 三条为网页文章、无链接），作者与直链以 cwybruce 第 68 期摘要为准；musewins 10 条卡片经站内 JSON-LD ItemList 核实标题、作者与直链（Edition No. 44、2026-12-02，第 1–10 位为本批，第 11 位起为昨日已收批次），12 条直链（3 条 IG + 9 条 Threads）curl 全部返回 200，帖页只返回 JS 壳、作者与直链以 musewins 站内卡片为准；金额均为作者自报、未独立核验；musewins 10 条日期按 12-02 批次归档计（其中 Clifford Shannon IG 页内日期核实为 2026-12-01）。未收录：cwybruce 第 68 期已排除的品牌合作与引流口径（Dani Austin Ramirez、Olivia Tiedemann、Maddy Novich 三条 IG 均为官方活动或推广口吻；@horionxx、@sipid 两条 Threads 带邀请码引流或无可核细节；Sarthak Ahuja"$3,500 车险"为 Joseph Devoy 旧案复述；Max.Clips23、Lena、Bloomberg Business、Meta Newsroom、@museai.cases、Md Sahidul Islam Sahed 均为旧案复述、官方素材或无个人实测；Mulholland Grocery"拍照报工时、省 15 分钟"数字太小）；2 组行业观察不收录（DataDome 黑五 agent 流量数据、IG 收藏按钮接进 Muse 为官方功能口径）；X 侧：Watchlist 20 个账号逐一抽查，窗口内无新的可收录 Muse 玩法帖（@MattPRD 转发 @Muse 官方"让 Muse 帮你买 Muse Charm"为官方口径转发、无具体任务结果，未收录；其余窗口内帖子为巴菲特逝世悼念、OpenAI 估值、股票市场新闻），3 个账号主页仍 404（@williamgeronco、@Yairyup、@tobeleidycrea，与昨晚相同）；Reddit 本站仍不可达（curl 403、browser.open 策略拦截），搜索未见 12-02 新帖；Instagram 搜索结果多为乐队 Muse 同名内容；Threads 搜索未见窗口内新玩法；FB 未见新分享。站况：cwybruce 日报第 68 期（2026-12-02）；musewins 12-02 批次 10 条（新收 10 条，与 cwybruce 重合 0 条）；17muse 最新仍为 11-30 复仇者联盟中间位子（已收）、无新案；musecases 最新仍为 2026-11-23、无新批次；shipwithmuse 总数 1106，新归档 5 条（#1102–#1106）均为匿名 GitHub/站点 listing、无社交平台原帖、无作者 handle，按往例不收；messagingagents 仍为 72 条 X 直链、最新 2026-09-29，疑似停更；agentstacklist 无 Muse 内容；Issues 自查：0 条 new-case 标签投稿。缺口：messagingagents 另有 37 条 9 月旧帖直链不在去重表内，其中 14 条库中无对应标题，属历史遗留补录、非过去 24 小时新增，待另行逐条核验后再定；shipwithmuse 首页轮换的生活类 builds 无直链与日期、无法按标准核验；Reddit 本站仍不可达（改走聚合站交叉覆盖）。总 679。
+- **2026-12-04**：新增 13 个案例（cwybruce 第 69 期 3 条 + musewins 12-03 批次 10 条：Ryan Gould 问一句 3 分钟、$318.81 精确到分下单 Muse Charm；Kristina Vega $300 预算、快 14 岁儿子礼物跨三家店下单；Sandra Iheuwa Muse 直连广告账户管广告和网店；Alexander McCoy 每天找本地 civic engagement 机会、坑洼填上；れのこ 山口旅行全程用 Muse 跑；AIハカセ 3 天的菜当天晚上送到；ぼぼ 泰国本地 SIM 卡照常用；むらさき 用 Muse 一周、旅行计划聊到订票；taca.lab 读 TimeTree 录屏搬进 Google 日历；Changyu 一个月工作实测、表格重算查错；Monique 护肤品店 15 分钟搭出来；minimini App 入口列表加自家角色插画；Yoshitaka Shibahara 女儿噘嘴变 LINE 贴纸、40 次才成一张）。9 条标 ✅、4 条标 🟡（Ryan Gould 博客、Kristina Vega 与 Sandra Iheuwa 两条 IG 直链未公开、Changyu Medium 长文均为纯网页文章或无直链来源、按规则不附链接，仅保留作者文本）。核验：cwybruce 3 条内容经 digest 原始 HTML 逐条位置校验、与作者一一对应（Ryan Gould 为博客长文、无链接；Kristina Vega 与 Sandra Iheuwa 两条 IG 帖页 curl 返回 200、为登录墙壳、直链未公开），作者与直链以 cwybruce 第 69 期摘要为准；musewins 10 条卡片经站内 CASES 数据核实标题、作者、handle 与直链（Edition No. 45、2026-12-03，第 1–10 位为本批，第 11 位起为昨日已收批次），9 条直链（1 条 X + 6 条 Threads + 2 条 IG）curl 全部返回 200，其中 X 帖页含 "civic engagement" 正文、Snowflake 推算发帖为 2026-12-02 21:55（北京时间），两条 IG reel 页含 shortcode，Threads 帖页只返回 JS 壳、作者与直链以 musewins 站内卡片为准；金额均为作者自报、未独立核验；musewins 10 条日期按 12-03 批次归档计。未收录：cwybruce 第 69 期已排除的品牌合作与推广口径（Dani Dazey、Ifeoluwa #Metapartner、Sabina Jacobs、Aalayshia Lott、Casey、Ashley Howard 四条 IG 均开场即说明 partnering with Meta；Crosbie、Sabrina Karim 两条结尾均为推广卡；Mahi Chaurasia 推广口吻较重、无硬数字；Sahed TV、Howls over Baaz 两条为路透实测复述、与第 68 期同一源头；Zehra Öney、Ryan Keith 两条为功能解说、无个人实测；Julie Tan 为官方活动体验；Juan Lombana 与第 66 期同一周数据、单源口径；各路 Muse Charm 开售转述与本期行业观察同一源头；Meta Newsroom 虚构报纸轮播与第 68 期同一源头；Lispresso 英国上线解说与第 63 期官方口径同一源头）；2 组行业观察不收录（Muse Charm 12-01 开售、只能问 Muse 买 + Gurman 一周实测；Muse 个人 agent 横评第一 8.4/10、Muse Wonder 助手榜第二 7.8/10）；X 侧：Watchlist 20 个账号逐一抽查（子代理单帖页逐条核对），窗口内唯一提及 Muse 的是 @raunaqbn 12-03 三条 Muse Charm 相关帖（"I was lucky enough to be a part of the team that brought Muse charm to life!" 等），均为 Meta 团队成员讲自家产品、无具体任务结果，未收录；其余窗口内帖子为比特币/后量子加密、Gemini 4、Grok Bot、特斯拉、美股等，3 个账号主页仍 404（@williamgeronco、@Yairyup、@tobeleidycrea，与昨晚相同）；Reddit 本站仍不可达（old.reddit 302、www.reddit 403），搜索未见 12-03 新帖；Instagram 搜索未见窗口内新玩法（Kristina Vega 与 Sandra Iheuwa 两条 reel 直链搜索未果、按 🟡 收录）；Threads 搜索未见窗口内新玩法；FB 未见新分享。站况：cwybruce 日报第 69 期（2026-12-03）；musewins 12-03 批次 10 条（新收 10 条，与 cwybruce 重合 0 条）；17muse 最新仍为 11-30 复仇者联盟中间位子（已收）、无新案；musecases 最新仍为 2026-11-23、无新批次；shipwithmuse 总数 1107，新归档 1 条（#1107 Muse in a Bottle）为匿名 GitHub listing、无社交平台原帖、无作者 handle，按往例不收；messagingagents 仍为 72 条 X 直链、最新 2026-09-29，确认停更；agentstacklist 无 Muse 内容；Issues 自查：0 条 new-case 标签投稿。缺口：messagingagents 另有 37 条 9 月旧帖直链不在去重表内，其中 14 条库中无对应标题，属历史遗留补录、非过去 24 小时新增，待另行逐条核验后再定；shipwithmuse 首页轮换的生活类 builds 无直链与日期、无法按标准核验；Reddit 本站仍不可达（改走聚合站交叉覆盖）。总 692。
 
 <details>
-<summary>展开查看更早的 50 条更新记录</summary>
+<summary>展开查看更早的 51 条更新记录</summary>
+
+- **2026-12-03**：新增 15 个案例（cwybruce 第 68 期 5 条 + musewins 12-02 批次 10 条：Chaintech 支付老兵第一次让软件刷卡、四件直播设备 $155.78、10 分钟办完、首单返现 $25；路透社购物实测 $200 预算给 5 人买礼物、11 次结账撞墙、只有 2 件准时到；Harry Jowsey 56,110 封未读邮件、总数其实是 73,224 封；Kelsey Miller Simas 全家五人圣诞清单、拍张照就能加一件；Live Bearded 87,000 条顾客评价、几分钟做完 SWOT（9-29 补录）；Clifford 'Silq' Shannon 六角色 AI 销售部；Amy Erz 首个 Ray-Ban Display 应用完全用 Muse 搭建；yuka 任务赚积分、给 AI 角色换装、首购一杯奶油苏打；そうこ 想要 2chan 风 App、得了个日本史年表；江村淳平课后兴趣班搜索 App；Mitsuhiro Kamano DJ 歌单转换器；NICO 投稿流程每天只要 30 分钟；ｻｴﾐ 自己的娱乐 App「SAEMI PLAY」；aym 孩子的日记 App、连手写作业抄没抄都能标记；おむ 一年收据、几分钟变成完美台账、零错误）。12 条标 ✅、3 条标 🟡（Chaintech 博客、路透社实测与 Live Bearded Inc. 报道均为纯网页文章来源、按规则不附链接，仅保留作者文本）。核验：cwybruce 5 条内容经 digest 原始 HTML 逐条位置校验、与作者一一对应（Harry Jowsey 与 Kelsey Simas 两条 reel 页 curl 实读 200、含 shortcode 与作者 handle；Chaintech、路透社、Live Bearded 三条为网页文章、无链接），作者与直链以 cwybruce 第 68 期摘要为准；musewins 10 条卡片经站内 JSON-LD ItemList 核实标题、作者与直链（Edition No. 44、2026-12-02，第 1–10 位为本批，第 11 位起为昨日已收批次），12 条直链（3 条 IG + 9 条 Threads）curl 全部返回 200，帖页只返回 JS 壳、作者与直链以 musewins 站内卡片为准；金额均为作者自报、未独立核验；musewins 10 条日期按 12-02 批次归档计（其中 Clifford Shannon IG 页内日期核实为 2026-12-01）。未收录：cwybruce 第 68 期已排除的品牌合作与引流口径（Dani Austin Ramirez、Olivia Tiedemann、Maddy Novich 三条 IG 均为官方活动或推广口吻；@horionxx、@sipid 两条 Threads 带邀请码引流或无可核细节；Sarthak Ahuja"$3,500 车险"为 Joseph Devoy 旧案复述；Max.Clips23、Lena、Bloomberg Business、Meta Newsroom、@museai.cases、Md Sahidul Islam Sahed 均为旧案复述、官方素材或无个人实测；Mulholland Grocery"拍照报工时、省 15 分钟"数字太小）；2 组行业观察不收录（DataDome 黑五 agent 流量数据、IG 收藏按钮接进 Muse 为官方功能口径）；X 侧：Watchlist 20 个账号逐一抽查，窗口内无新的可收录 Muse 玩法帖（@MattPRD 转发 @Muse 官方"让 Muse 帮你买 Muse Charm"为官方口径转发、无具体任务结果，未收录；其余窗口内帖子为巴菲特逝世悼念、OpenAI 估值、股票市场新闻），3 个账号主页仍 404（@williamgeronco、@Yairyup、@tobeleidycrea，与昨晚相同）；Reddit 本站仍不可达（curl 403、browser.open 策略拦截），搜索未见 12-02 新帖；Instagram 搜索结果多为乐队 Muse 同名内容；Threads 搜索未见窗口内新玩法；FB 未见新分享。站况：cwybruce 日报第 68 期（2026-12-02）；musewins 12-02 批次 10 条（新收 10 条，与 cwybruce 重合 0 条）；17muse 最新仍为 11-30 复仇者联盟中间位子（已收）、无新案；musecases 最新仍为 2026-11-23、无新批次；shipwithmuse 总数 1106，新归档 5 条（#1102–#1106）均为匿名 GitHub/站点 listing、无社交平台原帖、无作者 handle，按往例不收；messagingagents 仍为 72 条 X 直链、最新 2026-09-29，疑似停更；agentstacklist 无 Muse 内容；Issues 自查：0 条 new-case 标签投稿。缺口：messagingagents 另有 37 条 9 月旧帖直链不在去重表内，其中 14 条库中无对应标题，属历史遗留补录、非过去 24 小时新增，待另行逐条核验后再定；shipwithmuse 首页轮换的生活类 builds 无直链与日期、无法按标准核验；Reddit 本站仍不可达（改走聚合站交叉覆盖）。总 679。
 
 - **2026-12-02**：新增 20 个案例（cwybruce 第 67 期 9 条 + musewins 12-01 批次 10 条 + Threads 独立发现 1 条：Premal Tailor 三个人 $150 科技礼物单、2 分钟列好、每周查价到 12 月中旬；Maria Arriaga 两个娃各 $75、买完逐项打勾（新 reel，与 #477 的 11-20 reel 不同）；Amy Watkins 每天早上 8 点晨间审计；Rudy M Cuyugan 两周账单表、按过道排的购物单、维修手册库；Junia Janvier 收件箱自动分类 + 晨间简报 + 夜间对账；Brandon Carter 会议录音进 Notion、任务自动分人（与 #457 同作者不同案）；@otomo_restart_log 37,000 封 Gmail 整理 + 退订；BBC 记者 Thomas Germain 一周杂事一次交代、订阅砍 $31；damonh 给 Muse 立员工手册、搭 4 个 Spaces 工作台；Deep Policy Tech 市況判断 App + 日经寄与度自动表；纸巾随水冲走小红书保存整理；Craftbase iPhone 健康连动健身 App；yamoto_work 家计簿 App 对话养成；yoko 任务管理 App、11 月 28 日起用突破三日坊主；でんでん冰箱库存 App、拍照记库存 + 每晚献立；@corpenpremier cross-link skill 首席幕僚五层记忆；@richrunstrack AI 教练 Lamont 编三级跳训练；@marina_hamazaki 账号停用申诉、Muse 帮她接通 Meta 人工客服（是否恢复未说明）；りんママ忘了的 Threads 分析看板；Rana Artisana IG 文案 + 20 图排期 + Threads 精简版自动发布）。17 条标 ✅、3 条标 🟡（Thomas Germain BBC 专栏、damonh 中文博客与 りんママ note 均为纯网页文章来源、按规则不附链接，仅保留作者文本）。核验：cwybruce 9 条链接经 digest 原始 HTML 逐条位置校验、与作者一一对应（Maria Arriaga 11-30 reel DgWn9doREdb 与 11-20 reel Df93Jv5AEDX 不同码、确认非重复），IG 三条 reel 页 curl 实读 200、含 shortcode 与作者 handle，Threads 两条 curl 返回 200、帖 ID 核实（otomo 帖页内含日文正文），FB 三条 curl 返回 200（群组帖与 reel），作者与直链以 cwybruce 第 67 期摘要为准；musewins 10 条卡片经站内静态 HTML 与 JSON 核实标题、作者、handle 与直链，9 条 Threads 帖页 curl 均返回 200，帖页只返回 JS 壳、作者与直链以 musewins 站内卡片为准；Rana Artisana 帖页 curl 返回 200、帖 ID 核实，日期 2026-11-30 经搜索结果核实；金额均为作者自报、未独立核验；musewins 10 条日期按 12-01 批次归档计。未收录：cwybruce 第 67 期已排除的品牌合作与引流口径（Brianna Jackson、Rachael Russell Saiger、Gabby Mauro、Michele Paiva 四条 IG 均明确说明 partnering with Meta；Laura Anderson"月入 $8–12 万、每月只工作 10 小时"无凭证；Sarthak Ahuja"$3,500 车险"为 Joseph Devoy 旧案复述；Casey Robinson 截图与第 63 期同一作者同一批截图二次转载；empowerailabs 假收据摆拍；Katy Watson 模拟对话；Zachary Burr Abel、Brendan Boyd 评论领提示词引流；@muse 官方假日购物轮播为广告素材）；3 组行业观察不收录（Uber Courier + Gopuff + Expedia 连接器上线为官方公告口径；@muse 官方 Eric Rubens 马德里行程 + 扫收据记账 $860+ 为官方演示短片；Adam Mosseri 创作者三办法为官方口径）；X 侧：10 轮关键词搜索无 24 小时内可收录新案，@alexandr_wang 11-30"下载量破 2000 万"为官方数据帖、非用户玩法，@trungtphan 11-28 七 agent 黑五购物比价（收到 24 台平板电视）超出窗口且为横评测试，Agents-101 转述的印度杂货店打电话找姜黄叶（11-23）超出窗口、且无 X 直链，@LukeEure 感恩节幻觉事件为负面轶事、非玩法；Reddit 本站仍不可达（curl 403、browser.open 策略拦截），搜索未见 12-01/12-02 新帖；Instagram 12-01 搜索结果多为乐队 Muse 同名内容；Threads 12-01 @alex.compound 排名截图与 @reutersjapan 转载文章链接均非玩法；FB 官方 "Jingle" 圣诞电影夜与 Ryutaro Kasahara 科普视频均非真实用户分享。站况：cwybruce 日报第 67 期（2026-12-01）；musewins 12-01 批次 10 条（新收 10 条，与 cwybruce 重合 0 条）；17muse 最新仍为 11-30 复仇者联盟中间位子（已收）、无新案；musecases 最新仍为 2026-11-23、无新批次；shipwithmuse 总数 1102（+1，最新 build 无日期与直链、无法按标准核验）；messagingagents 仍为 72 条 X 直链、最新 2026-09-29，疑似停更；agentstacklist 无 Muse 内容；Issues 自查：0 条 new-case 标签投稿，12-01 新增 10 条 open 全是邀请码投稿。缺口：messagingagents 另有 37 条 9 月旧帖直链不在去重表内，其中 14 条库中无对应标题，属历史遗留补录、非过去 24 小时新增，待另行逐条核验后再定；shipwithmuse 首页轮换的生活类 builds 无直链与日期、无法按标准核验；Reddit 本站仍不可达（改走聚合站交叉覆盖）。总 664。
 
