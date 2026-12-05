@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 710,
-    "updated": "2026-12-05",
+    "count": 717,
+    "updated": "2026-12-06",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -9911,6 +9911,97 @@
       "d": "给 Meta 的新 AI 智能体 Muse 布置了 5 项真实业务任务：回 WhatsApp 上的客户、排一周内容计划、自己做了 5 页 PPT、整理日历（动手前先问）、回答大问题“AI 能不能替代人”；她的结论：日常事务的好帮手，但决定还是人来做；这是系列第 1 期。",
       "de": "She gave Muse five real business tasks — answered a client on WhatsApp, planned her content week, built a 5-slide presentation on its own, organized her calendar and asked before acting, and answered the big question: can AI replace a human? Her verdict: a great assistant for the routine, but the decision is still yours. Part 1 of a series.",
       "m": null
+    },
+    {
+      "t": "休斯顿退休老爸的收件箱里翻出 $54.11 退款，电话取消订阅一年再省约 $500",
+      "te": "A retired Houston dad's inbox hid a $54.11 refund — plus ~$500/yr from phone-cancelled subscriptions",
+      "c": "money",
+      "a": "Bob Lindsey（休斯顿退休技术爱好者；KUT/NPR 2026-12-04 报道）",
+      "ae": "Bob Lindsey (retired techie dad in Houston; KUT/NPR report, 2026-12-04)",
+      "x": null,
+      "b": "cross",
+      "r": "$54.11 退款到手 + 电话取消/谈低订阅一年省约 $500",
+      "re": "$54.11 refund landed, plus ~$500/yr from phone-cancelled subscriptions",
+      "d": "让 Muse 清理旧邮件，Muse 从收件箱翻出两封邮件：他之前约 $70 买的衬衫，同款正在打折；Muse 建议他找客服要求价格匹配，被拒后又帮他写了“一次性例外”的话术，客服给了 $54.11 退款；他又让 Muse 打电话取消一个订阅、谈低另一个，一年省约 $500。",
+      "de": "He asked Muse to clear out old emails; it surfaced two: dress shirts he'd bought for ~$70, now on sale cheaper. Muse suggested a price match; after the store said no, it drafted a one-time courtesy-exception script — and the $54.11 refund landed. He then had Muse call to cancel one subscription and negotiate another down, saving ~$500 a year."
+    },
+    {
+      "t": "6 件圣诞礼物 $369.70：一个商店网站都没打开，收据和它报的价一分不差",
+      "te": "Six Christmas gifts, $369.70 — without opening a single store website; every receipt matched the quoted price to the cent",
+      "c": "shopping",
+      "a": "Ryan Gould（All About Muse 博客，2026-11-30）",
+      "ae": "Ryan Gould (All About Muse blog, 2026-11-30)",
+      "x": null,
+      "b": "cross",
+      "r": "6 件礼物 $369.70，收据和它报的价一分不差",
+      "re": "Six gifts for $369.70, every receipt matched the quote to the cent",
+      "d": "网购星期一实测：让自己的 Muse “HANK”在没打开任何商店网站的情况下买齐 6 件圣诞礼物——女友要的 Brother 激光打印机 $124.99（到手 $133.27）、弟弟的 Elgato Stream Deck Neo $79（到手 $84.23）、费城人队纪念牌 $42.64，三件走沃尔玛官方连接器；Athleta 斜挎包与收纳包各 $34.78、Alo 手套 $40，三件走浏览器在无连接器的店下单；下单前先弹批准卡，连接器订单是精确总额、浏览器订单是“上限总额”；先比价确认沃尔玛仍是最低，Athleta 结账时自己找了 PLUS15 码又省 $4.88。",
+      "de": "On Cyber Monday his Muse “HANK” bought six Christmas gifts without him opening any store site: a Brother laser printer $124.99 ($133.27 delivered), an Elgato Stream Deck Neo $79 ($84.23), a Phillies plaque $42.64 via Walmart's connector; an Athleta crossbody and pouch $34.78 each and Alo gloves $40 via the browser at stores with no connector. Connector orders show an exact total on the approval card, browser orders a max total; HANK paused an order to check other stores and confirmed Walmart was still cheapest, and found a PLUS15 code saving $4.88 at Athleta."
+    },
+    {
+      "t": "一张照片发过去，最低价 $66.75：感恩节想买的包没下手，回家让它比价",
+      "te": "She sent a photo of the bag — lowest price $66.75: the Thanksgiving tote she passed on in-store",
+      "c": "shopping",
+      "a": "Aarna Kuttistories（Facebook，2026-12-03）",
+      "ae": "Aarna Kuttistories (Facebook, 2026-12-03)",
+      "x": "https://www.facebook.com/reel/1708648820145237/",
+      "b": "ok",
+      "r": "拍照比价找到最低价 $66.75，菜谱和一日游顺手也问了",
+      "re": "Photo price check found the $66.75 low; recipe and day trips came along for free",
+      "d": "感恩节想买个包、嫌贵没下手，回家把一张 Michael Kors Jet Set 旅行托特包的照片发给自己的 Muse “Aari”，Aari 全网搜了一圈，报出最低价 $66.75 与商品详情；她又顺手问了一道安得拉风味 sambar 的做法，再问去哪买这些料；最后还让它推荐了达拉斯附近的平价一日游（沃斯堡、葡萄藤、格伦罗斯、韦科）。",
+      "de": "She'd eyed a bag over Thanksgiving but balked at the price; at home she sent her Muse “Aari” a photo of a Michael Kors Jet Set travel tote, and it searched the web and reported the lowest price, $66.75, with product details. She then asked for an Andhra-style sambar recipe and budget day trips near Dallas (Fort Worth, Grapevine, Glen Rose, Waco)."
+    },
+    {
+      "t": "Charm 实测：四件杂事约 30 分钟办完，但它也会卡、会发热，$299 这个价劝你等等",
+      "te": "Charm hands-on: four errands done in ~30 minutes — but it lags, heats up, and at $299 he'd wait",
+      "c": "shopping",
+      "a": "Ty Farrago（@ty.farrago，Instagram，2026-12-03）",
+      "ae": "Ty Farrago (@ty.farrago, Instagram, 2026-12-03)",
+      "x": "https://www.instagram.com/reel/DggC47zOC41/",
+      "b": "ok",
+      "r": "四件杂事约 30 分钟办完；但会卡、会发热，$299 劝等等",
+      "re": "Four errands in ~30 minutes — but lag, heat, and $299 means wait",
+      "d": "拿着 $299 的 Muse Charm 实测了一圈——按住按钮说话就行：查 Airbnb 住宿、跟 eBay 订单、从邮件里找 HOA 管理员、翻收件箱找船坞钥匙，他估摸省了约 30 分钟；设备自带 Verizon 5G（首年免费、之后约 $10/月），设好后不用手机也能用；短板：连续说 10–15 分钟后会卡、还会发热，认为软件更新能修；结论是 $299 偏贵、建议等一等，觉得卖 $200 左右才合理。",
+      "de": "Testing the $299 Muse Charm: hold the button and talk — it checked an Airbnb stay, followed an eBay order, found his HOA manager in email and boat-launch keys in his inbox, saving ~30 minutes by his estimate. Built-in Verizon 5G (free first year, ~$10/mo after) means no phone needed once set up. Downsides: lag and heat after 10–15 minutes of continuous talk, which he expects a software update to fix; at $299 he says wait, ~$200 would be fair."
+    },
+    {
+      "t": "巴西上线第一天，她先让它查了谁没回关我：比价约车能走，取关它只给清单",
+      "te": "Brazil launch day one: she asked who doesn't follow her back — price checks and rides work, unfollows stay a list",
+      "c": "productivity",
+      "a": "Joy Macedo（@joysmacedo，Instagram，2026-12-03，葡语）",
+      "ae": "Joy Macedo (@joysmacedo, Instagram, 2026-12-03, in Portuguese)",
+      "x": null,
+      "b": "cross",
+      "r": "巴西上线首日实测：比价、下单、约车都能走；取关只给清单、不直接动手",
+      "re": "Brazil launch-day test: price checks, orders and rides work; unfollows stay a list",
+      "d": "巴西上线当天她提前拿到权限实测——让 Muse 分析自己的 Instagram，列出“关注了你、你没回关”的人和近 90 天播放最高的视频；又试了 Magalu、O Boticário、Renner、Ticketmaster、Localiza 等本地接入，比价、下单、约车都能走 Muse，Gmail 与日历也接了；她也试了边界：取关这类动作 Muse 只给清单、不直接动手。",
+      "de": "On Brazil's launch day she got early access and tested it: Muse analyzed her Instagram, listing who follows her without a follow-back and her top videos of the last 90 days; then Magalu, O Boticário, Renner, Ticketmaster and Localiza — price checks, orders and rides all worked through Muse, with Gmail and calendar connected. One boundary: unfollows only produce a list, Muse won't do them."
+    },
+    {
+      "t": "让 Muse 打电话给两家印刷店问贴纸报价：一家挂了电话，一家报 $75/100 张",
+      "te": "He had Muse phone two print shops for a sticker quote — one hung up, one quoted $75 per 100",
+      "c": "business",
+      "a": "Ryan Gould（All About Muse 博客，2026-12-04）",
+      "ae": "Ryan Gould (All About Muse blog, 2026-12-04)",
+      "x": null,
+      "b": "cross",
+      "r": "两通电话问到一家实价：$75/100 张，可 100% 易货支付",
+      "re": "Two calls, one real quote: $75 per 100, 100% barter accepted",
+      "d": "12 月 4 日，他的 Muse “HANK”让电话助手 Hailey 给两家印刷店打电话，问 2 英寸圆形全彩模切贴纸（含 logo 与二维码）500 张与 1,000 张的报价、希望走 BarterPays 易货网络支付；每次通话前 Muse 都先弹批准卡——列明商家、电话与“只询价、不下单、不答应任何收费”；第一家在 Toms River 的印刷店 15:59 打过去，按 2 进印刷部门后对方一句“我们不做贴纸”就挂了；第二家新泽西的招牌贴纸店 16:02 打过去，店主亲自接，报 $75/100 张、全彩模切、可 100% 易货支付、马上能发货。",
+      "de": "On December 4 his Muse “HANK” had its phone agent Hailey call two print shops for a quote on 2-inch round full-color die-cut stickers (logo + QR code), 500 and 1,000 units, hoping to pay via the BarterPays barter network; each call got its own approval card — business, number, purpose, “quote only; do not place an order or agree to any charge”. The first shop, in Toms River, said “we don't do stickers here” and hung up after he pressed 2 for the print department; the second, a North Jersey sign shop, quoted $75 per 100, full-color die-cut, 100% barter, ready right away."
+    },
+    {
+      "t": "每天早上 6 点，它做一档晨间电台：天气、日程、新闻，再加 5 首歌",
+      "te": "Every morning at 6 AM it makes a radio show: weather, schedule, news — plus five songs",
+      "c": "content",
+      "a": "Tossy（@tossy0616，Threads，2026-12-01）",
+      "ae": "Tossy (@tossy0616, Threads, 2026-12-01)",
+      "x": "https://www.threads.com/@tossy0616/post/DgZ0FiLkdit",
+      "b": "ok",
+      "r": "每天 6 点一档晨间电台自动做好：天气、日程、新闻、5 首歌全齐",
+      "re": "A 6 AM radio show, made daily: weather, schedule, news, five songs",
+      "d": "让 Muse 每天早上 6 点自动做一档晨间电台“おはようSUN”：汇总宫崎县都城市的天气、全家日程与当天新闻，写好脚本、用两个 AI 声音（Sora 与 Hikari）对谈录制，再挑 5 首晨间歌曲、生成 Apple Music 歌单，一并注册进自制的 App“ほっと鍋FM”推送；还有一段是两人一起定“今天先干的一件事”；全程不用写代码，每天一句话就办到。",
+      "de": "Muse produces a daily 6 AM morning radio show, “おはようSUN”: Miyakonojo weather, the family schedule and the day's news, scripted and recorded as a back-and-forth by two AI voices (Sora and Hikari), plus five morning songs compiled into an Apple Music playlist — all delivered through the homemade app “ほっと鍋FM”, including a segment where the two hosts pick the one thing to do first today. No coding, just a word each morning."
     }
   ]
 }
