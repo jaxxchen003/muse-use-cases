@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 738,
-    "updated": "2026-12-07",
+    "count": 747,
+    "updated": "2026-12-08",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -10275,6 +10275,123 @@
       "re": "A talking doll avatar, a morning briefing, and a little game — all by chatting",
       "d": "原以为 AI 只是上班族用的东西，老公推荐她试了 Muse：把玩偶照片变成会说话的头像——句尾加“わん”、自称“わんころ”、说话开朗活泼，“AI わんころ”就此诞生；每天早上它会递一份简报：天气、气温、日历与邮件；她还只靠聊天做了一个轻量小游戏，家人很喜欢。",
       "de": "An AI beginner who once thought AI was only for working people: her husband recommended Muse, and she gave it a try. She turned a photo of her doll into a talking avatar — prompts: end sentences with “わん”, first person “わんころ”, bright and lively way of speaking — and “AI わんころ” was born. Every morning it gives her a briefing: weather, temperature, calendar and email. She also built a light game just by chatting, and her family liked it."
+    },
+    {
+      "t": "酒店 900 降到 550：第一次用 Muse 就订到黑五价酒店，省 350",
+      "te": "Muse found her a hotel for 550 instead of 900 on her first try — Black Friday price, booked on the official site",
+      "c": "travel",
+      "a": "ov.kooo（帖子账号 @foryuii_，Threads，2026-12-07）",
+      "ae": "ov.kooo (post account @foryuii_, Threads, 2026-12-07)",
+      "x": "https://www.threads.com/@foryuii_/post/DgmXIqTEZvv",
+      "b": "ok",
+      "r": "原价 900 的酒店 550 拿下，省 350",
+      "re": "A 900 hotel for 550 — Black Friday price on her first try",
+      "d": "第一次用 Muse，先接上 Expedia，提要求\"景点方便、价格合理、1000 以下\"；按 Muse 指引去酒店官网下单，结算时黑五折扣自动生效。",
+      "de": "First time using Muse, she connected Expedia and asked for something convenient for sightseeing, reasonably priced, under 1000; Muse pointed her to the hotel's official site to book, and the Black Friday discount applied at checkout — a 900 hotel for 550, in a great location."
+    },
+    {
+      "t": "镰仓—江之岛一日游：Muse 排好全程，她逐条核对 8 段交通和票价",
+      "te": "She had Muse plan a Kamakura–Enoshima day trip, then checked all 8 transit legs and fares against official sources",
+      "c": "travel",
+      "a": "えま｜Museニュース（@emma_muse_news，Threads，2026-12-07）",
+      "ae": "えま｜Museニュース (@emma_muse_news, Threads, 2026-12-07)",
+      "x": "https://www.threads.com/@emma_muse_news/post/DgkWnhwkfMw",
+      "b": "ok",
+      "r": "一日游计划做好，8 段交通和票价逐条核对过",
+      "re": "Day-trip plan done, all 8 transit legs and fares checked",
+      "d": "让 Muse 生成镰仓—江之岛一日游全程计划；再把 8 段交通时间和票价逐一对照官方来源核查偏差。",
+      "de": "Muse built the full Kamakura–Enoshima day-trip plan; she then checked each of the 8 transit times and fares against official sources, logging the drift item by item."
+    },
+    {
+      "t": "拍一张乱糟糟的出行清单照片，Muse 变成逐日计划 + 打包清单，10 分满分零压力",
+      "te": "A photo of a messy to-do list became a day-by-day trip plan and packing checklist — she rates it 10/10, zero stress",
+      "c": "travel",
+      "a": "Ekaterina Lovik（Instagram，2026-12-07）",
+      "ae": "Ekaterina Lovik (Instagram, 2026-12-07)",
+      "x": "https://www.instagram.com/reel/Dgl4BT9Mx27/",
+      "b": "ok",
+      "r": "清单照片变逐日计划 + 打包清单，自评 10/10、零压力",
+      "re": "Messy list photo → day-by-day plan + packing checklist, 10/10",
+      "d": "出行前待办清单一团糟，拍张照片发给 Muse；它整理成逐日计划和打包清单，打包时逐项打勾就行。",
+      "de": "Before a trip, her to-do list was a mess; she photographed it and sent it to Muse, which turned it into a day-by-day plan and a packing checklist — just tick things off while packing."
+    },
+    {
+      "t": "卡车司机的小冰箱：报出库存和出车天数，Muse 配成正经饭菜，少花钱、吃得好",
+      "te": "A trucker's mini-fridge, turned into real meals: stock plus days on the road, and Muse plans the food",
+      "c": "productivity",
+      "a": "TruckerChris（@truckerchris02，Threads，2026-12-07）",
+      "ae": "TruckerChris (@truckerchris02, Threads, 2026-12-07)",
+      "x": "https://www.threads.com/@truckerchris02/post/Dgl6LJ_D8yJ",
+      "b": "ok",
+      "r": "冰箱库存变按天配餐，省钱、吃得好、少一件操心事",
+      "re": "Fridge stock → day-by-day meals: cheaper, better, less to think about",
+      "d": "把小冰箱里有什么、这次出车几天发给 Muse，让它按天配餐；照着配好的菜单吃，不再临场乱买零食。",
+      "de": "He told Muse what was in his cab's mini-fridge and how many days this run would take, and it planned proper meals day by day — no more living on snacks, cheaper, better food, and one less thing to think about after a shift."
+    },
+    {
+      "t": "足球场边当妈：Muse 帮她管工作日程、社媒内容和日常待办",
+      "te": "Mom on the soccer sidelines: Muse runs her work schedule, social content and daily to-dos",
+      "c": "productivity",
+      "a": "Dana Ivy Garrett（Instagram，2026-12-07）",
+      "ae": "Dana Ivy Garrett (Instagram, 2026-12-07)",
+      "x": "https://www.instagram.com/reel/DgknhIayzEF/",
+      "b": "ok",
+      "r": "工作日程、社媒内容、日常待办全交给 Muse 管",
+      "re": "Work schedule, social content and to-dos — all run by Muse",
+      "d": "在 Muse 应用里自定义连接的应用和托管事项，把工作排期、社媒内容、日常待办都交给它，自己坐在足球训练场边等孩子。",
+      "de": "Sitting on the sidelines at soccer practice, she has Muse run her work schedule, social content and daily to-dos — she picks which apps to connect and what to hand over."
+    },
+    {
+      "t": "冰箱照片定晚饭、邮件顺手办完：她的 Muse 连整个周五都门儿清",
+      "te": "Dinner from a fridge photo, email done, Friday sorted — her Muse knows the whole day",
+      "c": "productivity",
+      "a": "Bridget Ryan（Instagram，2026-12-07）",
+      "ae": "Bridget Ryan (Instagram, 2026-12-07)",
+      "x": "https://www.instagram.com/reel/DgoL08aO386/",
+      "b": "ok",
+      "r": "冰箱照片定晚饭，邮件也办了，周五全程清楚",
+      "re": "Dinner from a fridge photo, email done, Friday sorted",
+      "d": "拍张冰箱照片就定好晚饭；同一次会话里让它处理邮件、同步周五行程。",
+      "de": "A photo of the fridge settled dinner, the email got handled, and the whole Friday was clear to her Muse."
+    },
+    {
+      "t": "周日中午开冰箱没主意：Muse 从她收藏的 IG 食谱里挑今晚能做的菜，只列缺的东西",
+      "te": "No idea what to cook on a Sunday: Muse picked tonight's dish from her saved Instagram recipes and listed only what's missing",
+      "c": "productivity",
+      "a": "camel.72956811（Threads，2026-12-07）",
+      "ae": "camel.72956811 (Threads, 2026-12-07)",
+      "x": "https://www.threads.com/@camel.72956811/post/Dgl6o2Jjfpf",
+      "b": "ok",
+      "r": "收藏食谱里挑出今晚能做的菜，购物清单只列缺的东西",
+      "re": "Tonight's dish picked from saved recipes; list shows only what's missing",
+      "d": "让 Muse 翻她 IG 收藏的食谱帖，挑一道今晚能做的；生成购物清单时自动去掉家里已有的，只列缺的。",
+      "de": "At noon on a Sunday, staring at the fridge with no idea, she had Muse look through the recipes she'd saved on Instagram and pick one she could cook tonight — the shopping list left out everything she already had at home and listed only what was missing."
+    },
+    {
+      "t": "赛博朋克\"Hacker Den\"总部：Muse 建了一个可视化第二大脑，5 秒看清所有项目状态",
+      "te": "He built his Muse a cyberpunk headquarters: a visual second brain that shows every project's status in 5 seconds",
+      "c": "dev",
+      "a": "Mike Joblonski（Facebook，2026-12-07）",
+      "ae": "Mike Joblonski (Facebook, 2026-12-07)",
+      "x": "https://www.facebook.com/groups/museagentusers/permalink/1183130111326506/",
+      "b": "ok",
+      "r": "可视化第二大脑：5 秒看清所有项目状态",
+      "re": "A visual second brain: every project's status in 5 seconds",
+      "d": "让 Muse 在 Spaces 里建一个赛博朋克\"Hacker Den\"总部：每个 agent 和项目各有一间房，墙上挂真实状态板——项目状态、阻塞项、待 QA、已完成；每完成一项任务，书架上多一个奖杯；新 agent 加入就给它一张桌子。",
+      "de": "He had Muse build a cyberpunk \"Hacker Den\" headquarters in a Space: every agent and project gets its own room, with a live status board on the wall — what's moving, what's blocked, what's in QA, what's done — and every finished task adds a trophy to the shelf; a new agent joining gets a desk. One glance and in 5 seconds you know what's moving and what's stuck."
+    },
+    {
+      "t": "一句话让 Muse 给副业做了个记账屏：记录有了地方，记起来就容易了",
+      "te": "One sentence got his side job a record screen: now there's a place for the numbers, so tracking is easy",
+      "c": "dev",
+      "a": "トモ｜Claudeと副業0→1進行中（@tomo_claude_work，Threads，2026-12-07）",
+      "ae": "トモ｜Claudeと副業0→1進行中 (@tomo_claude_work, Threads, 2026-12-07)",
+      "x": "https://www.threads.com/@tomo_claude_work/post/Dgmswc4G1JZ",
+      "b": "ok",
+      "r": "一句话做出副业记账屏，记账变容易了",
+      "re": "One sentence → a record screen for the side job; tracking is easy now",
+      "d": "直接跟 Muse 说\"给我做个记账的画面\"，副业就有了专门记录的地方；用生成的专用屏记流水，不再随手散记。",
+      "de": "One sentence — \"make me a screen for tracking my side job\" — and his side business had a dedicated place for its records; he logs the numbers there instead of scattering notes."
     }
   ]
 }
