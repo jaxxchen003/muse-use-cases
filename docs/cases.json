@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 997,
-    "updated": "2026-12-18",
+    "count": 1003,
+    "updated": "2026-12-19",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -13642,6 +13642,84 @@
       "re": "Askable, logged, runs at zero cost",
       "d": "5 个 dial 各有 baseline，事件写原因日志，每晚 12:10 衰减 25%，约 45% 夜晚随机动 2-5 点并标注",
       "de": "Five dials with baselines, reasons logged, 25% nightly decay at 12:10, ~45% of nights a labelled random 2-5 move"
+    },
+    {
+      "t": "丈夫常不在家，Percy 绕带娃窗口排一周训练",
+      "te": "Training week scheduled around childcare windows",
+      "c": "productivity",
+      "a": "Charlie Watson（@therunnerbeans，Instagram，2026-12-17）",
+      "ae": "Charlie Watson (@therunnerbeans, Instagram, 2026-12-17)",
+      "x": "https://www.instagram.com/reel/DhCkf39ioSc/",
+      "b": "ok",
+      "r": "一周训练课表落地、终于能坚持",
+      "re": "Full training week landed and stickable",
+      "d": "连上日历绕带娃窗口与伴侣出行排训练，另订 Pilates 课、按食谱出购物清单、起草教练短信",
+      "de": "Calendar connected; training fitted around childcare and partner travel, Pilates booked, recipe shopping lists and coach texts drafted"
+    },
+    {
+      "t": "用 Muse 当 agency，还能直接改原帖文案",
+      "te": "Muse as agency, edits captions directly",
+      "c": "content",
+      "a": "Anita Wang（@missanitawang，Instagram，2026-12-17）",
+      "ae": "Anita Wang (@missanitawang, Instagram, 2026-12-17)",
+      "x": "https://www.instagram.com/reel/DhCr8GMsgUm/",
+      "b": "ok",
+      "r": "不用打开 IG 就能改文案",
+      "re": "Captions edited without opening Instagram",
+      "d": "查没回关名单并按个人号/商家号分类，分析粉丝构成，诊断低触达 Reel 并直接更新文案",
+      "de": "Non-follow-backs listed and sorted, follower split analysed, weak Reels diagnosed and captions updated in place"
+    },
+    {
+      "t": "1,000 多条狗零食收藏变 7 条 PDF，她真烤了",
+      "te": "1,000+ saved dog-treat recipes became a 7-recipe PDF",
+      "c": "productivity",
+      "a": "Levi 的主人（@thebulldoglevi，Instagram，2026-12-16）",
+      "ae": "Levi's owner (@thebulldoglevi, Instagram, 2026-12-16)",
+      "x": "https://www.instagram.com/reel/Dg_blsMt6zc/",
+      "b": "ok",
+      "r": "7 条食谱 PDF，她照着烤了",
+      "re": "7-recipe PDF, one actually baked",
+      "d": "翻 1,000 多条收藏汇总狗零食食谱，7 条分类附来源做成 PDF，配料与署名齐全",
+      "de": "Over 1,000 saves compiled into seven categorised recipes with sources as a PDF, ingredients and credits included"
+    },
+    {
+      "t": "Benny 盯 6 个账户余额到期日，早上汇总账单",
+      "te": "Six accounts watched, morning bills briefing",
+      "c": "money",
+      "a": "Elena Gil（@elenagil_1，Instagram，2026-12-16）",
+      "ae": "Elena Gil (@elenagil_1, Instagram, 2026-12-16)",
+      "x": "https://www.instagram.com/reel/DhBoYk0quiW/",
+      "b": "ok",
+      "r": "6 账户盯守加晨间简报",
+      "re": "Six accounts watched plus morning briefing",
+      "d": "夜里读邮件早上汇总账单截止日，查 6 个关联账户余额到期日入账，另有行程串联、折扣验真、语音清单分拣",
+      "de": "Mail read overnight, bills and deadlines briefed by morning; six accounts checked for balances and due dates, plus trip building, deal checks and voice-list sorting"
+    },
+    {
+      "t": "只靠说话做出 Recipe Manager，食材直送购物清单",
+      "te": "Recipe Manager built just by asking",
+      "c": "dev",
+      "a": "u/maxwellai007（Reddit r/MuseAgent，2026-12-17）",
+      "ae": "u/maxwellai007 (Reddit r/MuseAgent, 2026-12-17)",
+      "x": "https://www.reddit.com/r/MuseAgent/comments/1yn72yi/i_built_a_recipe_manager_app_with_muse_just_by/",
+      "b": "ok",
+      "r": "无代码建成并持续迭代",
+      "re": "Built and iterated with no hand-written code",
+      "d": "链接存食谱集中成库，分类自动归类，烹饪时间筛选，食材发 Walmart/Costco 清单，带餐食计划与分享",
+      "de": "Recipes saved from links into a library with auto-categories, cooking-time filter, ingredients sent to Walmart/Costco lists, meal planning and sharing"
+    },
+    {
+      "t": "坏内屏 Z Flip5 改成 24/7 Muse gadget",
+      "te": "Broken Z Flip5 became a 24/7 Muse gadget",
+      "c": "dev",
+      "a": "u/nejsemzpardubic（Reddit r/MuseAgent，2026-12-17）",
+      "ae": "u/nejsemzpardubic (Reddit r/MuseAgent, 2026-12-17)",
+      "x": "https://www.reddit.com/r/MuseAgent/comments/1yn82rr/i_turned_my_broken_galaxy_z_flip5_into_a_247_muse/",
+      "b": "ok",
+      "r": "坏折叠机变常开语音终端",
+      "re": "Broken flip phone is now an always-on voice terminal",
+      "d": "外屏 animated avatar，按住说话松开文字加朗读回复，双击相机问照片，10 分钟变暗、重启自启，无 shell/file access",
+      "de": "Cover-screen animated avatar, hold-to-talk with text and spoken replies, double-tap camera questions, dims after 10 minutes, self-starts, no shell or file access"
     }
   ]
 }
