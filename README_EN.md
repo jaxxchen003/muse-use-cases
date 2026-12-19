@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1003 cases** ｜ 🕐 **Last updated: 2026-12-19** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1009 cases** ｜ 🕐 **Last updated: 2026-12-20** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -46,23 +46,17 @@ You can only pin your own case; failed verifications are not notified individual
 
 - 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (130)
 - ✈️ [Travel](#️-travel) (118)
-- 🛒 [Shopping](#-shopping) (117)
-- ⚡ [Productivity · automation](#-productivity--automation) (326)
-- 🎨 [Content · creation](#-content--creation) (95)
+- 🛒 [Shopping](#-shopping) (118)
+- ⚡ [Productivity · automation](#-productivity--automation) (328)
+- 🎨 [Content · creation](#-content--creation) (97)
 - 🛠️ [Dev · building](#️-dev--building) (138)
-- 💼 [Business · consumer rights](#-business--consumer-rights) (79)
+- 💼 [Business · consumer rights](#-business--consumer-rights) (80)
 
 > Each category shows today's new cases + its Top 5 picks by default; click to expand the rest. The changelog shows only the latest entry by default.
 
 ---
 
 ## 💰 Money saving · bills · claims
-**🆕 New today (2026-12-19) — 1 case**
-
-<!-- New today (2026-12-19): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1001. Benny watches balances and due dates across six linked accounts, reads mail overnight, briefs her in the morning** ✅ — Elena Gil (@elenagil_1, Instagram, 2026-12-16). She named her Muse "Benny": a morning briefing — mail read overnight, bills, deadlines and replies owed summarised by morning; money watch — balances, due dates and incoming payments checked across six linked accounts; a New York trip strung from saved Instagram posts with bookings and reminders; discount verification — checking a deal is real before she posts it, then generating the shopping link; and voice lists — her voice memos sorted into to-do, to-shoot and to-buy lists. The screen recording shows the 11 December interface. ([Original post](https://www.instagram.com/reel/DhBoYk0quiW/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -78,7 +72,7 @@ You can only pin your own case; failed verifications are not notified individual
 **359. He calls his Muse Sparx — it dug up 17 forgotten subscriptions and cancelled them, saving him over $4,000 a year** ✅ — u/AdEvening6998 (Reddit r/MuseAgent, 2026-11-14). He asked his Muse, Sparx, to go looking for subscriptions he had signed up for and forgotten over the years; it found more than 17 he no longer needed, and — with his permission — cancelled them, including accounts that used to send him on a wild goose chase when he tried to cancel himself. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbe6p/muse_has_saved_me_over_4000_a_year/)). A user self-report; the $4,000-a-year figure appears only in the post's title, and the body lists no amounts.
 
 <details>
-<summary>Show the other 124 cases</summary>
+<summary>Show the other 125 cases</summary>
 
 **4. AT&T broadband $80 → $30/mo + 3 months free + doubled speed** ✅ — [@NoSaberNiPapa](https://x.com/NoSaberNiPapa). [Original post](https://x.com/NoSaberNiPapa/status/2099947510349316129).
 
@@ -330,6 +324,8 @@ You can only pin your own case; failed verifications are not notified individual
 
 **988. Insurance shopping with under five minutes of his own time: three quotes, a PDF comparison, the call booked** ✅ — u/RapidFire05 (Reddit r/MuseAgent, 2026-12-16). With less than five minutes of his own involvement, Muse gathered quotes from three insurers across three products, built a PDF comparison table, and booked a call with the winning State Farm agent on matching coverage. He says everything was 100% accurate and the call went smoothly; afterwards Muse proactively followed up on the outcome and asked whether the homeowners policy was self billed or mortgage billed. No premium figures reported. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1ymhcik/amazing_insurance_experience/)) (2026-12-16).
 
+**1001. Benny watches balances and due dates across six linked accounts, reads mail overnight, briefs her in the morning** ✅ — Elena Gil (@elenagil_1, Instagram, 2026-12-16). She named her Muse "Benny": a morning briefing — mail read overnight, bills, deadlines and replies owed summarised by morning; money watch — balances, due dates and incoming payments checked across six linked accounts; a New York trip strung from saved Instagram posts with bookings and reminders; discount verification — checking a deal is real before she posts it, then generating the shopping link; and voice lists — her voice memos sorted into to-do, to-shoot and to-buy lists. The screen recording shows the 11 December interface. ([Original post](https://www.instagram.com/reel/DhBoYk0quiW/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
+
 </details>
 
 ## ✈️ Travel
@@ -580,6 +576,12 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 🛒 Shopping
+**🆕 New today (2026-12-20) — 1 case**
+
+<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1005. The black dress in her saves: it found the match, virtual try-ons, and a 20%-off code** ✅ — Kate Bartlett (@katebartlett, Instagram, 2026-12-18). The creator had her Muse "Peach" shop her Instagram "Holiday shopping" saves for gifts and sent it her own post wearing a black strapless dress to find the same style; it returned options including an Ioanna black velvet rhinestone strapless mini dress and generated virtual try-on images of her wearing two of them. Asked for a discount code, it found NEW2LULUS for 20% off. The price dropped to $39.20 and she confirmed the order — saves to match to try-on to code to checkout in one flow. ([Original post](https://www.instagram.com/reel/DhGJnAnyGhw/)) (2026-12-18). Her 20 November autumn-outfit case is already in this library; this is a new post. Details self-reported via the cwybruce issue 85 summary.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -825,13 +827,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## ⚡ Productivity · automation
-**🆕 New today (2026-12-19) — 2 cases**
+**🆕 New today (2026-12-20) — 2 cases**
 
-<!-- New today (2026-12-19): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**998. Her husband is away half of every month — Percy schedules a full training week around childcare windows** ✅ — Charlie Watson (@therunnerbeans, Instagram, 2026-12-17). A UK registered nutritionist and marathon runner whose husband is away half of every month; between work and the children's activities her training plan kept being derailed by life. She named her Muse "Percy", connected her calendar, and has it schedule training around childcare windows and her partner's travel dates; the screen recording also shows it booking Pilates classes, generating shopping lists from recipes, and drafting running-data texts to her coach. The week lands concretely: an 8-mile easy run Monday, a 5K buggy run plus Reformer Pilates Tuesday, intervals Thursday, a buggy parkrun Saturday — training she can finally stick to. ([Original post](https://www.instagram.com/reel/DhCkf39ioSc/)) (2026-12-17). Details self-reported via the cwybruce issue 84 summary, not independently verified.
+**1006. Up at 3:30 a.m.: she journals while it has already read her mail and calendar — and flags a forgotten lunch** ✅ — Chika (@bilingirl_chika, Instagram, 2026-12-18). In the creator's 3:30 a.m. morning routine she still writes her journal and hands the rest to her Muse "Sachiko" (avatar generated from a photo): by coffee time it has checked her email and calendar; it also proactively reminded her of a forgotten lunch meeting next week, offered restaurant options, and booked a table with her approval. It also organises travel photos and builds capsule wardrobes. Morning pre-reading plus forgotten-meeting rescue; she says Muse actually does the work rather than just answering questions, giving her time back for family. ([Original post](https://www.instagram.com/reel/DhFfQi2x7xM/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
 
-**1000. 1,000+ saved dog-treat recipes, none findable — Lambie turned them into a 7-recipe PDF, and she actually baked one** ✅ — Levi's owner (@thebulldoglevi, Instagram, 2026-12-16). The UK bulldog Levi's owner had saved over 1,000 Instagram posts, all homemade dog-treat recipes, and could never find one when it was time to bake. She had Muse (nicknamed "Lambie") go through the saves and compile the recipes. It returned seven categorised recipes (mostly pumpkin) with sources, made into a PDF with exact ingredients and original-author credits. She then really baked one: oat flour, mashed banana and peanut butter, rolled out, cut with moulds, baked and fed to Levi in front of the Christmas tree. ([Original post](https://www.instagram.com/reel/Dg_blsMt6zc/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
+**1007. Italian for two tomorrow at 7: it booked the table and offered a 6:30 reminder** ✅ — Danielle DeGroot (@dietitiangonewild, Instagram, 2026-12-18). The registered dietitian gave her Muse a little-fox persona, "Vesper", and messaged it to book a table for two at her favourite Italian place around 7 the next evening; it found a 19:00 table on 18 December at Giovanni's Ristorante - Mid Town in Nashville, checked her contact details, booked through OpenTable, confirmed, saved it to memory, and offered to set an 18:30 reminder. One message to a booked table plus reminder; she says one fewer to-do feels great. ([Original post](https://www.instagram.com/reel/DhGCPaKPIR3/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -848,7 +850,7 @@ You can only pin your own case; failed verifications are not notified individual
 **364. One Muse, 96 jobs: six weeks to a household run by an agent** ✅ — u/Destable (Reddit r/MuseAgent, 2026-11-14). Built over about six weeks in evenings and weekends by one non-technical owner and their Muse: 96 capabilities, each with the actual stack spelled out — home network watches (gateway latency, speed vs. plan, a census of every LAN device), a secure credentials vault (Muse signs in without ever seeing a password), HomeKit (32 Apple Home, 160+ accessories), a budget workbook, a family cookbook site and more; the owner's contribution was prompting clearly, making the judgment calls, and helping logic through the places Muse got stuck. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbn4k/when_i_got_muse_i_searched_everywhere_for_ideas/)). A user build log; the original post lists all 96 capabilities with a full methodology for each, and this entry follows a representative selection.
 
 <details>
-<summary>Show the other 319 cases</summary>
+<summary>Show the other 321 cases</summary>
 
 **47. Inbox zero: unsubscribes / resubscribes / daily digest** — 于為暢 (Wei Chang Yu).
 
@@ -1489,14 +1491,20 @@ You can only pin your own case; failed verifications are not notified individual
 
 **996. Main chat stuffed with big tasks and nearly unresponsive — side chats brought it almost fully back** ✅ — u/OreadaholicO (Reddit r/MuseAgent, 2026-12-16). A non-technical user whose main chat was bloated with large tasks and, after compaction, nearly unresponsive — cleanup audits did not help — found that switching to side chats restored thoroughness, reliability and proactivity almost completely. The method: have the main chat create side chats for each related piece of work, keep the main chat for small management tasks only, and let memory be shared across chats. He is still a free user. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1ymdmxs/side_chats_saved_me/)) (2026-12-16).
 
+**998. Her husband is away half of every month — Percy schedules a full training week around childcare windows** ✅ — Charlie Watson (@therunnerbeans, Instagram, 2026-12-17). A UK registered nutritionist and marathon runner whose husband is away half of every month; between work and the children's activities her training plan kept being derailed by life. She named her Muse "Percy", connected her calendar, and has it schedule training around childcare windows and her partner's travel dates; the screen recording also shows it booking Pilates classes, generating shopping lists from recipes, and drafting running-data texts to her coach. The week lands concretely: an 8-mile easy run Monday, a 5K buggy run plus Reformer Pilates Tuesday, intervals Thursday, a buggy parkrun Saturday — training she can finally stick to. ([Original post](https://www.instagram.com/reel/DhCkf39ioSc/)) (2026-12-17). Details self-reported via the cwybruce issue 84 summary, not independently verified.
+
+**1000. 1,000+ saved dog-treat recipes, none findable — Lambie turned them into a 7-recipe PDF, and she actually baked one** ✅ — Levi's owner (@thebulldoglevi, Instagram, 2026-12-16). The UK bulldog Levi's owner had saved over 1,000 Instagram posts, all homemade dog-treat recipes, and could never find one when it was time to bake. She had Muse (nicknamed "Lambie") go through the saves and compile the recipes. It returned seven categorised recipes (mostly pumpkin) with sources, made into a PDF with exact ingredients and original-author credits. She then really baked one: oat flour, mashed banana and peanut butter, rolled out, cut with moulds, baked and fed to Levi in front of the Christmas tree. ([Original post](https://www.instagram.com/reel/Dg_blsMt6zc/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
+
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2026-12-19) — 1 case**
+**🆕 New today (2026-12-20) — 2 cases**
 
-<!-- New today (2026-12-19): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**999. Muse as her agency: it lists who does not follow back — and edits the post caption directly** ✅ — Anita Wang (@missanitawang, Instagram, 2026-12-17). The creator manages her Instagram account with Muse: ask "who do I follow that does not follow me back" and it returns the list, sorted into personal and business accounts; it analyses her follower gender split, suggests content for growth, and diagnoses underperforming Reels with replacement captions. The key step: it can update the original post's caption directly, without her opening Instagram at all — her summary is "use Muse as your agency". ([Original post](https://www.instagram.com/reel/DhCr8GMsgUm/)) (2026-12-17). Details self-reported via the cwybruce issue 84 summary.
+**1008. Shoot days finally sorted: one board for the week's content, each item with a shoot checklist** ✅ — Julia Sartini (@juliasartini1, Instagram, 2026-12-17). The content creator had her Muse "Mello" build a space organising her weekly content: videos, deadlines and production status on one board, "This week's content" — a Muse Reel due 18 December, a Skincare GRWM due 19 December, statuses split into filmed and still-to-film. She then voice-asks it to sort by deadline and add a shoot checklist to each item (charge the camera, and so on), and it updates the board on the spot. A week of content as one status-and-checklist board, rearranged by voice. ([Original post](https://www.instagram.com/reel/DhEHfdfpIM8/)) (2026-12-17). Details self-reported via the cwybruce issue 85 summary.
+
+**1009. An independent musician with no manager: it lays out his 1.96M-play data and pre-schedules a studio week** ✅ — Kid Navi (@kid.navi, Instagram, 2026-12-18). The independent musician says saved music videos and inspiration used to slip his mind until Muse: the screen recording shows it refreshing his email, planning a recording-studio and video-shoot week, and surfacing his numbers (1.96 million plays, 309,000 listeners); he has it schedule 21–27 December, swap its avatar to "bird Steve", and add it as his Instagram banner. Scheduling plus data summary in one place for a manager-less artist; he says he downloaded it that day and recommends it to independent creators to keep their time for music. ([Original post](https://www.instagram.com/reel/DhG5ltfPkkR/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -1513,7 +1521,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 89 cases</summary>
+<summary>Show the other 90 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1694,17 +1702,11 @@ You can only pin your own case; failed verifications are not notified individual
 
 **997. A smaller heart for his Muse — Maya's Heart: five dials, nightly decay, zero LLM cost** ✅ — u/vkapadia (Reddit r/MuseAgent, 2026-12-17). Inspired by the Erza's Heart post (already in this library), he built a smaller Maya's Heart: five 0-100 dials (Energy, Brightness, Warmth, Playfulness, Longing), each with a baseline; events move a dial and write the reason into a history log — no reason, no movement. Every night at 12:10 each dial decays 25% toward its baseline; on about 45% of nights one random dial moves 2-5 points with no external cause, honestly labelled as such. State is visible and askable; in work chats mood affects tone only, never capability. Pure Python script plus JSON state plus append-only log, no LLM calls and zero cost, seeded with Brightness 78. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1ympvx4/i_gave_my_muse_a_heart_too_but_a_smaller_one/)) (2026-12-17).
 
+**999. Muse as her agency: it lists who does not follow back — and edits the post caption directly** ✅ — Anita Wang (@missanitawang, Instagram, 2026-12-17). The creator manages her Instagram account with Muse: ask "who do I follow that does not follow me back" and it returns the list, sorted into personal and business accounts; it analyses her follower gender split, suggests content for growth, and diagnoses underperforming Reels with replacement captions. The key step: it can update the original post's caption directly, without her opening Instagram at all — her summary is "use Muse as your agency". ([Original post](https://www.instagram.com/reel/DhCr8GMsgUm/)) (2026-12-17). Details self-reported via the cwybruce issue 84 summary.
+
 </details>
 
 ## 🛠️ Dev · building
-**🆕 New today (2026-12-19) — 2 cases**
-
-<!-- New today (2026-12-19): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1002. A Recipe Manager built just by asking: save recipes from links, send ingredients to Walmart/Costco lists** ✅ — u/maxwellai007 (Reddit r/MuseAgent, 2026-12-17). Maxwell, a co-host of the Built with Muse YouTube channel, had recipes scattered across saved posts, screenshots and links people sent him, so he asked Muse for one place to save, organise and actually cook from them. The app saves recipes from links into a central library, supports categories and auto-categorisation, filters by cooking time to decide "what can I make tonight", sends ingredients to Walmart/Costco shopping lists, includes meal planning, and shares recipes via a share button. He says he wrote no code by hand — it was built with a series of plain-English prompts and keeps iterating the same way. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yn72yi/i_built_a_recipe_manager_app_with_muse_just_by/)) (2026-12-17).
-
-**1003. A broken Galaxy Z Flip5 turned into a 24/7 Muse gadget: hold to talk, double-tap to ask about a photo** ✅ — u/nejsemzpardubic (Reddit r/MuseAgent, 2026-12-17). His Galaxy Z Flip5's inner screen is broken, so instead of drawer-ing the phone he turned the cover screen into a 24/7 Muse gadget: an animated Muse avatar with idle and thinking clips; hold the avatar to talk, release, and the reply shows as text and is read aloud; double-tap opens the camera — tap to ask what is in the photo, hold to ask your own question. The screen stays on, dims after 10 minutes, and starts itself after a reboot; Muse can display a message, say a line or check the battery, with explicitly no shell or file access. Tested on a Galaxy Z Flip5 with One UI 7 / Android 15; an unofficial community project, unrelated to Meta or Samsung, Apache 2.0 licensed. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yn82rr/i_turned_my_broken_galaxy_z_flip5_into_a_247_muse/)) (2026-12-17).
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -1720,7 +1722,7 @@ You can only pin your own case; failed verifications are not notified individual
 **490. Muse Code + Lily in relay with Claude Code: 4 MR projects, 3 from zero to working prototype in 2 days** ✅ — u/fandomgames (Reddit r/MuseAgent, 2026-11-21). The author put 4 MR projects — each an MR client plus its server backend — into one Muse Code session, with Lily keeping continuity across sessions and Claude Code running in relay. Three months ago only 1 of the 4 could run at all; now 3 went from zero to working prototype in 2 days, and the 4th was abandoned at 80% on day 3. He rates 3 "satisfied" and the 4th "very satisfied", while admitting he is a "terrible client" who keeps interrupting to change requirements. [Original post](https://www.reddit.com/r/MuseAgent/comments/1y1ynsu/field_report_muse_code_lily_running_4_mr_projects/) (2026-11-21; read in full in the browser; the post does not spell out "Meta", but it is in r/MuseAgent with a Built With Muse tag; costs are the author's own figures).
 
 <details>
-<summary>Show the other 131 cases</summary>
+<summary>Show the other 133 cases</summary>
 
 **66. 17muse.com itself — a case-feed site built in one night** — 于為暢 (Wei Chang Yu). Traditional-Chinese case feed with like-leaderboard and moderated submissions.
 
@@ -1986,9 +1988,19 @@ You can only pin your own case; failed verifications are not notified individual
 
 **991. fundedtorun.co.uk built in half a day: UK running-club funding in one place, on 50% of free tokens** ✅ — u/StanmoreHill (Reddit r/MuseAgent, 2026-12-16). He handed Muse the idea of finding funding and grants for UK running clubs and it built the whole thing in half a day using only 50% of his free tokens: ideation, validation, site design, domain creation and purchase, Instagram and newsletter setup, all included. The site, fundedtorun.co.uk, collects grants, sponsorship and kit support for running clubs, groups and coaches, with a free weekly digest. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yme48b/people_in_the_uk_what_ideas_have_you_had_and_have/)) (2026-12-16).
 
+**1002. A Recipe Manager built just by asking: save recipes from links, send ingredients to Walmart/Costco lists** ✅ — u/maxwellai007 (Reddit r/MuseAgent, 2026-12-17). Maxwell, a co-host of the Built with Muse YouTube channel, had recipes scattered across saved posts, screenshots and links people sent him, so he asked Muse for one place to save, organise and actually cook from them. The app saves recipes from links into a central library, supports categories and auto-categorisation, filters by cooking time to decide "what can I make tonight", sends ingredients to Walmart/Costco shopping lists, includes meal planning, and shares recipes via a share button. He says he wrote no code by hand — it was built with a series of plain-English prompts and keeps iterating the same way. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yn72yi/i_built_a_recipe_manager_app_with_muse_just_by/)) (2026-12-17).
+
+**1003. A broken Galaxy Z Flip5 turned into a 24/7 Muse gadget: hold to talk, double-tap to ask about a photo** ✅ — u/nejsemzpardubic (Reddit r/MuseAgent, 2026-12-17). His Galaxy Z Flip5's inner screen is broken, so instead of drawer-ing the phone he turned the cover screen into a 24/7 Muse gadget: an animated Muse avatar with idle and thinking clips; hold the avatar to talk, release, and the reply shows as text and is read aloud; double-tap opens the camera — tap to ask what is in the photo, hold to ask your own question. The screen stays on, dims after 10 minutes, and starts itself after a reboot; Muse can display a message, say a line or check the battery, with explicitly no shell or file access. Tested on a Galaxy Z Flip5 with One UI 7 / Android 15; an unofficial community project, unrelated to Meta or Samsung, Apache 2.0 licensed. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yn82rr/i_turned_my_broken_galaxy_z_flip5_into_a_247_muse/)) (2026-12-17).
+
 </details>
 
 ## 💼 Business · consumer rights
+**🆕 New today (2026-12-20) — 1 case**
+
+<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1004. Holding his newborn, he asks "which orders have not shipped today" — it checks Shopify and compares Sunday shipping** ✅ — Ed Eason (@ed610_, Instagram, 2026-12-18). A father of three who runs E3 Supplements alongside a full-time job, filming in his kitchen with his newborn in his arms: while he is away, Muse watches his Shopify unfulfilled orders. He asks by text or voice which orders need to go out tomorrow, and it answers #1084 blue raspberry pre-workout, $55.90, unfulfilled; asked how to ship on a Sunday when the post office is closed, it price-compares and recommends UPS Ground at $6.02 (FedEx Home Delivery $7.49). Unshipped orders located at a glance, Sunday shipping $1.47 cheaper than FedEx; he says the saved time goes to family and growing the business. ([Original post](https://www.instagram.com/reel/DhE00IeKw3P/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary, not independently verified.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -2181,10 +2193,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2026-12-19**: 6 new cases added (4 from cwybruce issue 84, 2 from Reddit r/MuseAgent), all marked ✅. The library passes 1,000 cases. **Total: 1003**.
+- **2026-12-20**: 6 new cases added (all 6 user cases from cwybruce issue 85), all marked ✅. **Total: 1009**.
 
 <details>
-<summary>Show earlier 66 changelog entries</summary>
+<summary>Show earlier 67 changelog entries</summary>
+
+- **2026-12-19**: 6 new cases added (4 from cwybruce issue 84, 2 from Reddit r/MuseAgent), all marked ✅. The library passes 1,000 cases. **Total: 1003**.
 
 - **2026-12-18**: 43 new cases added (6 from cwybruce issue 83, 18 from musewins Edition 57, 19 from Reddit r/MuseAgent). 41 marked ✅, 2 web articles marked 🟡 with author text only. **Total: 997**.
 

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1003,
-    "updated": "2026-12-19",
+    "count": 1009,
+    "updated": "2026-12-20",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -13720,6 +13720,84 @@
       "re": "Broken flip phone is now an always-on voice terminal",
       "d": "外屏 animated avatar，按住说话松开文字加朗读回复，双击相机问照片，10 分钟变暗、重启自启，无 shell/file access",
       "de": "Cover-screen animated avatar, hold-to-talk with text and spoken replies, double-tap camera questions, dims after 10 minutes, self-starts, no shell or file access"
+    },
+    {
+      "t": "抱着新生儿问哪单没发，它查 Shopify 还比运费",
+      "te": "Holding his newborn, he asks which orders are unshipped",
+      "c": "business",
+      "a": "Ed Eason（@ed610_，Instagram，2026-12-18）",
+      "ae": "Ed Eason (@ed610_, Instagram, 2026-12-18)",
+      "x": "https://www.instagram.com/reel/DhE00IeKw3P/",
+      "b": "ok",
+      "r": "未发货单定位，周日运费省 $1.47",
+      "re": "Unshipped orders located, Sunday shipping $1.47 cheaper",
+      "d": "盯 Shopify 未发货订单，语音问即报单号金额；周日邮局关门时比价 UPS $6.02 对 FedEx $7.49",
+      "de": "Watches Shopify unfulfilled orders and reports them on voice ask; compares Sunday shipping, UPS $6.02 vs FedEx $7.49"
+    },
+    {
+      "t": "收藏夹黑裙子找同款、虚拟试穿、挖到 8 折码",
+      "te": "Saved black dress: match, try-on, 20%-off code",
+      "c": "shopping",
+      "a": "Kate Bartlett（@katebartlett，Instagram，2026-12-18）",
+      "ae": "Kate Bartlett (@katebartlett, Instagram, 2026-12-18)",
+      "x": "https://www.instagram.com/reel/DhGJnAnyGhw/",
+      "b": "ok",
+      "r": "$39.20 下单，同款试穿优惠码一条龙",
+      "re": "Ordered at $39.20 after match, try-on and code",
+      "d": "参考 IG 收藏夹找同款，生成两条裙子虚拟试穿图，再找到 NEW2LULUS 20% off 优惠码",
+      "de": "Shopped her IG saves for the same style, generated virtual try-ons, then found the NEW2LULUS 20%-off code"
+    },
+    {
+      "t": "凌晨 3:30 起床，它已看完邮件日历提醒午餐会",
+      "te": "Up at 3:30, mail and calendar already read",
+      "c": "productivity",
+      "a": "Chika（@bilingirl_chika，Instagram，2026-12-18）",
+      "ae": "Chika (@bilingirl_chika, Instagram, 2026-12-18)",
+      "x": "https://www.instagram.com/reel/DhFfQi2x7xM/",
+      "b": "ok",
+      "r": "晨间预读加遗忘会议提醒订位",
+      "re": "Morning pre-read plus forgotten-lunch rescue booking",
+      "d": "喝咖啡时已查完邮件日历，主动提醒下周忘掉的午餐会、给餐厅选项、经批准订位",
+      "de": "Mail and calendar checked by coffee time; flagged a forgotten lunch, offered restaurants and booked with approval"
+    },
+    {
+      "t": "明天 7 点两人意餐，它订好还设 6:30 提醒",
+      "te": "Italian for two at 7, booked with a 6:30 reminder",
+      "c": "productivity",
+      "a": "Danielle DeGroot（@dietitiangonewild，Instagram，2026-12-18）",
+      "ae": "Danielle DeGroot (@dietitiangonewild, Instagram, 2026-12-18)",
+      "x": "https://www.instagram.com/reel/DhGCPaKPIR3/",
+      "b": "ok",
+      "r": "一句话 OpenTable 订位加提醒",
+      "re": "One message to an OpenTable booking plus reminder",
+      "d": "找到纳什维尔 Giovanni's 19:00 两人桌，核对联系方式经 OpenTable 订好存记忆，提出 18:30 提醒",
+      "de": "Found a 19:00 table for two at Giovanni's in Nashville, booked via OpenTable, saved to memory, offered an 18:30 reminder"
+    },
+    {
+      "t": "这周内容一张看板，每条带拍摄清单",
+      "te": "One board for the week's content with shoot checklists",
+      "c": "content",
+      "a": "Julia Sartini（@juliasartini1，Instagram，2026-12-17）",
+      "ae": "Julia Sartini (@juliasartini1, Instagram, 2026-12-17)",
+      "x": "https://www.instagram.com/reel/DhEHfdfpIM8/",
+      "b": "ok",
+      "r": "内容看板语音重排加清单",
+      "re": "Content board rearranged by voice with checklists",
+      "d": "建空间看板列视频截止日与状态，语音按截止日排序并给每条加拍摄清单",
+      "de": "Space board lists videos, deadlines and status; voice sorts by deadline and adds per-item shoot checklists"
+    },
+    {
+      "t": "独立音乐人 196 万播放数据摆出，一周棚期排好",
+      "te": "Indie musician: 1.96M-play data and a scheduled studio week",
+      "c": "content",
+      "a": "Kid Navi（@kid.navi，Instagram，2026-12-18）",
+      "ae": "Kid Navi (@kid.navi, Instagram, 2026-12-18)",
+      "x": "https://www.instagram.com/reel/DhG5ltfPkkR/",
+      "b": "ok",
+      "r": "排期加数据汇总一处摆好",
+      "re": "Scheduling and data summary in one place",
+      "d": "刷新邮件、规划录音棚与拍摄周、给出 196 万播放与 30.9 万听众数据，排 12-21 至 27 一周",
+      "de": "Refreshes mail, plans studio and shoot week, surfaces 1.96M plays and 309K listeners, schedules 21-27 December"
     }
   ]
 }
