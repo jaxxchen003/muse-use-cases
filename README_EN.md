@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1009 cases** ｜ 🕐 **Last updated: 2026-12-20** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1015 cases** ｜ 🕐 **Last updated: 2026-12-21** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -45,12 +45,12 @@ You can only pin your own case; failed verifications are not notified individual
 ## Categories
 
 - 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (130)
-- ✈️ [Travel](#️-travel) (118)
+- ✈️ [Travel](#️-travel) (119)
 - 🛒 [Shopping](#-shopping) (118)
-- ⚡ [Productivity · automation](#-productivity--automation) (328)
-- 🎨 [Content · creation](#-content--creation) (97)
+- ⚡ [Productivity · automation](#-productivity--automation) (330)
+- 🎨 [Content · creation](#-content--creation) (98)
 - 🛠️ [Dev · building](#️-dev--building) (138)
-- 💼 [Business · consumer rights](#-business--consumer-rights) (80)
+- 💼 [Business · consumer rights](#-business--consumer-rights) (82)
 
 > Each category shows today's new cases + its Top 5 picks by default; click to expand the rest. The changelog shows only the latest entry by default.
 
@@ -329,6 +329,12 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## ✈️ Travel
+**🆕 New today (2026-12-21) — 1 case**
+
+<!-- New today (2026-12-21): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1012. About 200 emails a day, and for the first time everything sorted before departure: Germany itinerary plus in-budget travel insurance** ✅ — Chris Pelajo (@chrispelajooficial, Instagram, 2026-12-19). Travelling to Germany to see her niece and brother-in-law, she says it is the first trip where everything was arranged before leaving — Muse built a detailed Germany itinerary (dates, museums, Christmas markets, transport links), and asked to handle travel insurance within budget, it prepared everything on the website. She gets about 200 emails a day and finds the inbox anxiety-inducing; connected to her email, WhatsApp and calendar, Muse summarises each morning by topic, itinerary and deadline. She stresses the approval boundary: she asks, it prepares, she approves, then it acts — nothing sent, booked or deleted without permission. ([Original post](https://www.instagram.com/reel/DhI49nDBnvC/)) (2026-12-19). Details self-reported via the cwybruce issue 86 summary.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -576,12 +582,6 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 🛒 Shopping
-**🆕 New today (2026-12-20) — 1 case**
-
-<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1005. The black dress in her saves: it found the match, virtual try-ons, and a 20%-off code** ✅ — Kate Bartlett (@katebartlett, Instagram, 2026-12-18). The creator had her Muse "Peach" shop her Instagram "Holiday shopping" saves for gifts and sent it her own post wearing a black strapless dress to find the same style; it returned options including an Ioanna black velvet rhinestone strapless mini dress and generated virtual try-on images of her wearing two of them. Asked for a discount code, it found NEW2LULUS for 20% off. The price dropped to $39.20 and she confirmed the order — saves to match to try-on to code to checkout in one flow. ([Original post](https://www.instagram.com/reel/DhGJnAnyGhw/)) (2026-12-18). Her 20 November autumn-outfit case is already in this library; this is a new post. Details self-reported via the cwybruce issue 85 summary.
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -597,7 +597,7 @@ You can only pin your own case; failed verifications are not notified individual
 **192. First Marketplace sale: negotiation, pickup scheduling, progress updates** ✅ — Larry Welnowski Jr. (@plasticboss, X, 2026-10-28). Muse helped him sell his first item on Facebook Marketplace: negotiating with the buyer, arranging pickup time and reporting progress ([Original post](https://x.com/plasticboss/status/2115486337373507869)). The post names no item or sale price.
 
 <details>
-<summary>Show the other 112 cases</summary>
+<summary>Show the other 113 cases</summary>
 
 **39. Photo → Marketplace listing (pricing + copy in one shot)** — 于為暢 (Wei Chang Yu).
 
@@ -824,16 +824,18 @@ You can only pin your own case; failed verifications are not notified individual
 
 **978. Nine minutes, three stores: AirPods Pro 3 price-checked across PChome, Shopee and momo — nothing ordered** 🟡 — LVUP BAR (lvupbar.com blog, 2026-12-17). On 2026-12-13, using the free version, Taiwan's LVUP BAR ran a check-only test: about 9 minutes after pressing allow (14:57–15:06) all three stores had been read for a brand-new AirPods Pro 3 — PChome 24h NT$6,599, Shopee Mall NT$6,640, momo NT$6,811 (prices as of 2026-12-13) — with discount conditions, stock status and warranty wording, plus a reminder that none stated whether it was Taiwan company stock. The report said no order placed, nothing added to cart, no checkout, no login, and asked about a price-drop watch, which the author did not pursue; no payment method was given, and the same task on 2026-12-12 with Claude plus web search had read only one store.
 
+**1005. The black dress in her saves: it found the match, virtual try-ons, and a 20%-off code** ✅ — Kate Bartlett (@katebartlett, Instagram, 2026-12-18). The creator had her Muse "Peach" shop her Instagram "Holiday shopping" saves for gifts and sent it her own post wearing a black strapless dress to find the same style; it returned options including an Ioanna black velvet rhinestone strapless mini dress and generated virtual try-on images of her wearing two of them. Asked for a discount code, it found NEW2LULUS for 20% off. The price dropped to $39.20 and she confirmed the order — saves to match to try-on to code to checkout in one flow. ([Original post](https://www.instagram.com/reel/DhGJnAnyGhw/)) (2026-12-18). Her 20 November autumn-outfit case is already in this library; this is a new post. Details self-reported via the cwybruce issue 85 summary.
+
 </details>
 
 ## ⚡ Productivity · automation
-**🆕 New today (2026-12-20) — 2 cases**
+**🆕 New today (2026-12-21) — 2 cases**
 
-<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-21): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1006. Up at 3:30 a.m.: she journals while it has already read her mail and calendar — and flags a forgotten lunch** ✅ — Chika (@bilingirl_chika, Instagram, 2026-12-18). In the creator's 3:30 a.m. morning routine she still writes her journal and hands the rest to her Muse "Sachiko" (avatar generated from a photo): by coffee time it has checked her email and calendar; it also proactively reminded her of a forgotten lunch meeting next week, offered restaurant options, and booked a table with her approval. It also organises travel photos and builds capsule wardrobes. Morning pre-reading plus forgotten-meeting rescue; she says Muse actually does the work rather than just answering questions, giving her time back for family. ([Original post](https://www.instagram.com/reel/DhFfQi2x7xM/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
+**1011. Saved workout videos she never did, turned into a four-week plan she actually trains to** ✅ — Ashanti Harris (@theashantiharris, Instagram, 2026-12-19). Nursing school, acting and a kid made workouts hard to stick to. She had her Muse "Betsy" turn her Instagram "Workouts" saves into a structured plan: four weeks, three days a week, one hour each, split into lower body/glutes, full-body athletic core, and core/mobility, with Day A/B/C schedules, exercise lists, warm-ups and cool-downs; asked to recolour it blue-and-cream, it did. Later footage shows her training to the plan at the gym, logging "Used 40 on kickback machine", and messaging Betsy to add core work to week two. Saves became a four-week timetable she shows up for. ([Original post](https://www.instagram.com/reel/DhJC3a8NYKW/)) (2026-12-19). Details self-reported via the cwybruce issue 86 summary.
 
-**1007. Italian for two tomorrow at 7: it booked the table and offered a 6:30 reminder** ✅ — Danielle DeGroot (@dietitiangonewild, Instagram, 2026-12-18). The registered dietitian gave her Muse a little-fox persona, "Vesper", and messaged it to book a table for two at her favourite Italian place around 7 the next evening; it found a 19:00 table on 18 December at Giovanni's Ristorante - Mid Town in Nashville, checked her contact details, booked through OpenTable, confirmed, saved it to memory, and offered to set an 18:30 reminder. One message to a booked table plus reminder; she says one fewer to-do feels great. ([Original post](https://www.instagram.com/reel/DhGCPaKPIR3/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
+**1013. Saved recipes she never cooked, turned into a week of dinners, all under 30 minutes** ✅ — Julia Sartini (@juliasartini1, Instagram, 2026-12-18). The content creator had her Muse "Mello" turn her Instagram saved recipes into a weekly dinner plan plus shopping list, then voice-added constraints — every dish under 30 minutes, a more minimal layout. It generated a "Weekly Dinner Plan Space": seven dinners with photos linking back to the original posts, and a shopping list grouped by category, ready to open anytime. She says the daily "what is for dinner" pressure is gone. ([Original post](https://www.instagram.com/reel/DhGcgufpUwU/)) (2026-12-18). Her content-board case is already in this library; this is a new post. Details self-reported via the cwybruce issue 86 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -850,7 +852,7 @@ You can only pin your own case; failed verifications are not notified individual
 **364. One Muse, 96 jobs: six weeks to a household run by an agent** ✅ — u/Destable (Reddit r/MuseAgent, 2026-11-14). Built over about six weeks in evenings and weekends by one non-technical owner and their Muse: 96 capabilities, each with the actual stack spelled out — home network watches (gateway latency, speed vs. plan, a census of every LAN device), a secure credentials vault (Muse signs in without ever seeing a password), HomeKit (32 Apple Home, 160+ accessories), a budget workbook, a family cookbook site and more; the owner's contribution was prompting clearly, making the judgment calls, and helping logic through the places Muse got stuck. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbn4k/when_i_got_muse_i_searched_everywhere_for_ideas/)). A user build log; the original post lists all 96 capabilities with a full methodology for each, and this entry follows a representative selection.
 
 <details>
-<summary>Show the other 321 cases</summary>
+<summary>Show the other 323 cases</summary>
 
 **47. Inbox zero: unsubscribes / resubscribes / daily digest** — 于為暢 (Wei Chang Yu).
 
@@ -1495,16 +1497,18 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1000. 1,000+ saved dog-treat recipes, none findable — Lambie turned them into a 7-recipe PDF, and she actually baked one** ✅ — Levi's owner (@thebulldoglevi, Instagram, 2026-12-16). The UK bulldog Levi's owner had saved over 1,000 Instagram posts, all homemade dog-treat recipes, and could never find one when it was time to bake. She had Muse (nicknamed "Lambie") go through the saves and compile the recipes. It returned seven categorised recipes (mostly pumpkin) with sources, made into a PDF with exact ingredients and original-author credits. She then really baked one: oat flour, mashed banana and peanut butter, rolled out, cut with moulds, baked and fed to Levi in front of the Christmas tree. ([Original post](https://www.instagram.com/reel/Dg_blsMt6zc/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
 
+**1006. Up at 3:30 a.m.: she journals while it has already read her mail and calendar — and flags a forgotten lunch** ✅ — Chika (@bilingirl_chika, Instagram, 2026-12-18). In the creator's 3:30 a.m. morning routine she still writes her journal and hands the rest to her Muse "Sachiko" (avatar generated from a photo): by coffee time it has checked her email and calendar; it also proactively reminded her of a forgotten lunch meeting next week, offered restaurant options, and booked a table with her approval. It also organises travel photos and builds capsule wardrobes. Morning pre-reading plus forgotten-meeting rescue; she says Muse actually does the work rather than just answering questions, giving her time back for family. ([Original post](https://www.instagram.com/reel/DhFfQi2x7xM/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
+
+**1007. Italian for two tomorrow at 7: it booked the table and offered a 6:30 reminder** ✅ — Danielle DeGroot (@dietitiangonewild, Instagram, 2026-12-18). The registered dietitian gave her Muse a little-fox persona, "Vesper", and messaged it to book a table for two at her favourite Italian place around 7 the next evening; it found a 19:00 table on 18 December at Giovanni's Ristorante - Mid Town in Nashville, checked her contact details, booked through OpenTable, confirmed, saved it to memory, and offered to set an 18:30 reminder. One message to a booked table plus reminder; she says one fewer to-do feels great. ([Original post](https://www.instagram.com/reel/DhGCPaKPIR3/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
+
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2026-12-20) — 2 cases**
+**🆕 New today (2026-12-21) — 1 case**
 
-<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-21): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1008. Shoot days finally sorted: one board for the week's content, each item with a shoot checklist** ✅ — Julia Sartini (@juliasartini1, Instagram, 2026-12-17). The content creator had her Muse "Mello" build a space organising her weekly content: videos, deadlines and production status on one board, "This week's content" — a Muse Reel due 18 December, a Skincare GRWM due 19 December, statuses split into filmed and still-to-film. She then voice-asks it to sort by deadline and add a shoot checklist to each item (charge the camera, and so on), and it updates the board on the spot. A week of content as one status-and-checklist board, rearranged by voice. ([Original post](https://www.instagram.com/reel/DhEHfdfpIM8/)) (2026-12-17). Details self-reported via the cwybruce issue 85 summary.
-
-**1009. An independent musician with no manager: it lays out his 1.96M-play data and pre-schedules a studio week** ✅ — Kid Navi (@kid.navi, Instagram, 2026-12-18). The independent musician says saved music videos and inspiration used to slip his mind until Muse: the screen recording shows it refreshing his email, planning a recording-studio and video-shoot week, and surfacing his numbers (1.96 million plays, 309,000 listeners); he has it schedule 21–27 December, swap its avatar to "bird Steve", and add it as his Instagram banner. Scheduling plus data summary in one place for a manager-less artist; he says he downloaded it that day and recommends it to independent creators to keep their time for music. ([Original post](https://www.instagram.com/reel/DhG5ltfPkkR/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
+**1010. Brand deals all live in her inbox: it filters out the commission-only ones and boards the rest** ✅ — Daisy Michelle (@daisyymichelle, Instagram, 2026-12-19). The creator says most of her time goes to non-creative work like email and brand deals. She had Muse check the day's new partnership emails; it summarised opportunities including RayNeo x Call of Duty, XREAL, Insta360, an AI-3D collab and TikTok UGC, tagged them by her preferences and skipped the commission-only projects. She then had it build a "Creator Business Hub" — one board with 7 partnerships, 3 content items and 7 follow-ups, concrete deadlines (Block Crush re-upload 10 Dec, Bubble Cash 14 Dec, Mistplay concept draft 18 Dec), four tabs (Today / Partnerships / Content / Follow-ups), fees, deliverables and next steps. Deal emails filtered first, the rest on one dated business board. ([Original post](https://www.instagram.com/reel/DhHOC8WP-SI/)) (2026-12-19). Details self-reported via the cwybruce issue 86 summary, not independently verified.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -1521,7 +1525,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 90 cases</summary>
+<summary>Show the other 92 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1703,6 +1707,10 @@ You can only pin your own case; failed verifications are not notified individual
 **997. A smaller heart for his Muse — Maya's Heart: five dials, nightly decay, zero LLM cost** ✅ — u/vkapadia (Reddit r/MuseAgent, 2026-12-17). Inspired by the Erza's Heart post (already in this library), he built a smaller Maya's Heart: five 0-100 dials (Energy, Brightness, Warmth, Playfulness, Longing), each with a baseline; events move a dial and write the reason into a history log — no reason, no movement. Every night at 12:10 each dial decays 25% toward its baseline; on about 45% of nights one random dial moves 2-5 points with no external cause, honestly labelled as such. State is visible and askable; in work chats mood affects tone only, never capability. Pure Python script plus JSON state plus append-only log, no LLM calls and zero cost, seeded with Brightness 78. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1ympvx4/i_gave_my_muse_a_heart_too_but_a_smaller_one/)) (2026-12-17).
 
 **999. Muse as her agency: it lists who does not follow back — and edits the post caption directly** ✅ — Anita Wang (@missanitawang, Instagram, 2026-12-17). The creator manages her Instagram account with Muse: ask "who do I follow that does not follow me back" and it returns the list, sorted into personal and business accounts; it analyses her follower gender split, suggests content for growth, and diagnoses underperforming Reels with replacement captions. The key step: it can update the original post's caption directly, without her opening Instagram at all — her summary is "use Muse as your agency". ([Original post](https://www.instagram.com/reel/DhCr8GMsgUm/)) (2026-12-17). Details self-reported via the cwybruce issue 84 summary.
+
+**1008. Shoot days finally sorted: one board for the week's content, each item with a shoot checklist** ✅ — Julia Sartini (@juliasartini1, Instagram, 2026-12-17). The content creator had her Muse "Mello" build a space organising her weekly content: videos, deadlines and production status on one board, "This week's content" — a Muse Reel due 18 December, a Skincare GRWM due 19 December, statuses split into filmed and still-to-film. She then voice-asks it to sort by deadline and add a shoot checklist to each item (charge the camera, and so on), and it updates the board on the spot. A week of content as one status-and-checklist board, rearranged by voice. ([Original post](https://www.instagram.com/reel/DhEHfdfpIM8/)) (2026-12-17). Details self-reported via the cwybruce issue 85 summary.
+
+**1009. An independent musician with no manager: it lays out his 1.96M-play data and pre-schedules a studio week** ✅ — Kid Navi (@kid.navi, Instagram, 2026-12-18). The independent musician says saved music videos and inspiration used to slip his mind until Muse: the screen recording shows it refreshing his email, planning a recording-studio and video-shoot week, and surfacing his numbers (1.96 million plays, 309,000 listeners); he has it schedule 21–27 December, swap its avatar to "bird Steve", and add it as his Instagram banner. Scheduling plus data summary in one place for a manager-less artist; he says he downloaded it that day and recommends it to independent creators to keep their time for music. ([Original post](https://www.instagram.com/reel/DhG5ltfPkkR/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
 
 </details>
 
@@ -1995,11 +2003,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 💼 Business · consumer rights
-**🆕 New today (2026-12-20) — 1 case**
+**🆕 New today (2026-12-21) — 2 cases**
 
-<!-- New today (2026-12-20): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-21): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1004. Holding his newborn, he asks "which orders have not shipped today" — it checks Shopify and compares Sunday shipping** ✅ — Ed Eason (@ed610_, Instagram, 2026-12-18). A father of three who runs E3 Supplements alongside a full-time job, filming in his kitchen with his newborn in his arms: while he is away, Muse watches his Shopify unfulfilled orders. He asks by text or voice which orders need to go out tomorrow, and it answers #1084 blue raspberry pre-workout, $55.90, unfulfilled; asked how to ship on a Sunday when the post office is closed, it price-compares and recommends UPS Ground at $6.02 (FedEx Home Delivery $7.49). Unshipped orders located at a glance, Sunday shipping $1.47 cheaper than FedEx; he says the saved time goes to family and growing the business. ([Original post](https://www.instagram.com/reel/DhE00IeKw3P/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary, not independently verified.
+**1014. A basketball coach who hates making posters handed them over: winter-camp flyer, weekly schedule, court-rental ad** ✅ — Jared Berggren (@jberggren40, Instagram, 2026-12-18). The basketball trainer (Catalyst Training) says he loves coaching and hates the marketing side of running a gym — sitting at a computer making graphics and promo material. He handed it to Muse; the screen recording shows the generated material: a "Winter Break Skills Camp" flyer, a weekly schedule graphic, and a private court-rental ad. Work that used to take hours, done faster and better-looking, so he can get back on court with his players. ([Original post](https://www.instagram.com/reel/DhF7jKHRJdm/)) (2026-12-18). Details self-reported via the cwybruce issue 86 summary.
+
+**1015. Running a shop solo: 20 unread emails, 15 new messages, 8 booking requests — one voice note, drafts first** ✅ — Nikki Son (@beautybynicksz, Instagram, 2026-12-18). The beauty-shop owner runs her small shop alone — creator, front desk, admin and operations in one. The video shows the overload as notifications: 20 unread emails, 15 new messages, 8 booking requests. By voice she has her Muse "Sage" draft reminder emails for next week's clients and save them as drafts without sending, then summarise next week's schedule and find the gaps; it returns detailed calendar information. Drafts ready for her review, gaps laid out, management time saved. ([Original post](https://www.instagram.com/reel/DhEfcKyP_gC/)) (2026-12-18). Details self-reported via the cwybruce issue 86 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -2016,7 +2026,7 @@ You can only pin your own case; failed verifications are not notified individual
 **401. Muse took over Facebook ads: 2,000 subscribers in two weeks at $1.62 each** ✅ — [@infanodes](https://www.threads.com/@infanodes) (Threads, 2026-11-15). A case study the account shared: a person let Muse take over their Facebook ad campaigns; Muse fixed a long-standing tracking problem in one session and replaced the human ad manager — 2,000 new subscribers in two weeks at $1.62 each. [Original post](https://www.threads.com/@infanodes/post/DfxfEWujw1C) (2026-11-15). A third-party case-study retelling; the person involved is unnamed.
 
 <details>
-<summary>Show the other 74 cases</summary>
+<summary>Show the other 75 cases</summary>
 
 **70. Plumbing company morning ops on autopilot** 🟡 — Jon ONeill (@HouseHackerJon). One 6am message from bed: job board updated, customer texted, office manager briefed on Slack before 8am.
 
@@ -2167,6 +2177,8 @@ You can only pin your own case; failed verifications are not notified individual
 
 **990. Restaurant owner, again: he cloned the Barkeep inventory app he had used for about two years — usable model in 20 minutes** ✅ — u/drumsnflats (Reddit r/MuseAgent, 2026-12-16). A sequel from the same author as case #954 in this library. This time he cloned Barkeep, his inventory app of about two years (bottle weights, beer counts, keg weights, food, sales numbers): uploading UI screenshots of about three screens and explaining what the buttons do produced a usable model in about 20 minutes. The morning's real inventory ran about 80% smoothly; calling out bottle names by voice failed because the app's voice module could not understand his Southern accent; an add button that shifted with drink-name length was fixed in 30 seconds after he explained it in voice chat. Muse also refreshed his whole TV beer-menu Specials slideshow (unified fonts, style and colours, plus app and delivery pages). About 30 minutes total and 20% of his free weekly allowance; he is downloading old reports to build a monthly trend library and says this may be his last month paying for Barkeep. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1yml074/restaurant_owner_again_cloned_my_barkeep/)) (2026-12-16).
 
+**1004. Holding his newborn, he asks "which orders have not shipped today" — it checks Shopify and compares Sunday shipping** ✅ — Ed Eason (@ed610_, Instagram, 2026-12-18). A father of three who runs E3 Supplements alongside a full-time job, filming in his kitchen with his newborn in his arms: while he is away, Muse watches his Shopify unfulfilled orders. He asks by text or voice which orders need to go out tomorrow, and it answers #1084 blue raspberry pre-workout, $55.90, unfulfilled; asked how to ship on a Sunday when the post office is closed, it price-compares and recommends UPS Ground at $6.02 (FedEx Home Delivery $7.49). Unshipped orders located at a glance, Sunday shipping $1.47 cheaper than FedEx; he says the saved time goes to family and growing the business. ([Original post](https://www.instagram.com/reel/DhE00IeKw3P/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary, not independently verified.
+
 </details>
 
 ## 🤝 Contribute
@@ -2193,10 +2205,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2026-12-20**: 6 new cases added (all 6 user cases from cwybruce issue 85), all marked ✅. **Total: 1009**.
+- **2026-12-21**: 6 new cases added (all 6 user cases from cwybruce issue 86), all marked ✅. **Total: 1015**.
 
 <details>
-<summary>Show earlier 67 changelog entries</summary>
+<summary>Show earlier 68 changelog entries</summary>
+
+- **2026-12-20**: 6 new cases added (all 6 user cases from cwybruce issue 85), all marked ✅. **Total: 1009**.
 
 - **2026-12-19**: 6 new cases added (4 from cwybruce issue 84, 2 from Reddit r/MuseAgent), all marked ✅. The library passes 1,000 cases. **Total: 1003**.
 
