@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1015,
-    "updated": "2026-12-21",
+    "count": 1021,
+    "updated": "2026-12-22",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -13876,6 +13876,84 @@
       "re": "Reminders drafted not sent, schedule gaps laid out",
       "d": "语音让 Sage 起草下周客户提醒存草稿，汇总日程找空档",
       "de": "Voice-asks Sage to draft next week's client reminders unsent and summarise the schedule with gaps"
+    },
+    {
+      "t": "法国罚单 $200 变 $40，还查出超速时他在发消息",
+      "te": "$200 French ticket cut to $40, timeline retraced",
+      "c": "money",
+      "a": "Gabiche（YouTuber，博客长文，2026-12-20）",
+      "ae": "Gabiche (YouTuber, blog post, 2026-12-20)",
+      "x": null,
+      "b": "cross",
+      "r": "第一天省 $160，申诉信与涨价提醒一并办",
+      "re": "Saved $160 on day one, appeal letters and pay reminder done",
+      "d": "罚单拍照逐张说清金额截止日、代写法语申诉信、主动催付，回溯消息重建谁在开车",
+      "de": "Photographed tickets explained with amounts and deadlines, French appeal letters drafted, proactive pay reminder, messages retraced to show who was driving"
+    },
+    {
+      "t": "处方药付现金比走医保一年省 $1,086–1,602",
+      "te": "Paying cash beats Part D by $1,086–1,602 a year",
+      "c": "money",
+      "a": "Sara Contreras（@latindivacomedy，Instagram，2026-12-20）",
+      "ae": "Sara Contreras (@latindivacomedy, Instagram, 2026-12-20)",
+      "x": "https://www.instagram.com/reel/DhLGyRNT2Vy/",
+      "b": "ok",
+      "r": "三种仿制药现金价对保险价逐项比清",
+      "re": "Three generics priced cash vs insurance, item by item",
+      "d": "让 Muse 把付现金与走 Aetna Part D 对三种仿制药逐项比价",
+      "de": "Muse prices three generic drugs paying cash versus the Aetna Part D plan, item by item"
+    },
+    {
+      "t": "3,481 条健身收藏跨两账号筛成四日计划 PDF",
+      "te": "3,481 saved workouts screened into a 4-day PDF",
+      "c": "productivity",
+      "a": "Micah Grigsby（@kinghardpoint_，Instagram，2026-12-20）",
+      "ae": "Micah Grigsby (@kinghardpoint_, Instagram, 2026-12-20)",
+      "x": "https://www.instagram.com/reel/DhJ1gPzuM5X/",
+      "b": "ok",
+      "r": "一周四练周一三五六逐日排好",
+      "re": "Four training days laid out Mon/Wed/Fri/Sat",
+      "d": "跨两个 IG 账号收藏拉取、过滤客户与康复类内容、前后链分化出 PDF",
+      "de": "Pulls saves across two Instagram accounts, filters client and rehab content, splits anterior/posterior into a PDF"
+    },
+    {
+      "t": "15 条视频它看完转写排名，只留 5 条",
+      "te": "15 videos watched, transcribed, ranked, 5 kept",
+      "c": "content",
+      "a": "TheShooterCoc（@theshootercoc，Instagram，2026-12-19）",
+      "ae": "TheShooterCoc (@theshootercoc, Instagram, 2026-12-19)",
+      "x": "https://www.instagram.com/reel/DhI2vA3oXAL/",
+      "b": "ok",
+      "r": "手动要一整个下午，它排名给顺序链接理由",
+      "re": "A manual afternoon's work, ranked with order, links, reasons",
+      "d": "Drive 里 15 条视频逐条观看转写排名，挑 5 条给顺序和理由",
+      "de": "Fifteen Drive videos watched and transcribed one by one, ranked, top 5 kept with order and reasons"
+    },
+    {
+      "t": "玩具车三价比清，信件拍照变一页行动摘要",
+      "te": "Toy car priced three ways, letters into summaries",
+      "c": "productivity",
+      "a": "Munish Kumar（Facebook，2026-12-19）",
+      "ae": "Munish Kumar (Facebook, 2026-12-19)",
+      "x": "https://www.facebook.com/reel/4471537906442993/",
+      "b": "ok",
+      "r": "比价等批准才买，收藏夜里分好类",
+      "re": "Price check waits for approval, saves sorted overnight",
+      "d": "信件拍照出行动摘要、邮件转发抽提醒、跨店比价、收藏后台分类拼周末计划",
+      "de": "Letter photos become action summaries, forwarded mail becomes reminders, cross-shop price checks, saves sorted in the background into a weekend plan"
+    },
+    {
+      "t": "巴塞罗那婚礼整包交办，积分商务舱加盯价",
+      "te": "Barcelona wedding trip briefed whole, fare watch on",
+      "c": "travel",
+      "a": "@feel_itsee_it（Instagram，2026-12-19）",
+      "ae": "@feel_itsee_it (Instagram, 2026-12-19)",
+      "x": "https://www.instagram.com/reel/DhI5p-ehP7f/",
+      "b": "ok",
+      "r": "三条件拼好行程空间，还替他盯机票价",
+      "re": "Three constraints assembled into a trip space with fare watch",
+      "d": "语音交代抵达日期、积分商务舱、酒店近会场，建 Barcelona Trip 空间并盯价",
+      "de": "Voice brief: arrival date, points business class, hotel near venue; builds a Barcelona Trip space and watches fares"
     }
   ]
 }
