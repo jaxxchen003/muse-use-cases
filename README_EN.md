@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1021 cases** ｜ 🕐 **Last updated: 2026-12-22** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1027 cases** ｜ 🕐 **Last updated: 2026-12-23** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -44,26 +44,24 @@ You can only pin your own case; failed verifications are not notified individual
 
 ## Categories
 
-- 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (132)
+- 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (133)
 - ✈️ [Travel](#️-travel) (120)
 - 🛒 [Shopping](#-shopping) (118)
-- ⚡ [Productivity · automation](#-productivity--automation) (332)
+- ⚡ [Productivity · automation](#-productivity--automation) (336)
 - 🎨 [Content · creation](#-content--creation) (99)
 - 🛠️ [Dev · building](#️-dev--building) (138)
-- 💼 [Business · consumer rights](#-business--consumer-rights) (82)
+- 💼 [Business · consumer rights](#-business--consumer-rights) (83)
 
 > Each category shows today's new cases + its Top 5 picks by default; click to expand the rest. The changelog shows only the latest entry by default.
 
 ---
 
 ## 💰 Money saving · bills · claims
-**🆕 New today (2026-12-22) — 2 cases**
+**🆕 New today (2026-12-23) — 1 case**
 
-<!-- New today (2026-12-22): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-23): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1016. A $200 French speeding ticket became $40, and it found he was texting his mum at that minute** 🟡 — Gabiche (YouTuber, blog post, 2026-12-20; states nothing is sponsored by Meta). After driving in Italy and France he received several French traffic tickets that grow pricier over time. He photographed the letters for Muse; it explained each one's reason, amount and deadline, advised appealing some and drafted the formal French letters — two days later the $200 ticket became $40. Days later Muse proactively reminded him to pay before it rose again, a reminder he never set. Unsure whether he or his partner was driving, he had it retrace that day's phone and messages: at the ticket minute he was messaging his mum, and he never texts while driving, so he was the passenger (he notes this is not legal evidence). The same post covers a Monday inbox sweep for invoices, payment deadlines and forgotten subscriptions; a morning digest of calendar, training and YouTube data that surfaced a 2019 video with 127.5 watch-hours in 28 days, beating a December upload's 42.8 (he verified in YouTube Studio); and a bedtime brand-deal screen that caught a fake pitch signed James but opening "Hi, my name is Alex". Saved $160 on day one. Web article, author text only, no link; figures self-reported via the cwybruce issue 87 summary.
-
-**1017. After comparing prescription cover, the answer was skip insurance and pay cash: $1,086–1,602 a year saved** ✅ — Sara Contreras (@latindivacomedy, Instagram, 2026-12-20). Finding her Medicare Part D plan expensive and comparison tedious, she had Muse price three generic drugs two ways — paying cash versus her Aetna Part D plan — item by item; cash came out $1,086–1,602 a year cheaper. The video also shows Muse managing her schedule; she praises the privacy protection and daily reminders, and closes by noting the merchants and products shown are AI-generated suggestions unrelated to Meta. ([Original post](https://www.instagram.com/reel/DhLGyRNT2Vy/)) (2026-12-20). Figures self-reported via the cwybruce issue 87 summary.
+**1022. Eight subscriptions cancelled and an $801.80 fake-ticket refund recovered on night one: $5,000+ saved in a year, inbox from 100k to about 1,100** ✅ — Brian Nugget Boltwood (@nuggetspeaks, Instagram, 2026-12-21; caption explicitly says Not an ad). He says his AI agent saved him over $5,000 in a year, most of it on the first night: it cancelled Adobe Creative Cloud, Shopify, HBO Max, Experian, Evernote, Canva, MasterClass and Grammarly one by one — a job he previously paid Rocket Money to do; after he was scammed with fake Jo Koy tickets, the agent recovered an $801.80 refund; and his inbox dropped overnight from over 100,000 messages to about 1,100. ([Original post](https://www.instagram.com/reel/DhOuKw5OdzF/)) (2026-12-21). Figures self-reported via the cwybruce issue 88 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -80,7 +78,7 @@ You can only pin your own case; failed verifications are not notified individual
 **359. He calls his Muse Sparx — it dug up 17 forgotten subscriptions and cancelled them, saving him over $4,000 a year** ✅ — u/AdEvening6998 (Reddit r/MuseAgent, 2026-11-14). He asked his Muse, Sparx, to go looking for subscriptions he had signed up for and forgotten over the years; it found more than 17 he no longer needed, and — with his permission — cancelled them, including accounts that used to send him on a wild goose chase when he tried to cancel himself. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbe6p/muse_has_saved_me_over_4000_a_year/)). A user self-report; the $4,000-a-year figure appears only in the post's title, and the body lists no amounts.
 
 <details>
-<summary>Show the other 125 cases</summary>
+<summary>Show the other 127 cases</summary>
 
 **4. AT&T broadband $80 → $30/mo + 3 months free + doubled speed** ✅ — [@NoSaberNiPapa](https://x.com/NoSaberNiPapa). [Original post](https://x.com/NoSaberNiPapa/status/2099947510349316129).
 
@@ -334,15 +332,13 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1001. Benny watches balances and due dates across six linked accounts, reads mail overnight, briefs her in the morning** ✅ — Elena Gil (@elenagil_1, Instagram, 2026-12-16). She named her Muse "Benny": a morning briefing — mail read overnight, bills, deadlines and replies owed summarised by morning; money watch — balances, due dates and incoming payments checked across six linked accounts; a New York trip strung from saved Instagram posts with bookings and reminders; discount verification — checking a deal is real before she posts it, then generating the shopping link; and voice lists — her voice memos sorted into to-do, to-shoot and to-buy lists. The screen recording shows the 11 December interface. ([Original post](https://www.instagram.com/reel/DhBoYk0quiW/)) (2026-12-16). Details self-reported via the cwybruce issue 84 summary.
 
+**1016. A $200 French speeding ticket became $40, and it found he was texting his mum at that minute** 🟡 — Gabiche (YouTuber, blog post, 2026-12-20; states nothing is sponsored by Meta). After driving in Italy and France he received several French traffic tickets that grow pricier over time. He photographed the letters for Muse; it explained each one's reason, amount and deadline, advised appealing some and drafted the formal French letters — two days later the $200 ticket became $40. Days later Muse proactively reminded him to pay before it rose again, a reminder he never set. Unsure whether he or his partner was driving, he had it retrace that day's phone and messages: at the ticket minute he was messaging his mum, and he never texts while driving, so he was the passenger (he notes this is not legal evidence). The same post covers a Monday inbox sweep for invoices, payment deadlines and forgotten subscriptions; a morning digest of calendar, training and YouTube data that surfaced a 2019 video with 127.5 watch-hours in 28 days, beating a December upload's 42.8 (he verified in YouTube Studio); and a bedtime brand-deal screen that caught a fake pitch signed James but opening "Hi, my name is Alex". Saved $160 on day one. Web article, author text only, no link; figures self-reported via the cwybruce issue 87 summary.
+
+**1017. After comparing prescription cover, the answer was skip insurance and pay cash: $1,086–1,602 a year saved** ✅ — Sara Contreras (@latindivacomedy, Instagram, 2026-12-20). Finding her Medicare Part D plan expensive and comparison tedious, she had Muse price three generic drugs two ways — paying cash versus her Aetna Part D plan — item by item; cash came out $1,086–1,602 a year cheaper. The video also shows Muse managing her schedule; she praises the privacy protection and daily reminders, and closes by noting the merchants and products shown are AI-generated suggestions unrelated to Meta. ([Original post](https://www.instagram.com/reel/DhLGyRNT2Vy/)) (2026-12-20). Figures self-reported via the cwybruce issue 87 summary.
+
 </details>
 
 ## ✈️ Travel
-**🆕 New today (2026-12-22) — 1 case**
-
-<!-- New today (2026-12-22): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1021. No time to plan a May Barcelona wedding trip, so the whole brief went to "Jack": points business class, hotel near the venue** ✅ — @feel_itsee_it (Instagram, 2026-12-19). The US-based English teacher, travelling to Barcelona for a wedding in May with no time to plan, voice-briefed his Muse "Jack": arrive before 16 May, business class on points, hotel close to the venue. The screen recording shows a "Barcelona Trip" page with KLM options (San Diego–Amsterdam–Barcelona) and hotel picks across Eixample, El Born, Gràcia and Barceloneta; the AI confirms the trip space is built (flights, hotels, checklist) and asks whether to watch fares — he says yes. ([Original post](https://www.instagram.com/reel/DhI5p-ehP7f/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -358,7 +354,7 @@ You can only pin your own case; failed verifications are not notified individual
 **360. The day every plane was grounded, her Muse Pip tried three times: $419 sold out, $425 sold out, $325.40 booked** ✅ — Rachel Gainsbrugh (@drrachelgainsbrugh, co-authored with @short.term.gems, Instagram, 2026-11-15). The FAA had grounded every plane in America the day before, and she was stranded in Florida with her son's homecoming that night; packing her suitcase, she talked out loud to her Muse Pip: it found a Miami seat for $419 — she said yes and it sold out — then $425, sold out again — then Miami to Atlanta for $325.40, booked. She paid on a secure link, so Pip never saw her card number, and Pip texted her admin the date, time and confirmation number; the best seat her admin found searching at the same time was $2,000 one way. ([Original post](https://www.instagram.com/reel/DfviPJDEjzn/)). A user self-report; Pip first put her in a last-row middle seat, and her admin moved her to a front window seat — fast AI, human finishing touches.
 
 <details>
-<summary>Show the other 114 cases</summary>
+<summary>Show the other 115 cases</summary>
 
 **29. 7-hour delay → $250 Delta credit in 5 min** 🟡 — Ejaaz ([@cryptopunk7213](https://x.com/cryptopunk7213)). Muse filed the complaint, rebooked an alternative flight, replied to support emails. [Original post](https://x.com/cryptopunk7213/status/2102179999122153690) (2026-09-21).
 
@@ -588,6 +584,8 @@ You can only pin your own case; failed verifications are not notified individual
 **974. The headline fare looked cheaper; checkout wasn't — Muse caught it** ✅ — Justin Yau (@justinyauhl, Threads, 2026-12-17). He no longer compares flight prices site by site; Muse checked for him and found a booking site whose headline price was cheap but whose checkout total beat the airline's own site and excluded baggage — he nearly fell for it. He adds that it compares true totals, checks baggage terms, handles email and follows up on schedule. ([Original post](https://www.threads.com/@justinyauhl/post/Dg7aDfOnzsf)) (2026-12-17).
 
 **1012. About 200 emails a day, and for the first time everything sorted before departure: Germany itinerary plus in-budget travel insurance** ✅ — Chris Pelajo (@chrispelajooficial, Instagram, 2026-12-19). Travelling to Germany to see her niece and brother-in-law, she says it is the first trip where everything was arranged before leaving — Muse built a detailed Germany itinerary (dates, museums, Christmas markets, transport links), and asked to handle travel insurance within budget, it prepared everything on the website. She gets about 200 emails a day and finds the inbox anxiety-inducing; connected to her email, WhatsApp and calendar, Muse summarises each morning by topic, itinerary and deadline. She stresses the approval boundary: she asks, it prepares, she approves, then it acts — nothing sent, booked or deleted without permission. ([Original post](https://www.instagram.com/reel/DhI49nDBnvC/)) (2026-12-19). Details self-reported via the cwybruce issue 86 summary.
+
+**1021. No time to plan a May Barcelona wedding trip, so the whole brief went to "Jack": points business class, hotel near the venue** ✅ — @feel_itsee_it (Instagram, 2026-12-19). The US-based English teacher, travelling to Barcelona for a wedding in May with no time to plan, voice-briefed his Muse "Jack": arrive before 16 May, business class on points, hotel close to the venue. The screen recording shows a "Barcelona Trip" page with KLM options (San Diego–Amsterdam–Barcelona) and hotel picks across Eixample, El Born, Gràcia and Barceloneta; the AI confirms the trip space is built (flights, hotels, checklist) and asks whether to watch fares — he says yes. ([Original post](https://www.instagram.com/reel/DhI5p-ehP7f/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
 
 </details>
 
@@ -839,13 +837,17 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## ⚡ Productivity · automation
-**🆕 New today (2026-12-22) — 2 cases**
+**🆕 New today (2026-12-23) — 4 cases**
 
-<!-- New today (2026-12-22): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-23): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1018. 3,481 saved workout videos and no plan: it screened two accounts and produced a four-day training PDF** ✅ — Micah Grigsby (@kinghardpoint_, Instagram, 2026-12-20). The fitness coach says he had saved 3,481 fitness posts with no training plan. He had his Muse "Hardy" build a four-day weekly plan from the saves on his two Instagram accounts (@hardpointfitnesstraining and @kinghardpoint_); it confirmed it would pull across both accounts, filter out client and rehab content, and split anterior/posterior chains. The video shows the PDF "MICAH'S 4-DAY WEEKLY WORKOUT PLAN" laid out for Monday, Wednesday, Friday and Saturday. Now he walks into the gym knowing what to train. ([Original post](https://www.instagram.com/reel/DhJ1gPzuM5X/)) (2026-12-20). Figures self-reported via the cwybruce issue 87 summary.
+**1023. It removed her from 295 inactive Facebook groups: about 9 hours saved** ✅ — ShaChena Gibbs (Facebook, 2026-12-21). Last week she had Muse automatically remove her from 295 inactive Facebook Groups, saving about 9 hours by her account; commenters shared their own uses (group-post monitoring, scheduling, automatic comment follow-up, tracking replacements for stolen items), and she replied that it is now also removing her from inactive Pages. ([Original post](https://www.facebook.com/shachengibbs/posts/pfbid0TJ2aVFakxrCmu68BYHDuB7S7xqiEQ6pxaT7thQJZxVvnGpfftRZWJwmtQt9nsWJbl)) (2026-12-21). Figures self-reported via the cwybruce issue 88 summary.
 
-**1020. One toy car, three prices — ₹200, ₹257, ₹650: letters photographed into one-page summaries, saves sorted overnight** ✅ — Munish Kumar (Facebook, 2026-12-19). Four uses in one demo: photograph an office letter and Muse returns clean text plus a one-page action summary (amounts, dates, next steps); forward it an email and it extracts and sets the reminders, dates and to-dos; wanting a Hot Wheels Spider-Man car, it compares three shops at ₹200 / ₹257 / ₹650 and waits for his approval before buying; at night it sorts his saved social posts into Mountains / Music / Family in the background and assembles a weekend mountain plan. ([Original post](https://www.facebook.com/reel/4471537906442993/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
+**1024. Two years of Threads saves — 231 posts sorted into 8 folders; when the API could not file them, it opened a browser and did it one by one** ✅ — Monting (@monting__, Threads, 2026-12-21). Threads only added saved-post folders in late November, and he had 231 uncategorized saves from two years. Told to organize his Threads saves, Muse read the posts, flagged 22 as no longer accessible, and split the rest into 8 themes (Rokomi and kids, AI agents and tools, home life, etc.); when the API could not archive them, it switched to the web browser, filed each post into its folder manually and checked the counts — screenshots show all 231 in place. ([Original post](https://www.threads.com/@monting__/post/DhOangXj7kW)) (2026-12-21). Figures self-reported via the cwybruce issue 88 summary.
+
+**1025. 166 Facebook saves scattered across 14 collections, all categorized — plus a list of 32 duplicates awaiting his OK to delete** ✅ — Tang Jianbin (@tom122876, Threads, 2026-12-21; post ends with an invite-code tail). Finding anything among 166 saves in 14 collections was hopeless, so he had Muse categorize them one by one automatically, produce a list of 32 duplicates for him to confirm before deletion, and watch prices on things he wants, alerting only at his target price. ([Original post](https://www.threads.com/@tom122876/post/DhMqZK0D9Ld)) (2026-12-21). Figures self-reported via the cwybruce issue 88 summary.
+
+**1026. Installed Muse? Change these 5 settings first: 4,100 likes and 3,700 comments all asking for the guide** ✅ — Ninon (@ninon.ia_officiel, Instagram, 2026-12-21; French AI creator, screen-recorded demo). Her five must-change settings: turn off "use conversations to improve the model" in data controls (on by default); set connector and web-access permissions to "ask every time", never permanent; do not connect Facebook/Instagram/Threads or the Interests connector — use a separate email; receive tasks via a dedicated Muse Mail address instead of your main inbox; and regularly review and delete what the agent remembers. She also warns that even non-users are affected when others share their data with it. Comments flooded with "Privé" requests for the guide, alongside users questioning why they should trust Meta. ([Original post](https://www.instagram.com/reel/DhOVB2qItbb/)) (2026-12-21). Settings paths as demonstrated by the creator, via the cwybruce issue 88 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -862,7 +864,7 @@ You can only pin your own case; failed verifications are not notified individual
 **364. One Muse, 96 jobs: six weeks to a household run by an agent** ✅ — u/Destable (Reddit r/MuseAgent, 2026-11-14). Built over about six weeks in evenings and weekends by one non-technical owner and their Muse: 96 capabilities, each with the actual stack spelled out — home network watches (gateway latency, speed vs. plan, a census of every LAN device), a secure credentials vault (Muse signs in without ever seeing a password), HomeKit (32 Apple Home, 160+ accessories), a budget workbook, a family cookbook site and more; the owner's contribution was prompting clearly, making the judgment calls, and helping logic through the places Muse got stuck. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbn4k/when_i_got_muse_i_searched_everywhere_for_ideas/)). A user build log; the original post lists all 96 capabilities with a full methodology for each, and this entry follows a representative selection.
 
 <details>
-<summary>Show the other 325 cases</summary>
+<summary>Show the other 327 cases</summary>
 
 **47. Inbox zero: unsubscribes / resubscribes / daily digest** — 于為暢 (Wei Chang Yu).
 
@@ -1515,15 +1517,13 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1013. Saved recipes she never cooked, turned into a week of dinners, all under 30 minutes** ✅ — Julia Sartini (@juliasartini1, Instagram, 2026-12-18). The content creator had her Muse "Mello" turn her Instagram saved recipes into a weekly dinner plan plus shopping list, then voice-added constraints — every dish under 30 minutes, a more minimal layout. It generated a "Weekly Dinner Plan Space": seven dinners with photos linking back to the original posts, and a shopping list grouped by category, ready to open anytime. She says the daily "what is for dinner" pressure is gone. ([Original post](https://www.instagram.com/reel/DhGcgufpUwU/)) (2026-12-18). Her content-board case is already in this library; this is a new post. Details self-reported via the cwybruce issue 86 summary.
 
+**1018. 3,481 saved workout videos and no plan: it screened two accounts and produced a four-day training PDF** ✅ — Micah Grigsby (@kinghardpoint_, Instagram, 2026-12-20). The fitness coach says he had saved 3,481 fitness posts with no training plan. He had his Muse "Hardy" build a four-day weekly plan from the saves on his two Instagram accounts (@hardpointfitnesstraining and @kinghardpoint_); it confirmed it would pull across both accounts, filter out client and rehab content, and split anterior/posterior chains. The video shows the PDF "MICAH'S 4-DAY WEEKLY WORKOUT PLAN" laid out for Monday, Wednesday, Friday and Saturday. Now he walks into the gym knowing what to train. ([Original post](https://www.instagram.com/reel/DhJ1gPzuM5X/)) (2026-12-20). Figures self-reported via the cwybruce issue 87 summary.
+
+**1020. One toy car, three prices — ₹200, ₹257, ₹650: letters photographed into one-page summaries, saves sorted overnight** ✅ — Munish Kumar (Facebook, 2026-12-19). Four uses in one demo: photograph an office letter and Muse returns clean text plus a one-page action summary (amounts, dates, next steps); forward it an email and it extracts and sets the reminders, dates and to-dos; wanting a Hot Wheels Spider-Man car, it compares three shops at ₹200 / ₹257 / ₹650 and waits for his approval before buying; at night it sorts his saved social posts into Mountains / Music / Family in the background and assembles a weekend mountain plan. ([Original post](https://www.facebook.com/reel/4471537906442993/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
+
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2026-12-22) — 1 case**
-
-<!-- New today (2026-12-22): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1019. Handed it 15 videos; it watched, transcribed and ranked them, keeping only 5** ✅ — TheShooterCoc (@theshootercoc, Instagram, 2026-12-19). The Spanish-language creator gave Muse 15 videos from Google Drive; it watched and transcribed each one, ranked them, and kept only the 5 worth using (the on-screen ranking includes Video 4, 9, 12, 2) with order, links and reasons. Doing it manually, he says, would take a whole afternoon. He then extends the same approach to shop product selection, competitor watching and ad-creative hunting. ([Original post](https://www.instagram.com/reel/DhI2vA3oXAL/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -1539,7 +1539,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 93 cases</summary>
+<summary>Show the other 94 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1727,6 +1727,8 @@ You can only pin your own case; failed verifications are not notified individual
 **1009. An independent musician with no manager: it lays out his 1.96M-play data and pre-schedules a studio week** ✅ — Kid Navi (@kid.navi, Instagram, 2026-12-18). The independent musician says saved music videos and inspiration used to slip his mind until Muse: the screen recording shows it refreshing his email, planning a recording-studio and video-shoot week, and surfacing his numbers (1.96 million plays, 309,000 listeners); he has it schedule 21–27 December, swap its avatar to "bird Steve", and add it as his Instagram banner. Scheduling plus data summary in one place for a manager-less artist; he says he downloaded it that day and recommends it to independent creators to keep their time for music. ([Original post](https://www.instagram.com/reel/DhG5ltfPkkR/)) (2026-12-18). Details self-reported via the cwybruce issue 85 summary.
 
 **1010. Brand deals all live in her inbox: it filters out the commission-only ones and boards the rest** ✅ — Daisy Michelle (@daisyymichelle, Instagram, 2026-12-19). The creator says most of her time goes to non-creative work like email and brand deals. She had Muse check the day's new partnership emails; it summarised opportunities including RayNeo x Call of Duty, XREAL, Insta360, an AI-3D collab and TikTok UGC, tagged them by her preferences and skipped the commission-only projects. She then had it build a "Creator Business Hub" — one board with 7 partnerships, 3 content items and 7 follow-ups, concrete deadlines (Block Crush re-upload 10 Dec, Bubble Cash 14 Dec, Mistplay concept draft 18 Dec), four tabs (Today / Partnerships / Content / Follow-ups), fees, deliverables and next steps. Deal emails filtered first, the rest on one dated business board. ([Original post](https://www.instagram.com/reel/DhHOC8WP-SI/)) (2026-12-19). Details self-reported via the cwybruce issue 86 summary, not independently verified.
+
+**1019. Handed it 15 videos; it watched, transcribed and ranked them, keeping only 5** ✅ — TheShooterCoc (@theshootercoc, Instagram, 2026-12-19). The Spanish-language creator gave Muse 15 videos from Google Drive; it watched and transcribed each one, ranked them, and kept only the 5 worth using (the on-screen ranking includes Video 4, 9, 12, 2) with order, links and reasons. Doing it manually, he says, would take a whole afternoon. He then extends the same approach to shop product selection, competitor watching and ad-creative hunting. ([Original post](https://www.instagram.com/reel/DhI2vA3oXAL/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
 
 </details>
 
@@ -2019,6 +2021,12 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 💼 Business · consumer rights
+**🆕 New today (2026-12-23) — 1 case**
+
+<!-- New today (2026-12-23): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1027. Handed her whole side hustle to it for a week: two blogs launched, 30+ prize draws all approved by her — ¥7,150 expected, ¥0 actually received** 🟡 — Mana (Navrolab, Japanese user, blog post published 2026-12-02, updated 2026-12-18; states nobody paid her, not sponsored). For one week Muse ran her real side projects: built two WordPress blogs from zero (server, domain, design, categories, first posts); every morning it searched for legitimate prize draws and presented a candidate list, entering only the ones she approved by number — 30+ entries in the week, no auto-entry, no fabricated survey answers; daily routines on three points sites (Moppy, Hapitas, Fruit Mail) plus a survey panel ran automatically, skipping and reporting unknown facts instead of guessing; GA4, a GDPR cookie banner and hourly email triage were set up too. Failures are documented as well: CAPTCHAs blocking it, the server barring the cloud browser from the admin panel, two "done" reports that did not match reality, and a long task stalling after two hours. Ledger kept honestly separate: goal ¥16,699, expected ¥7,150 after a week (mostly affiliate self-referrals), confirmed received ¥0. Web article, author text only, no link; figures self-reported via the cwybruce issue 88 summary.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -2217,10 +2225,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2026-12-22**: 6 new cases added (all 6 user cases from cwybruce issue 87; 5 marked ✅, 1 web article marked 🟡 with author text only). **Total: 1021**.
+- **2026-12-23**: 6 new cases added (all 6 user cases from cwybruce issue 88; 5 marked ✅, 1 web article marked 🟡 with author text only). **Total: 1027**.
 
 <details>
-<summary>Show earlier 69 changelog entries</summary>
+<summary>Show earlier 70 changelog entries</summary>
+
+- **2026-12-22**: 6 new cases added (all 6 user cases from cwybruce issue 87; 5 marked ✅, 1 web article marked 🟡 with author text only). **Total: 1021**.
 
 - **2026-12-21**: 6 new cases added (all 6 user cases from cwybruce issue 86), all marked ✅. **Total: 1015**.
 

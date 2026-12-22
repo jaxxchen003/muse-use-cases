@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1021,
-    "updated": "2026-12-22",
+    "count": 1027,
+    "updated": "2026-12-23",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -13954,6 +13954,84 @@
       "re": "Three constraints assembled into a trip space with fare watch",
       "d": "语音交代抵达日期、积分商务舱、酒店近会场，建 Barcelona Trip 空间并盯价",
       "de": "Voice brief: arrival date, points business class, hotel near venue; builds a Barcelona Trip space and watches fares"
+    },
+    {
+      "t": "第一晚退 8 个订阅、追回 $801.80 假票退款，一年省 $5,000 多",
+      "te": "Eight subscriptions cancelled night one, $5,000+ saved in a year",
+      "c": "money",
+      "a": "Brian Nugget Boltwood（@nuggetspeaks，Instagram，2026-12-21）",
+      "ae": "Brian Nugget Boltwood (@nuggetspeaks, Instagram, 2026-12-21)",
+      "x": "https://www.instagram.com/reel/DhOuKw5OdzF/",
+      "b": "ok",
+      "r": "退订、追退款、清收件箱第一晚一并办了",
+      "re": "Cancellations, refund recovery and inbox cleanup all on night one",
+      "d": "逐个取消 8 个订阅，追回假门票 $801.80，收件箱 10 万封降到约 1,100",
+      "de": "Cancels 8 subscriptions, recovers $801.80 for fake tickets, cuts inbox from 100k to about 1,100"
+    },
+    {
+      "t": "295 个不活跃 Facebook 群组全退，省约 9 小时",
+      "te": "Removed from 295 inactive Facebook groups, about 9 hours saved",
+      "c": "productivity",
+      "a": "ShaChena Gibbs（Facebook，2026-12-21）",
+      "ae": "ShaChena Gibbs (Facebook, 2026-12-21)",
+      "x": "https://www.facebook.com/shachengibbs/posts/pfbid0TJ2aVFakxrCmu68BYHDuB7S7xqiEQ6pxaT7thQJZxVvnGpfftRZWJwmtQt9nsWJbl",
+      "b": "ok",
+      "r": "295 个群组批量退出，手工活省约 9 小时",
+      "re": "Bulk exit from 295 groups, about 9 hours of manual work saved",
+      "d": "让 Muse 自动退出不活跃群组，接着同样处理不活跃 Pages",
+      "de": "Has Muse auto-leave inactive groups, then do the same for inactive Pages"
+    },
+    {
+      "t": "231 条 Threads 收藏分进 8 个文件夹，API 不行就浏览器逐条归",
+      "te": "231 Threads saves filed into 8 folders via browser, one by one",
+      "c": "productivity",
+      "a": "Monting（@monting__，Threads，2026-12-21）",
+      "ae": "Monting (@monting__, Threads, 2026-12-21)",
+      "x": "https://www.threads.com/@monting__/post/DhOangXj7kW",
+      "b": "ok",
+      "r": "231 条收藏全部分类归位",
+      "re": "All 231 saves categorized and filed",
+      "d": "读完收藏分 8 个主题，API 归不了档就开浏览器逐条手动归并核对数量",
+      "de": "Reads the saves, sorts into 8 themes, then files each via browser when the API cannot"
+    },
+    {
+      "t": "166 条 Facebook 收藏全分类，32 条重复等确认删",
+      "te": "166 Facebook saves categorized, 32 duplicates listed for approval",
+      "c": "productivity",
+      "a": "唐健斌（@tom122876，Threads，2026-12-21）",
+      "ae": "Tang Jianbin (@tom122876, Threads, 2026-12-21)",
+      "x": "https://www.threads.com/@tom122876/post/DhMqZK0D9Ld",
+      "b": "ok",
+      "r": "收藏全分类，重复列清单等点头，顺带盯价",
+      "re": "Saves categorized, duplicates listed for approval, price watch added",
+      "d": "逐条自动分类 14 个收藏夹的 166 条收藏，重复项列清单人工确认",
+      "de": "Auto-categorizes 166 saves across 14 collections; duplicates listed for manual confirmation"
+    },
+    {
+      "t": "装了 Muse 先改 5 个隐私设置，3,700 条评论要指南",
+      "te": "Change 5 Muse privacy settings first; 3,700 comments ask for the guide",
+      "c": "productivity",
+      "a": "Ninon（@ninon.ia_officiel，Instagram，2026-12-21）",
+      "ae": "Ninon (@ninon.ia_officiel, Instagram, 2026-12-21)",
+      "x": "https://www.instagram.com/reel/DhOVB2qItbb/",
+      "b": "ok",
+      "r": "上手先改 5 个隐私开关再派活",
+      "re": "Fix 5 privacy switches before assigning any work",
+      "d": "关对话训练、权限每次询问、不连社交连接器、专用邮箱、定期审记忆",
+      "de": "Turn off conversation training, ask-every-time permissions, skip social connectors, dedicated email, audit memory"
+    },
+    {
+      "t": "副业全丢给它一周：两博客上线，预期 ¥7,150、到账 ¥0",
+      "te": "Side hustle handed over for a week: ¥7,150 expected, ¥0 received",
+      "c": "business",
+      "a": "Mana（Navrolab，博客，2026-12-18 更新）",
+      "ae": "Mana (Navrolab, blog, updated 2026-12-18)",
+      "x": null,
+      "b": "cross",
+      "r": "预期与到账分开写的诚实账本",
+      "re": "An honest ledger separating expected from received",
+      "d": "搭两博客、抽奖按编号批准才报名、积分站每日例行全自动",
+      "de": "Builds two blogs, enters draws only after numbered approval, automates points-site routines"
     }
   ]
 }
