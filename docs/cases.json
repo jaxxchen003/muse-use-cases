@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1027,
-    "updated": "2026-12-23",
+    "count": 1033,
+    "updated": "2026-12-24",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -14032,6 +14032,84 @@
       "re": "An honest ledger separating expected from received",
       "d": "搭两博客、抽奖按编号批准才报名、积分站每日例行全自动",
       "de": "Builds two blogs, enters draws only after numbered approval, automates points-site routines"
+    },
+    {
+      "t": "十年 Torah 帖子编成 857 页的书，还仿他口吻写了序",
+      "te": "Ten years of Torah posts compiled into an 857-page book with an intro in his voice",
+      "c": "content",
+      "a": "Hillel Fuld（Facebook，2026-12-22）",
+      "ae": "Hillel Fuld (Facebook, 2026-12-22)",
+      "x": "https://www.facebook.com/HillelFuld/posts/pfbid0UssgJAbRQLntxPuVaLHRL7hunoXtS3vj9hFErLq81JvMWBiaet1NaMheFK4MjQmil",
+      "b": "ok",
+      "r": "十年散帖全量打捞编成书稿，序言口吻都仿好了",
+      "re": "A decade of scattered posts fished out into a book draft, intro voice included",
+      "d": "搜存档找齐十年 Torah 帖，编成书稿并加模仿本人口吻的序言",
+      "de": "Searches the archive for a decade of Torah posts, compiles a book and adds an intro in his voice"
+    },
+    {
+      "t": "她的 Muse 和同事的 Muse 直接约时间，嘉宾也先筛",
+      "te": "Her Muse and her colleague's Muse schedule directly and pre-screen guests",
+      "c": "productivity",
+      "a": "Marina Mogilko（@siliconvalleygirl，Instagram，2026-12-22）",
+      "ae": "Marina Mogilko (@siliconvalleygirl, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQX8J2oBPC/",
+      "b": "ok",
+      "r": "约时间不用对表，嘉宾池先筛一遍",
+      "re": "No more calendar ping-pong; guest pool pre-screened",
+      "d": "两个 Muse 查两边日历发候选时段，并按播放量与观点筛播客嘉宾",
+      "de": "Two Muses check both calendars, send candidate slots, and rank podcast guests by views and opinions"
+    },
+    {
+      "t": "18,000 条纽约收藏挑出能去的，她挨个打卡了",
+      "te": "18,000 New York saves filtered to visitable spots; she went to each",
+      "c": "productivity",
+      "a": "Liz Hagearty（@lizhagearty，Instagram，2026-12-22）",
+      "ae": "Liz Hagearty (@lizhagearty, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQ7T3is2ov/",
+      "b": "ok",
+      "r": "收藏夹变成能出门的清单",
+      "re": "The saves folder becomes a go-out list",
+      "d": "从最近收藏里挑能实地去的地点列清单，本人挨个打卡",
+      "de": "Picks visitable places from recent saves into a list; she visits each one"
+    },
+    {
+      "t": "2,300 多个邮件订阅者一句话全迁完",
+      "te": "2,300+ email subscribers migrated with one sentence",
+      "c": "productivity",
+      "a": "Freekbass（@freekbass，Instagram，2026-12-22）",
+      "ae": "Freekbass (@freekbass, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQmOm2o-Ix/",
+      "b": "ok",
+      "r": "一整天的迁列表活一句话办完",
+      "re": "A full day of list migration done in one sentence",
+      "d": "一句话交代迁到新平台，订阅者全迁、首封邮件起草好",
+      "de": "One instruction to move platforms; all subscribers migrated, first email drafted"
+    },
+    {
+      "t": "每天 1,200 条通知错过睡衣日，学校邮件全交它盯",
+      "te": "1,200 notifications a day hid Pajama Day; it now watches school email",
+      "c": "productivity",
+      "a": "Dolphia Arnstein（@dolphia.n.arnstein，Instagram，2026-12-22）",
+      "ae": "Dolphia Arnstein (@dolphia.n.arnstein, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhOx8v2PzAS/",
+      "b": "ok",
+      "r": "只盯学校邮件，重要日期一张清单",
+      "re": "Watches only school mail; key dates on one checklist",
+      "d": "学校与老师邮件全交它盯，问一句生成本周可视化清单",
+      "de": "Hands all school and teacher email to it; one question returns a visual weekly checklist"
+    },
+    {
+      "t": "旧评论里藏着买家：它每天巡评论、草稿等批",
+      "te": "Buyers hide in old comments: daily patrol with drafts awaiting approval",
+      "c": "business",
+      "a": "Jason Pantana（@jasonpantana，Instagram，2026-12-22）",
+      "ae": "Jason Pantana (@jasonpantana, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQOqk-qgWY/",
+      "b": "ok",
+      "r": "旧评论每天翻一遍，该回的排队等批",
+      "re": "Old comments swept daily; replies queued for approval",
+      "d": "连 IG/FB 每日巡 DM、评论、广告评论与小组，按重要性排队并起草回复",
+      "de": "Connected to IG/FB, patrols DMs, comments, ad comments and groups daily, ranking and drafting replies"
     }
   ]
 }
