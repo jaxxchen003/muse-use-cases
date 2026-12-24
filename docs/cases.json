@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1033,
-    "updated": "2026-12-24",
+    "count": 1039,
+    "updated": "2026-12-25",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -14110,6 +14110,84 @@
       "re": "Old comments swept daily; replies queued for approval",
       "d": "连 IG/FB 每日巡 DM、评论、广告评论与小组，按重要性排队并起草回复",
       "de": "Connected to IG/FB, patrols DMs, comments, ad comments and groups daily, ranking and drafting replies"
+    },
+    {
+      "t": "2,721 条收藏 + 664 条评论全读完，还找拉各斯供应商",
+      "te": "All 2,721 saves and 664 comments read; Lagos suppliers found too",
+      "c": "content",
+      "a": "Oghenemine Suanu George（@thesocialmedia_mum，Instagram，2026-12-22）",
+      "ae": "Oghenemine Suanu George (@thesocialmedia_mum, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQkigyt257/",
+      "b": "ok",
+      "r": "收藏评论全量读完，选题与供应商清单排成队",
+      "re": "Saves and comments fully mined; topics and supplier list queued up",
+      "d": "分析收藏提取选题、挖评论找高频问题，并找本地供应商比价标付款警告",
+      "de": "Analyzes saves for topics, mines comments for recurring questions, and finds local suppliers with prices and payment warnings"
+    },
+    {
+      "t": "500 多条收藏分好文件夹，每天 7 点寄一个选题",
+      "te": "500+ saves sorted into folders; one topic emailed daily at 7",
+      "c": "content",
+      "a": "Mitali（@_withmyth，Instagram，2026-12-23）",
+      "ae": "Mitali (@_withmyth, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhSu1oev4Re/",
+      "b": "ok",
+      "r": "每天只递一条选题，昨天的帖子顺手打分",
+      "re": "One topic delivered daily; yesterday's post graded too",
+      "d": "收藏按主题分文件夹，每日邮件挑一选题附拍摄角度，并复盘帖子打分",
+      "de": "Sorts saves into themed folders, emails one daily pick with filming angles, and grades recent posts"
+    },
+    {
+      "t": "Muse 命名 Andy 给他的画写批评，收藏家说不再收了",
+      "te": "Muse named Andy critiques his paintings; a collector walks away",
+      "c": "content",
+      "a": "Edward Granger（@edward__granger，Instagram，2026-12-23）",
+      "ae": "Edward Granger (@edward__granger, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhTlXegSwk1/",
+      "b": "ok",
+      "r": "批评随叫随到，收藏家却说到此为止",
+      "re": "Critiques on demand, but a collector says he is done",
+      "d": "让 Muse 点评抽象画的构图、色彩与张力，举手机即得长分析",
+      "de": "Has Muse critique his abstract paintings' composition, color and tension on the spot"
+    },
+    {
+      "t": "Muse Charm 放工作台，他做鞋它记纹理和密度",
+      "te": "Muse Charm on the bench: he makes shoes, it notes textures and density",
+      "c": "content",
+      "a": "Salehe Bembury（@salehebembury，Instagram，2026-12-23）",
+      "ae": "Salehe Bembury (@salehebembury, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhTHaGPucYE/",
+      "b": "ok",
+      "r": "口头派活、听见记一句，手不用停",
+      "re": "Voice-assigned tasks noted on the spot, hands never stop",
+      "d": "边做鞋边口头派活：找岩石纹理、记橡胶密度、列下一步、找博物馆",
+      "de": "Assigns tasks by voice while making shoes: rock textures, rubber density, next steps, museums"
+    },
+    {
+      "t": "一句话要 U 型集装箱房，回效果图平面图造价",
+      "te": "One sentence for a U-shaped container house; renderings, plans, estimate back",
+      "c": "content",
+      "a": "Andre \"Daii\" Ewell（@daii42，Instagram，2026-12-23）",
+      "ae": "Andre \"Daii\" Ewell (@daii42, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhRYFE8ho4H/",
+      "b": "ok",
+      "r": "效果图、平面、造价一次摆上桌",
+      "re": "Renderings, floor plans and cost estimate in one go",
+      "d": "交代户型需求，返回外观效果图、集装箱平面布局与当地造价估算",
+      "de": "States the layout brief; gets exterior renderings, container floor plan and local cost estimate"
+    },
+    {
+      "t": "收藏晚餐灵感排成三晚菜单，清单按超市分区",
+      "te": "Saved dinner ideas become three menus; list sorted by aisle",
+      "c": "shopping",
+      "a": "Brittany Giaccani（@brittany_giaccani，Instagram，2026-12-22）",
+      "ae": "Brittany Giaccani (@brittany_giaccani, Instagram, 2026-12-22)",
+      "x": "https://www.instagram.com/reel/DhQ-B1xpaXB/",
+      "b": "ok",
+      "r": "三晚菜单共用食材，清单按分区排好",
+      "re": "Three dinners sharing ingredients; list sorted by store section",
+      "d": "从收藏食谱里用重叠食材排三晚菜单，购物清单按超市分区生成 PDF",
+      "de": "Plans three dinners from saved recipes with overlapping ingredients; shopping list PDF sorted by aisle"
     }
   ]
 }
