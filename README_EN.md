@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1039 cases** ｜ 🕐 **Last updated: 2026-12-25** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1046 cases** ｜ 🕐 **Last updated: 2026-12-26** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -44,11 +44,11 @@ You can only pin your own case; failed verifications are not notified individual
 
 ## Categories
 
-- 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (133)
+- 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (134)
 - ✈️ [Travel](#️-travel) (120)
-- 🛒 [Shopping](#-shopping) (119)
-- ⚡ [Productivity · automation](#-productivity--automation) (340)
-- 🎨 [Content · creation](#-content--creation) (105)
+- 🛒 [Shopping](#-shopping) (121)
+- ⚡ [Productivity · automation](#-productivity--automation) (342)
+- 🎨 [Content · creation](#-content--creation) (107)
 - 🛠️ [Dev · building](#️-dev--building) (138)
 - 💼 [Business · consumer rights](#-business--consumer-rights) (84)
 
@@ -57,6 +57,12 @@ You can only pin your own case; failed verifications are not notified individual
 ---
 
 ## 💰 Money saving · bills · claims
+**🆕 New today (2026-12-26) — 1 case**
+
+<!-- New today (2026-12-26): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1040. He uploaded his car insurance file for a price check: $351/mo down to $84, about $3,200 saved a year** ✅ — Ivan (@boricuaenhouston, Threads, 2026-12-23). An early Muse user, he followed a YouTube tip, uploaded his car insurance documents and asked the agent to find a cheaper quote — switching from Liberty Mutual at $351/mo to Progressive at $84/mo. He calls it exactly the kind of work agents are for: boring, line-by-line administrative comparison. ([Original post](https://www.threads.com/@boricuaenhouston/post/DhSE3VVm4zw)) (2026-12-23). Figures self-reported via the cwybruce issue 91 summary.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -586,11 +592,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 🛒 Shopping
-**🆕 New today (2026-12-25) — 1 case**
+**🆕 New today (2026-12-26) — 2 cases**
 
-<!-- New today (2026-12-25): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-26): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1039. Her saved dinner ideas, arranged into three nights of menus: overlapping ingredients, and a shopping list sorted by supermarket aisle** ✅ — Brittany Giaccani (@brittany_giaccani, Instagram, 2026-12-22). She opened her saved dinner inspiration in Muse and asked Cherry to plan three family dinners from overlapping ingredients and generate the shopping list. Muse picked chicken-cheese tacos, chicken fried rice and a cheesy chicken pasta bake — all from her saved recipes — with the list organized by store section; she showed the generated PDF in the produce aisle. ([Original post](https://www.instagram.com/reel/DhQ-B1xpaXB/)) (2026-12-22). Via the cwybruce issue 90 summary.
+**1043. Four high-protein dinners a week on a $75 budget: it estimates $43–55, list sorted by Walmart aisle** ✅ — Paris Clark (@pariss.22, Instagram, 2026-12-24). She kept failing to plan her week and ending up cooking and eating too little. She asked her Muse, Astro, for four easy high-protein meals under $75 total with overlapping ingredients and an aisle-sorted list — chicken burrito bowls, turkey taco wraps, chicken fried rice and a turkey teriyaki stir-fry, with the Walmart list grouped by produce, meat, dairy, frozen, dry goods and bakery, estimated at $43–55. One afternoon and the week was set; only shopping and cooking left. ([Original post](https://www.instagram.com/reel/DhVvh8zxRlh/)) (2026-12-24). Estimates are AI figures via the cwybruce issue 91 summary.
+
+**1045. Dec 23 and four gifts still unbought at €70 each: it listed nearby Paris stores and filled the cart** ✅ — Nourhène (@nourhene, Instagram, 2026-12-24). On Dec 23 she and a companion stared at a laptop over four unbought Christmas gifts — two women, two men, €70 each, must be buyable near Paris. Muse quickly suggested a beauty gift set, a scarf, a perfume set and a football training top, with store names (Galeries Lafayette Haussmann), addresses, opening hours and prices; asked for walking distance, it gave specific Marionnaud and Sephora items and added them to the cart, noting payment needs her approval. ([Original post](https://www.instagram.com/reel/DhVssRNpaBg/)) (2026-12-24). Via the cwybruce issue 91 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -607,7 +615,7 @@ You can only pin your own case; failed verifications are not notified individual
 **192. First Marketplace sale: negotiation, pickup scheduling, progress updates** ✅ — Larry Welnowski Jr. (@plasticboss, X, 2026-10-28). Muse helped him sell his first item on Facebook Marketplace: negotiating with the buyer, arranging pickup time and reporting progress ([Original post](https://x.com/plasticboss/status/2115486337373507869)). The post names no item or sale price.
 
 <details>
-<summary>Show the other 113 cases</summary>
+<summary>Show the other 114 cases</summary>
 
 **39. Photo → Marketplace listing (pricing + copy in one shot)** — 于為暢 (Wei Chang Yu).
 
@@ -836,9 +844,19 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1005. The black dress in her saves: it found the match, virtual try-ons, and a 20%-off code** ✅ — Kate Bartlett (@katebartlett, Instagram, 2026-12-18). The creator had her Muse "Peach" shop her Instagram "Holiday shopping" saves for gifts and sent it her own post wearing a black strapless dress to find the same style; it returned options including an Ioanna black velvet rhinestone strapless mini dress and generated virtual try-on images of her wearing two of them. Asked for a discount code, it found NEW2LULUS for 20% off. The price dropped to $39.20 and she confirmed the order — saves to match to try-on to code to checkout in one flow. ([Original post](https://www.instagram.com/reel/DhGJnAnyGhw/)) (2026-12-18). Her 20 November autumn-outfit case is already in this library; this is a new post. Details self-reported via the cwybruce issue 85 summary.
 
+**1039. Her saved dinner ideas, arranged into three nights of menus: overlapping ingredients, and a shopping list sorted by supermarket aisle** ✅ — Brittany Giaccani (@brittany_giaccani, Instagram, 2026-12-22). She opened her saved dinner inspiration in Muse and asked Cherry to plan three family dinners from overlapping ingredients and generate the shopping list. Muse picked chicken-cheese tacos, chicken fried rice and a cheesy chicken pasta bake — all from her saved recipes — with the list organized by store section; she showed the generated PDF in the produce aisle. ([Original post](https://www.instagram.com/reel/DhQ-B1xpaXB/)) (2026-12-22). Via the cwybruce issue 90 summary.
+
 </details>
 
 ## ⚡ Productivity · automation
+**🆕 New today (2026-12-26) — 2 cases**
+
+<!-- New today (2026-12-26): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1041. Two weeks of court filings, a five-language website and screening 79 therapists: she reviews and signs every document herself** ✅ — Марина Викторовна Девятих (Facebook group, 2026-12-24). From Dec 10, amid a Burgas court case, caring for her daughter, hospitalization and money trouble, she used Muse for two weeks — drafting dozens of PDF court documents, retrieving files by case number and date, semantic email search, launching the five-language Opory website, writing articles on ADHD, hypnotherapy and NLAP methods, replying to comments, and screening 79 therapists for the platform. She stresses she reviews and signs everything herself; the agent working overnight made her feel less alone. ([Original post](https://www.facebook.com/groups/805262387369927/permalink/1817772679452221/)) (2026-12-24). Via the cwybruce issue 91 summary.
+
+**1044. Three Secret Santas, 16 people, 19 gifts: it built a tracking space, handmade and bought listed separately** ✅ — Mandi Macias (@officialmandimacias, Instagram, 2026-12-24). She was managing gifts for three extended-family Secret Santas and had decided to hand-make half of them, near meltdown. By voice she had her Muse, Moxie, build a space to track everyone's Christmas gifts: a "Holiday Gift Tracker" with 16 people, 19 gifts, four days to Christmas, handmade vs bought split out and wrapping status checkable. She declared the Christmas crisis officially over. ([Original post](https://www.instagram.com/reel/DhUEK8mPNWz/)) (2026-12-24). Via the cwybruce issue 91 summary.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -1530,19 +1548,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2026-12-25) — 5 cases**
+**🆕 New today (2026-12-26) — 2 cases**
 
-<!-- New today (2026-12-25): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-26): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1034. It read all 2,721 of her saves plus 664 comments — and found her suitcase suppliers in Lagos, with prices and payment warnings** ✅ — Oghenemine Suanu George (@thesocialmedia_mum, Instagram, 2026-12-22). She demos three uses: Muse finds reliable suitcase suppliers on the Lagos mainland and returns a list with Instagram accounts, addresses, naira prices and payment warnings; it analyzes her 2,721 Instagram saves and extracts themes into content ideas; then it mines 664 comments under 16 other creators' posts for recurring questions (link requests, beginner roadmaps, "proof over certificates"). ([Original post](https://www.instagram.com/reel/DhQkigyt257/)) (2026-12-22). Figures self-reported via the cwybruce issue 90 summary.
+**1042. Juggling 25+ brand deals: deliverables, payments and deadlines become a weekly checklist, $8,485 confirmed income** ✅ — G Q (@gabitoq, Instagram, 2026-12-23). He works with 25+ brands at once and deliverables, payments and deadlines kept falling out of sync. He feeds the brand deadlines to Muse, which generates a dated "Weekly filming checklist"; the screen recording shows his income tracker at $8,485 confirmed, with brands including Snapchat, Mastercard and Boca Juniors. ([Original post](https://www.instagram.com/reel/DhTez4jzhmt/)) (2026-12-23). Figures self-reported via the cwybruce issue 91 summary.
 
-**1035. 500+ saves and no idea what to post: it sorted them into folders and emails her one topic every morning at 7** ✅ — Mitali (@_withmyth, Instagram, 2026-12-23). She had 500+ Instagram saves and never knew what to post. Muse sorted them within minutes into themed folders (Hooks, B-roll ideas, Carousels, Captions, Editing), then emails her at 7 a.m. daily with one pick from the saves — angle, what to post, what to film, specific B-roll shots. A "Daily Post Report" also reviews her posts every 24 hours, grading them A–F by views and average watch time with fixes for hook, CTA, pacing and captions. ([Original post](https://www.instagram.com/reel/DhSu1oev4Re/)) (2026-12-23). Via the cwybruce issue 90 summary.
-
-**1036. He named his Muse Andy (after Warhol): it writes technical critiques of his paintings — and a collector says he is done collecting them** ✅ — Edward Granger (@edward__granger, Instagram, 2026-12-23; painter). Skeptical at first, he now uses Muse — named Andy, after Andy Warhol — for daily tasks and for critiquing his own work: the screen recording shows Andy giving detailed technical critiques of several abstract paintings (composition, color, movement, tension; e.g. "merge the black areas, vary the edges"), and he holds up his phone for another long analysis of a new piece. ([Original post](https://www.instagram.com/reel/DhTlXegSwk1/)) (2026-12-23). One collector commented that his collection ends here; via the cwybruce issue 90 summary.
-
-**1037. A Muse Charm sits on his workbench: he makes shoes while it finds rock textures, notes rubber density and lists next steps** ✅ — Salehe Bembury (@salehebembury, Instagram, 2026-12-23; sneaker designer). A small black Muse Charm device sits on his studio bench; while making shoes he assigns tasks out loud — find unusual rock formations for textures, note down rubber-density figures, turn ideas into a next-steps list, find museums for a Tokyo trip. The device answers in a synthetic female voice with a white animated character on screen. ([Original post](https://www.instagram.com/reel/DhTHaGPucYE/)) (2026-12-23). Via the cwybruce issue 90 summary.
-
-**1038. One sentence asking for a U-shaped container house: it came back with renderings, floor plans and a cost estimate** ✅ — Andre "Daii" Ewell (@daii42, Instagram, 2026-12-23). He asked his Muse, Mica, to design a U-shaped container home — four rooms, two primary suites, a big living space. Muse returned photorealistic exterior renderings and detailed floor plans (six 40-foot containers, 4-bed/3.5-bath layout, pool) plus a Riverside County cost estimate; he says the AI broke his idea down into a PDF and drawings. ([Original post](https://www.instagram.com/reel/DhRYFE8ho4H/)) (2026-12-23). Cost figures are AI estimates, via the cwybruce issue 90 summary.
+**1046. "I think my fish are depressed": it suggested, he played guitar and danced, then ordered a castle ornament** ✅ — Cole Walliser (@colewalliser, Instagram, 2026-12-23). Staring at the clownfish in his saltwater tank, he decided they looked depressed and messaged his Muse, Coco, for ways to cheer them up. Following the suggestions he played music to the tank, strummed guitar, danced, held up colorful paintings and squeezed a pink balloon fish, then ordered a castle aquarium ornament online and put it in — the fish swam around the castle while he beamed. ([Original post](https://www.instagram.com/reel/DhTQdQ1uxlm/)) (2026-12-23). Via the cwybruce issue 91 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -1559,7 +1571,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 95 cases</summary>
+<summary>Show the other 100 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1751,6 +1763,16 @@ You can only pin your own case; failed verifications are not notified individual
 **1019. Handed it 15 videos; it watched, transcribed and ranked them, keeping only 5** ✅ — TheShooterCoc (@theshootercoc, Instagram, 2026-12-19). The Spanish-language creator gave Muse 15 videos from Google Drive; it watched and transcribed each one, ranked them, and kept only the 5 worth using (the on-screen ranking includes Video 4, 9, 12, 2) with order, links and reasons. Doing it manually, he says, would take a whole afternoon. He then extends the same approach to shop product selection, competitor watching and ad-creative hunting. ([Original post](https://www.instagram.com/reel/DhI2vA3oXAL/)) (2026-12-19). Details self-reported via the cwybruce issue 87 summary.
 
 **1028. Ten years of Torah posts scattered across his timeline, all fished out and compiled into a book: 857 pages, plus an intro written in his voice** ✅ — Hillel Fuld (Facebook, 2026-12-22). He asked Muse to search his archive, find every Torah post from the last decade, compile them into a book and add an introduction in his voice; he reports an 857-page book and says he is blown away. ([Original post](https://www.facebook.com/HillelFuld/posts/pfbid0UssgJAbRQLntxPuVaLHRL7hunoXtS3vj9hFErLq81JvMWBiaet1NaMheFK4MjQmil)) (2026-12-22). Page count self-reported; original post read back and checked, via the cwybruce issue 89 summary.
+
+**1034. It read all 2,721 of her saves plus 664 comments — and found her suitcase suppliers in Lagos, with prices and payment warnings** ✅ — Oghenemine Suanu George (@thesocialmedia_mum, Instagram, 2026-12-22). She demos three uses: Muse finds reliable suitcase suppliers on the Lagos mainland and returns a list with Instagram accounts, addresses, naira prices and payment warnings; it analyzes her 2,721 Instagram saves and extracts themes into content ideas; then it mines 664 comments under 16 other creators' posts for recurring questions (link requests, beginner roadmaps, "proof over certificates"). ([Original post](https://www.instagram.com/reel/DhQkigyt257/)) (2026-12-22). Figures self-reported via the cwybruce issue 90 summary.
+
+**1035. 500+ saves and no idea what to post: it sorted them into folders and emails her one topic every morning at 7** ✅ — Mitali (@_withmyth, Instagram, 2026-12-23). She had 500+ Instagram saves and never knew what to post. Muse sorted them within minutes into themed folders (Hooks, B-roll ideas, Carousels, Captions, Editing), then emails her at 7 a.m. daily with one pick from the saves — angle, what to post, what to film, specific B-roll shots. A "Daily Post Report" also reviews her posts every 24 hours, grading them A–F by views and average watch time with fixes for hook, CTA, pacing and captions. ([Original post](https://www.instagram.com/reel/DhSu1oev4Re/)) (2026-12-23). Via the cwybruce issue 90 summary.
+
+**1036. He named his Muse Andy (after Warhol): it writes technical critiques of his paintings — and a collector says he is done collecting them** ✅ — Edward Granger (@edward__granger, Instagram, 2026-12-23; painter). Skeptical at first, he now uses Muse — named Andy, after Andy Warhol — for daily tasks and for critiquing his own work: the screen recording shows Andy giving detailed technical critiques of several abstract paintings (composition, color, movement, tension; e.g. "merge the black areas, vary the edges"), and he holds up his phone for another long analysis of a new piece. ([Original post](https://www.instagram.com/reel/DhTlXegSwk1/)) (2026-12-23). One collector commented that his collection ends here; via the cwybruce issue 90 summary.
+
+**1037. A Muse Charm sits on his workbench: he makes shoes while it finds rock textures, notes rubber density and lists next steps** ✅ — Salehe Bembury (@salehebembury, Instagram, 2026-12-23; sneaker designer). A small black Muse Charm device sits on his studio bench; while making shoes he assigns tasks out loud — find unusual rock formations for textures, note down rubber-density figures, turn ideas into a next-steps list, find museums for a Tokyo trip. The device answers in a synthetic female voice with a white animated character on screen. ([Original post](https://www.instagram.com/reel/DhTHaGPucYE/)) (2026-12-23). Via the cwybruce issue 90 summary.
+
+**1038. One sentence asking for a U-shaped container house: it came back with renderings, floor plans and a cost estimate** ✅ — Andre "Daii" Ewell (@daii42, Instagram, 2026-12-23). He asked his Muse, Mica, to design a U-shaped container home — four rooms, two primary suites, a big living space. Muse returned photorealistic exterior renderings and detailed floor plans (six 40-foot containers, 4-bed/3.5-bath layout, pool) plus a Riverside County cost estimate; he says the AI broke his idea down into a PDF and drawings. ([Original post](https://www.instagram.com/reel/DhRYFE8ho4H/)) (2026-12-23). Cost figures are AI estimates, via the cwybruce issue 90 summary.
 
 </details>
 
@@ -2245,10 +2267,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2026-12-25**: 6 new cases added (all 6 user cases from cwybruce issue 90, all marked ✅). **Total: 1039**.
+- **2026-12-26**: 7 new cases added (all 7 user cases from cwybruce issue 91, all marked ✅). **Total: 1046**.
 
 <details>
-<summary>Show earlier 72 changelog entries</summary>
+<summary>Show earlier 73 changelog entries</summary>
+
+- **2026-12-25**: 6 new cases added (all 6 user cases from cwybruce issue 90, all marked ✅). **Total: 1039**.
 
 - **2026-12-24**: 6 new cases added (all 6 user cases from cwybruce issue 89, all marked ✅). **Total: 1033**.
 

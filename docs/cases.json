@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1039,
-    "updated": "2026-12-25",
+    "count": 1046,
+    "updated": "2026-12-26",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -14188,6 +14188,97 @@
       "re": "Three dinners sharing ingredients; list sorted by store section",
       "d": "从收藏食谱里用重叠食材排三晚菜单，购物清单按超市分区生成 PDF",
       "de": "Plans three dinners from saved recipes with overlapping ingredients; shopping list PDF sorted by aisle"
+    },
+    {
+      "t": "车险文件丢给它比价，月费 $351 降到 $84",
+      "te": "Car insurance file price-checked: $351/mo down to $84",
+      "c": "money",
+      "a": "Ivan（@boricuaenhouston，Threads，2026-12-23）",
+      "ae": "Ivan (@boricuaenhouston, Threads, 2026-12-23)",
+      "x": "https://www.threads.com/@boricuaenhouston/post/DhSE3VVm4zw",
+      "b": "ok",
+      "r": "一年省约 $3,200，Liberty Mutual 换 Progressive",
+      "re": "About $3,200 saved a year, Liberty Mutual to Progressive",
+      "d": "上传车险文件让 agent 逐项比价，换到便宜的那家",
+      "de": "Uploads his policy and has the agent compare line by line, then switches"
+    },
+    {
+      "t": "两周法院文书、五语网站、79 位咨询师筛选",
+      "te": "Two weeks: court filings, five-language site, 79 therapists screened",
+      "c": "productivity",
+      "a": "Марина Викторовна Девятих（Facebook 小组，2026-12-24）",
+      "ae": "Марина Викторовна Девятих (Facebook group, 2026-12-24)",
+      "x": "https://www.facebook.com/groups/805262387369927/permalink/1817772679452221/",
+      "b": "ok",
+      "r": "几个月的量压进两周，每份文件自己审自己签",
+      "re": "Months of work in two weeks; she reviews and signs everything",
+      "d": "起草法院文书、调档检索邮件、上线五语网站并筛选咨询师",
+      "de": "Drafts court documents, retrieves files, launches a five-language site, screens therapists"
+    },
+    {
+      "t": "同时管 25 多个品牌合作，排成周清单",
+      "te": "25+ brand deals turned into a weekly checklist",
+      "c": "content",
+      "a": "G Q（@gabitoq，Instagram，2026-12-23）",
+      "ae": "G Q (@gabitoq, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhTez4jzhmt/",
+      "b": "ok",
+      "r": "已确认收入 $8,485，交付付款截止日一眼看清",
+      "re": "$8,485 confirmed income; deliverables, payments, deadlines at a glance",
+      "d": "把品牌截止日丢给 Muse 生成带日期的周拍摄清单并追踪收入",
+      "de": "Feeds brand deadlines to Muse for a dated weekly filming checklist and income tracking"
+    },
+    {
+      "t": "一周四顿高蛋白预算 $75 内，清单按分区排",
+      "te": "Four high-protein dinners under $75; list sorted by aisle",
+      "c": "shopping",
+      "a": "Paris Clark（@pariss.22，Instagram，2026-12-24）",
+      "ae": "Paris Clark (@pariss.22, Instagram, 2026-12-24)",
+      "x": "https://www.instagram.com/reel/DhVvh8zxRlh/",
+      "b": "ok",
+      "r": "估价 $43–55，一个下午一周菜单定了",
+      "re": "Estimated $43–55; the week planned in one afternoon",
+      "d": "交代预算蛋白与食材复用，返回四顿菜单和按分区排的清单",
+      "de": "States budget, protein and ingredient reuse; gets four menus and an aisle-sorted list"
+    },
+    {
+      "t": "三个 Secret Santa 16 人 19 件礼物建追踪空间",
+      "te": "Three Secret Santas, 16 people, 19 gifts: a tracker space",
+      "c": "productivity",
+      "a": "Mandi Macias（@officialmandimacias，Instagram，2026-12-24）",
+      "ae": "Mandi Macias (@officialmandimacias, Instagram, 2026-12-24)",
+      "x": "https://www.instagram.com/reel/DhUEK8mPNWz/",
+      "b": "ok",
+      "r": "手工购买分列、包装可勾，圣诞危机解除",
+      "re": "Handmade vs bought split, wrapping checkable; crisis over",
+      "d": "语音交代建空间追踪全部礼物进度与包装状态",
+      "de": "Voice-assigns a space tracking every gift and its wrapping status"
+    },
+    {
+      "t": "四份礼物每人 €70，按巴黎附近门店加购物车",
+      "te": "Four gifts at €70 each, cart filled from nearby Paris stores",
+      "c": "shopping",
+      "a": "Nourhène（@nourhene，Instagram，2026-12-24）",
+      "ae": "Nourhène (@nourhene, Instagram, 2026-12-24)",
+      "x": "https://www.instagram.com/reel/DhVssRNpaBg/",
+      "b": "ok",
+      "r": "预算距离营业时间对上，付款等她批准",
+      "re": "Budget, distance and hours aligned; payment awaits her approval",
+      "d": "交代人数预算与地点，返回附近门店商品并加入购物车",
+      "de": "States headcount, budget and area; gets nearby-store picks added to the cart"
+    },
+    {
+      "t": "觉得鱼抑郁了，它出主意最后订了城堡摆件",
+      "te": "His fish looked depressed; suggestions ended in a castle ornament",
+      "c": "content",
+      "a": "Cole Walliser（@colewalliser，Instagram，2026-12-23）",
+      "ae": "Cole Walliser (@colewalliser, Instagram, 2026-12-23)",
+      "x": "https://www.instagram.com/reel/DhTQdQ1uxlm/",
+      "b": "ok",
+      "r": "担心变成一串动作，鱼围着城堡游",
+      "re": "Worry turned into actions; fish swim around the castle",
+      "d": "问 Muse 怎么逗鱼开心，照建议放音乐弹琴跳舞并订摆件",
+      "de": "Asks Muse how to cheer up his fish, follows the suggestions and orders an ornament"
     }
   ]
 }
