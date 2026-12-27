@@ -1,7 +1,7 @@
 {
   "meta": {
-    "count": 1071,
-    "updated": "2026-12-27",
+    "count": 1079,
+    "updated": "2026-12-28",
     "invite": "HOJ9BT",
     "repo": "https://github.com/jaxxchen003/muse-use-cases",
     "title": "Muse 实战案例库",
@@ -14604,6 +14604,110 @@
       "re": "Price agreed, delivery tomorrow",
       "d": "说需求让 Muse 搜货、联系卖家并约送货",
       "de": "States the want; Muse searches, contacts the seller and arranges delivery"
+    },
+    {
+      "t": "差点错过 $700 合作，它扫收件箱翻出 $7,000 多没人追的钱",
+      "te": "Nearly missed a $700 deal; inbox sweep found $7,000+ unchased",
+      "c": "money",
+      "a": "Jesse LeProtti（@jesseleprotti，Instagram，2026-12-26）",
+      "ae": "Jesse LeProtti (@jesseleprotti, Instagram, 2026-12-26)",
+      "x": "https://www.instagram.com/reel/Dhbg8nAhITA/",
+      "b": "ok",
+      "r": "没领版税、授权邀约、没看见的合作列成清单",
+      "re": "Unclaimed royalties, licensing invites and an unseen deal listed",
+      "d": "建 agent 扫两个收件箱找丢掉的钱，批准后接手跟进",
+      "de": "Builds an agent to sweep two inboxes for lost money, then chase on approval"
+    },
+    {
+      "t": "5 万封未读交给它，雾天把出门闹钟提前",
+      "te": "50,000 unread handed over; fog moves the leaving alarm earlier",
+      "c": "productivity",
+      "a": "Indian Express 编辑（媒体亲测长文，2026-12-26）",
+      "ae": "Indian Express editor (media hands-on article, 2026-12-26)",
+      "x": null,
+      "b": "cross",
+      "r": "6:30 新闻、8:20 邮件摘要，但查转发查不了",
+      "re": "6:30 news and 8:20 inbox summary; shares unreachable",
+      "d": "只读权限连邮箱日历，高影响动作须批准，提醒排进一天",
+      "de": "Read-only access to mail and calendar; high-impact actions need approval"
+    },
+    {
+      "t": "独立音乐人找舞台，它列音乐节还挑带截止日 Top 5",
+      "te": "Indie musician hunting stages: festivals listed, Top 5 with deadlines",
+      "c": "content",
+      "a": "Sarah Lake（@singsarahlake，Instagram，2026-12-26）",
+      "ae": "Sarah Lake (@singsarahlake, Instagram, 2026-12-26)",
+      "x": "https://www.instagram.com/reel/DhaqB2GMytD/",
+      "b": "ok",
+      "r": "能联系 booker 或直接申请的清单排好队",
+      "re": "Reachable-booker and direct-application options queued",
+      "d": "给自我介绍，让它找可联系可申请的音乐节并标截止日",
+      "de": "Gives a self-intro; Muse finds contactable festivals with deadlines"
+    },
+    {
+      "t": "几周没骑摩托，每天 9 点一条 10 分钟内任务",
+      "te": "Weeks off the bike: one sub-10-minute task at 9 AM daily",
+      "c": "productivity",
+      "a": "Shai Tsafrir（@sh6ai，Instagram，2026-12-26）",
+      "ae": "Shai Tsafrir (@sh6ai, Instagram, 2026-12-26)",
+      "x": "https://www.instagram.com/reel/DhanztqPpV4/",
+      "b": "ok",
+      "r": "一周恢复计划加复骑前清单，消息如约到达",
+      "re": "A week of recovery tasks plus a pre-ride checklist, on schedule",
+      "d": "要每天 10 分钟内无品牌计划，定时 9 点发一条",
+      "de": "Asks for a sub-10-minute daily plan, sent at 9 AM"
+    },
+    {
+      "t": "收藏堆成山，它分文件夹还找出周四下午一小时",
+      "te": "Saves piled like laundry: filed, and Thursday's hour found",
+      "c": "productivity",
+      "a": "Jihen（@thismamabuilds，Instagram，2026-12-25）",
+      "ae": "Jihen (@thismamabuilds, Instagram, 2026-12-25)",
+      "x": "https://www.instagram.com/reel/DhWmd-fhIMB/",
+      "b": "ok",
+      "r": "邮件只报一封要处理的，规矩是动手前先问",
+      "re": "Only one mail flagged for action; rule: ask before acting",
+      "d": "让 Muse 归档收藏、筛邮件、在满档一周找空档",
+      "de": "Muse files saves, triages mail and finds a gap in a full week"
+    },
+    {
+      "t": "自装格子天花板，它给九宫格布局与材料油漆清单",
+      "te": "DIY coffered ceiling: nine-grid layout, materials and paint listed",
+      "c": "productivity",
+      "a": "Taylor（@thetaylorstyle_，Instagram，2026-12-26）",
+      "ae": "Taylor (@thetaylorstyle_, Instagram, 2026-12-26)",
+      "x": "https://www.instagram.com/reel/DhbBAd1Nklp/",
+      "b": "ok",
+      "r": "52 寸风扇算进布局，安装顺序与工期齐全",
+      "re": "Fan factored into the layout; install order and timeline included",
+      "d": "让 Muse 从尺寸规划布局、材料、油漆与安装顺序",
+      "de": "Muse plans layout, materials, paint and install order from dimensions"
+    },
+    {
+      "t": "客厅空墙照收藏风格出效果图，附清单不经批准不买",
+      "te": "Blank wall rendered in her saved style; list ready, no buying unapproved",
+      "c": "shopping",
+      "a": "Tandya Franchini（@simplytandya，Instagram，2026-12-26）",
+      "ae": "Tandya Franchini (@simplytandya, Instagram, 2026-12-26)",
+      "x": "https://www.instagram.com/reel/DhazlFKNP9q/",
+      "b": "ok",
+      "r": "搬真树比划后知道缺什么，清单备好等想买再买",
+      "re": "Real tree moved in to compare; list ready for when she wants it",
+      "d": "发灵感板与空墙照片，要效果图加产品清单",
+      "de": "Sends mood board and wall photo for a visual plus product list"
+    },
+    {
+      "t": "试用过期扣 NT$5,479 不退，他只核准它把争议送银行",
+      "te": "NT$5,479 trial charge refused; he approved, Muse disputed via the bank",
+      "c": "money",
+      "a": "黃凌軒（Facebook 社团成员分享，17muse 转述，2026-12-27）",
+      "ae": "黃凌軒 (Facebook group member share via 17muse, 2026-12-27)",
+      "x": null,
+      "b": "cross",
+      "r": "五份文件赶在死线前上传，本人花不到半小时，钱未回",
+      "re": "Five documents filed before the deadline; his time under half an hour",
+      "d": "整案交 Muse 对账交涉查前例走银行争议，本人只核准",
+      "de": "Hands the case to Muse: reconcile, negotiate, research, dispute; he approves"
     }
   ]
 }
