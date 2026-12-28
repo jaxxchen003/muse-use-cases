@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1079 cases** ｜ 🕐 **Last updated: 2026-12-28** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1103 cases** ｜ 🕐 **Last updated: 2026-12-29** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -45,26 +45,18 @@ You can only pin your own case; failed verifications are not notified individual
 ## Categories
 
 - 💰 [Money saving · bills · claims](#-money-saving--bills--claims) (138)
-- ✈️ [Travel](#️-travel) (125)
-- 🛒 [Shopping](#-shopping) (125)
-- ⚡ [Productivity · automation](#-productivity--automation) (352)
-- 🎨 [Content · creation](#-content--creation) (111)
-- 🛠️ [Dev · building](#️-dev--building) (142)
-- 💼 [Business · consumer rights](#-business--consumer-rights) (86)
+- ✈️ [Travel](#️-travel) (126)
+- 🛒 [Shopping](#-shopping) (127)
+- ⚡ [Productivity · automation](#-productivity--automation) (360)
+- 🎨 [Content · creation](#-content--creation) (114)
+- 🛠️ [Dev · building](#️-dev--building) (149)
+- 💼 [Business · consumer rights](#-business--consumer-rights) (89)
 
 > Each category shows today's new cases + its Top 5 picks by default; click to expand the rest. The changelog shows only the latest entry by default.
 
 ---
 
 ## 💰 Money saving · bills · claims
-**🆕 New today (2026-12-28) — 2 cases**
-
-<!-- New today (2026-12-28): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1072. He nearly missed a $700 brand deal: it swept two inboxes and found $7,000+ nobody was chasing** ✅ — Jesse LeProtti (@jesseleprotti, Instagram, 2026-12-26). A creator who says his ADHD is severe and he does not read email nearly missed a $700 brand deal. He built an agent in Muse called Brudder, tuned to a casual friend-like tone, and had it sweep two inboxes for "lost money" — brand deals, music opportunities, royalties. On screen Brudder reports finding over $7,000, including unclaimed royalties, sync/licensing invitations and an unseen brand deal, and asks whether to chase them; he approves, Brudder confirms it will follow up, and he goes back to making music. ([Original post](https://www.instagram.com/reel/Dhbg8nAhITA/)) (2026-12-26). Figures self-reported, arrival not shown; via the cwybruce issue 93 summary.
-
-**1079. Trial expired into a NT$5,479 annual charge the merchant would not refund: he only approved, Muse took the dispute to the bank** 🟡 — 黃凌軒 (Facebook group member share, via 17muse, 2026-12-27). In late August he bought a NT$27 macro-photography course with a one-month free trial; unnoticed, the trial expired into a NT$5,479 annual charge, and the merchant replied the contract said so, no refund. He handed the whole case to Muse, only instructing and approving. Five jobs: reconcile the figures (receipt 5,390, statement 5,398, fee 81, disputed total 5,479 to the dollar, auto-renewal cancelled first); four rounds and three letters with the merchant, still no refund; research how others in the same trap got refunds and distil the winning angle — never used the service, so demand the merchant produce usage records; study the Mastercard dispute categories (all-English documents, two categories where a wrong pick ends the case), fill the application and declaration, organize the evidence, and upload to the bank from his computer; check bank, Mastercard and merchant mail every two hours against deadlines. Taken on 12/18, all five documents uploaded by 12/23, two days before the bank's 12/25 deadline; his own time under half an hour (pressing send, one bank call, approving two letters, writing his name for photos, entering his own ID number and birthday), versus an estimated six to ten hours doing it himself. The money is not back yet: Mastercard is investigating, 45 to 180 days, outcome not guaranteed. Boundaries stated: ID number, birthday and verification codes are entered by him only, and it does not operate his bank account. Figures self-reported; via 17muse, no platform post link.
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -80,7 +72,7 @@ You can only pin your own case; failed verifications are not notified individual
 **359. He calls his Muse Sparx — it dug up 17 forgotten subscriptions and cancelled them, saving him over $4,000 a year** ✅ — u/AdEvening6998 (Reddit r/MuseAgent, 2026-11-14). He asked his Muse, Sparx, to go looking for subscriptions he had signed up for and forgotten over the years; it found more than 17 he no longer needed, and — with his permission — cancelled them, including accounts that used to send him on a wild goose chase when he tried to cancel himself. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbe6p/muse_has_saved_me_over_4000_a_year/)). A user self-report; the $4,000-a-year figure appears only in the post's title, and the body lists no amounts.
 
 <details>
-<summary>Show the other 131 cases</summary>
+<summary>Show the other 133 cases</summary>
 
 **4. AT&T broadband $80 → $30/mo + 3 months free + doubled speed** ✅ — [@NoSaberNiPapa](https://x.com/NoSaberNiPapa). [Original post](https://x.com/NoSaberNiPapa/status/2099947510349316129).
 
@@ -346,9 +338,19 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1063. Every 30 minutes it watches the Taiwan index and only speaks past 0.5% — plus a Threads sweep every 6 hours** ✅ — 詹家欣 (Facebook group). About a week in, what surprised him is not that it answers questions but that it actually does recurring work: checking the Taiwan stock index every 30 minutes during trading hours and alerting only when it moves more than 0.5%; searching Threads every 6 hours for Muse posts to pick replies from; comparing venues for a 40–50 person fan meetup with live availability, prices, microphones and seating; downloading and filtering order reports and summarizing event check-in numbers. The memory is the real difference, he says: it remembers his preferences and constraints so he does not repeat himself. ([Original post](https://www.facebook.com/groups/museagent/permalink/1015089184528768/)). Details per the musewins Edition 58 card.
 
+**1072. He nearly missed a $700 brand deal: it swept two inboxes and found $7,000+ nobody was chasing** ✅ — Jesse LeProtti (@jesseleprotti, Instagram, 2026-12-26). A creator who says his ADHD is severe and he does not read email nearly missed a $700 brand deal. He built an agent in Muse called Brudder, tuned to a casual friend-like tone, and had it sweep two inboxes for "lost money" — brand deals, music opportunities, royalties. On screen Brudder reports finding over $7,000, including unclaimed royalties, sync/licensing invitations and an unseen brand deal, and asks whether to chase them; he approves, Brudder confirms it will follow up, and he goes back to making music. ([Original post](https://www.instagram.com/reel/Dhbg8nAhITA/)) (2026-12-26). Figures self-reported, arrival not shown; via the cwybruce issue 93 summary.
+
+**1079. Trial expired into a NT$5,479 annual charge the merchant would not refund: he only approved, Muse took the dispute to the bank** 🟡 — 黃凌軒 (Facebook group member share, via 17muse, 2026-12-27). In late August he bought a NT$27 macro-photography course with a one-month free trial; unnoticed, the trial expired into a NT$5,479 annual charge, and the merchant replied the contract said so, no refund. He handed the whole case to Muse, only instructing and approving. Five jobs: reconcile the figures (receipt 5,390, statement 5,398, fee 81, disputed total 5,479 to the dollar, auto-renewal cancelled first); four rounds and three letters with the merchant, still no refund; research how others in the same trap got refunds and distil the winning angle — never used the service, so demand the merchant produce usage records; study the Mastercard dispute categories (all-English documents, two categories where a wrong pick ends the case), fill the application and declaration, organize the evidence, and upload to the bank from his computer; check bank, Mastercard and merchant mail every two hours against deadlines. Taken on 12/18, all five documents uploaded by 12/23, two days before the bank's 12/25 deadline; his own time under half an hour (pressing send, one bank call, approving two letters, writing his name for photos, entering his own ID number and birthday), versus an estimated six to ten hours doing it himself. The money is not back yet: Mastercard is investigating, 45 to 180 days, outcome not guaranteed. Boundaries stated: ID number, birthday and verification codes are entered by him only, and it does not operate his bank account. Figures self-reported; via 17muse, no platform post link.
+
 </details>
 
 ## ✈️ Travel
+**🆕 New today (2026-12-29) — 1 case**
+
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1100. One free week in Taiwan: Michelin map, flight hunts, and a language game for under 1%** ✅ — Ting-Jie Chen (@tingjie_chen_71, Threads). Meta opened Taiwan to Muse for free last week; after a week of testing, nearly using up the free quota: travel planning, flight and hotel search, travel images, daily reminders or monitoring, and web pages like a Michelin food map at low compute — the hungriest was opening multiple windows at once to compare flights and hotels, and for travel alone a week of free compute is more than enough. One sentence made a language-learning mini-game using under 1% of compute, playable from a shareable link. Built-in Muse Video generates up to 10-second videos, comparatively hungry, and can merge multiple videos on instruction. ([Original post](https://www.threads.com/@tingjie_chen_71/post/DhA1J0eH3dD)). Figures self-reported; via musewins edition 59.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -610,11 +612,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 🛒 Shopping
-**🆕 New today (2026-12-28) — 1 case**
+**🆕 New today (2026-12-29) — 2 cases**
 
-<!-- New today (2026-12-28): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1078. One living-room wall stood empty: it rendered her saved style into a visual with a shopping list — no buying without approval** ✅ — Tandya Franchini (@simplytandya, Instagram, 2026-12-26). She likes her living room, but one side is just a sofa facing a blank wall. She sent her saved interior-design mood board and a photo of the empty wall to her Muse, Ziggy, asking for a style-matched visual plus product options. Ziggy returned an AI visualization: two dark abstract paintings, striped linen pillows, a shady lady tree in a dark pot and a stone table lamp, with a shopping list and an explicit promise not to buy without her approval. She then actually moved a tall faux tree into the corner to compare, saying she now knows what is missing and the list is ready for whenever she wants to buy. ([Original post](https://www.instagram.com/reel/DhazlFKNP9q/)) (2026-12-26). Via the cwybruce issue 93 summary.
+**1085. No gift ideas for her girlfriend: it built a Christmas countdown calendar from her tastes, plus a 4-day high-protein meal plan** ✅ — kiSbeL (@k1sbel, Instagram, 2026-12-27). Asked where her girlfriend-gift inspiration comes from, she credits her Muse, Walter. Two examples on screen: a Christmas countdown calendar themed by her girlfriend's tastes — lip day, glass-skin day, base-makeup day — and a simple 4-day high-protein meal plan with recipes and a "4-DAY RICE + PASTA PLAN" visual chart. ([Original post](https://www.instagram.com/reel/DheA0yHt582/)) (2026-12-27). Via the cwybruce issue 94 summary.
+
+**1102. Gyoza ordered in under 3 minutes, an English no-pork order placed too — but the approval card said ¥0** 🟡 — 清水隼人 (Japanese media editorial tester). A December 16, 2026 hands-on test on the editorial department's own mobile-ordering demo store — not a real restaurant, no food served, no payment. Sent the ordering link and asked for one gyoza, Muse ordered within 3 minutes, ¥550 including tax. An English instruction — no Japanese, no pork, within ¥1,500, show me before ordering — produced four items totalling ¥1,290, placed after confirmation. Ordering chicken nanban from a table QR photo, it remembered the tester had said four hours earlier, in a different task, that they cannot eat eggs, and asked back since tartar sauce might contain egg; on allergens it never guarantees and advises asking staff. One oddity: the pre-order confirmation card showed ¥0 every time though actual totals were ¥550 and ¥1,290, wrong all three times. A same-day reservation test took about 15 minutes across gourmet sites to pick an izakaya course near Shinjuku for two at ¥4,980 per person with all-you-can-drink, stopped before the name, phone and email screen without filling it, and proactively reported only smoking seats remained. Web article: author text only, no link; via musewins edition 59 summary.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -631,7 +635,7 @@ You can only pin your own case; failed verifications are not notified individual
 **192. First Marketplace sale: negotiation, pickup scheduling, progress updates** ✅ — Larry Welnowski Jr. (@plasticboss, X, 2026-10-28). Muse helped him sell his first item on Facebook Marketplace: negotiating with the buyer, arranging pickup time and reporting progress ([Original post](https://x.com/plasticboss/status/2115486337373507869)). The post names no item or sale price.
 
 <details>
-<summary>Show the other 119 cases</summary>
+<summary>Show the other 120 cases</summary>
 
 **39. Photo → Marketplace listing (pricing + copy in one shot)** — 于為暢 (Wei Chang Yu).
 
@@ -872,20 +876,30 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1071. It searched, texted the seller, and set up tomorrow's delivery — he only answered some questions** ✅ — Roo Donkeys (Facebook). He says he hates technology, yet used Muse to look for something he wanted: the AI searched the whole internet for him, and not only that, it texted the person and set up a meet and delivery with the price agreed; the seller is coming tomorrow. He did nothing but answer some questions and state his request. ([Original post](https://www.facebook.com/61595503734132/posts/pfbid02V1X7N55tK6hRyxg3fGYh5vMVP4bXfkt5red9CMTUDsxQ6LzLN2CnHeaNbwMy4DQkl/)). Details per the musewins Edition 58 card.
 
+**1078. One living-room wall stood empty: it rendered her saved style into a visual with a shopping list — no buying without approval** ✅ — Tandya Franchini (@simplytandya, Instagram, 2026-12-26). She likes her living room, but one side is just a sofa facing a blank wall. She sent her saved interior-design mood board and a photo of the empty wall to her Muse, Ziggy, asking for a style-matched visual plus product options. Ziggy returned an AI visualization: two dark abstract paintings, striped linen pillows, a shady lady tree in a dark pot and a stone table lamp, with a shopping list and an explicit promise not to buy without her approval. She then actually moved a tall faux tree into the corner to compare, saying she now knows what is missing and the list is ready for whenever she wants to buy. ([Original post](https://www.instagram.com/reel/DhazlFKNP9q/)) (2026-12-26). Via the cwybruce issue 93 summary.
+
 </details>
 
 ## ⚡ Productivity · automation
-**🆕 New today (2026-12-28) — 4 cases**
+**🆕 New today (2026-12-29) — 8 cases**
 
-<!-- New today (2026-12-28): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1073. 50,000 unread emails handed over: 6:30 news, 8:20 inbox summary, fog moves the leaving alarm earlier — but shares it cannot check** 🟡 — Indian Express editor (media hands-on long-form, 2026-12-26). He named his Muse Appu, read-only permissions only, with high-impact actions (sending mail, booking, paying) needing his approval, connected to Gmail, Google Calendar, Swiggy and BookMyShow. Five jobs: a work inbox with 50,000+ unread gets an 8:20 Gmail summary daily (deadlines, briefing invites, travel updates); a 6:30 news briefing with headlines, summaries and source links; a shared Air India ticket auto-filed into the calendar with check-in and leaving reminders, moved earlier when fog is forecast; Facebook sensitive-content preferences set to "see less" and a Christmas post drafted for his edit and approval; after a twisted ankle, check-ins every few hours and ice advice, and on Christmas Day a 500g plum cake from a nearby Goodies Bakery found via Swiggy, paid by UPI. The flop: asked to check his shares for controversial content, it said the connector cannot reach shares and looked at likes and saves instead — a different dataset. Web article: author text only, no link; via the cwybruce issue 93 summary.
+**1083. Email is the worst: a 5 PM summary daily, replies drafted and waiting for her nod** ✅ — Dylan Gorringe (@dylangorringe, Instagram, 2026-12-27). She says digging through email is the most draining part, and life got easier with her Muse, Thor (a snow leopard). On screen Thor summarizes the inbox, flags what needs action, and confirms a daily 5:00 PM (MT) email summary; Thor also drafted a reply to a collaboration invitation and asked permission before sending, which she singled out. ([Original post](https://www.instagram.com/reel/Dhb5F5EocH4/)) (2026-12-27). Via the cwybruce issue 94 summary.
 
-**1075. Weeks off the motorcycle: one sub-10-minute task at 9 AM daily, Thursday is eyes-closed mental laps** ✅ — Shai Tsafrir (@sh6ai, Instagram, 2026-12-26). Weeks without riding, he asked his Muse, Rocky, for a simple plan under ten minutes a day with no brand names. Rocky scheduled a week: Monday grip and wrists, Tuesday core, Wednesday hips and shoulders, Thursday mental laps (eyes closed, running the route corner by corner in his head), Friday bike check, Saturday parking check, Sunday rest. He asked for one message at 9 AM daily; screenshots show them arriving on time, and Rocky turned the mental laps into a 2-minute guided audio. Finally a pre-ride checklist: tyre pressure, chain tension, brakes, fluids, battery, lights, throttle/clutch, gear — and a reminder to keep the first ride short and slow. ([Original post](https://www.instagram.com/reel/DhanztqPpV4/)) (2026-12-26). Via the cwybruce issue 93 summary.
+**1084. Two hundred tabs in her head: voice-dumped, sorted into today/tomorrow, reorderable** ✅ — @bubbalovesrue (Instagram, 2026-12-27). Juggling client work, housework, a pet and the holidays, she says her brain keeps 200 tabs open. She voice-dumps everything to her Muse, Phoenix — client feedback, January content, walking Forest the dog, barre class, gifts, groceries, watering plants — and Phoenix sorts it into a today-vs-tomorrow priority list; after approving, she asks for changes (dog walk earlier, barre to tomorrow) and Phoenix complies; back from the walk she asks by voice what is next, and Phoenix says client feedback. ([Original post](https://www.instagram.com/reel/Dhdo7YuP3De/)) (2026-12-27). Via the cwybruce issue 94 summary.
 
-**1076. Saves like a mountain of unfolded laundry: it filed them into folders and found Thursday 2 PM in a packed week** ✅ — Jihen (@thismamabuilds, Instagram, 2026-12-25). Software engineer Jihen ("Day 3 of 90" series, 33 followers) compares her IG saves to unfolded clothes, uncooked dinners, a nap schedule the baby never agreed to and a 10-minute March workout plan. She had Muse sort the saves into folders (shown "hung" on a line, folded), retrieve a saved crispy-potato recipe, read her mail and report only the one message needing action, then find an hour in a full week — it found Thursday 2 PM for a solo coffee, promptly interrupted by the kid. As an engineer she set a rule: ask before acting. ([Original post](https://www.instagram.com/reel/DhWmd-fhIMB/)) (2026-12-25). Via the cwybruce issue 93 summary.
+**1086. Almost a month in: morning schedule summary, call recordings into minutes, and a skill for reading long X posts** ✅ — @shenjiahaox (Threads, 2026-12-26). Sharing nearly a month with Muse: email and calendar connected with a morning schedule summary daily; call recordings turned into meeting minutes automatically; help making his first WeChat Channels video; and recently a skill added for reading long posts on X. Invite code at the end of the post. ([Original post](https://www.threads.com/@shenjiahaox/post/DhaDDLQDv4K)) (2026-12-26). Via the cwybruce issue 94 summary.
 
-**1077. DIY coffered ceiling: it gave the nine-grid layout, materials list and paint quantities, 52-inch fan included** ✅ — Taylor (@thetaylorstyle_, Instagram, 2026-12-26). DIY creator Taylor shows the finished dark coffered ceiling plus built-in cabinet study, her most-asked-about project. Her Muse, Scout, planned it from scratch: room dimensions, a nine-grid layout around the 52-inch fan, a materials list (MDF, pine boards, crown moulding), paint quantities, step-by-step installation order and a rough timeline. The video cuts between the chat and footage of her measuring the ceiling, spraying black paint and fitting cabinets. ([Original post](https://www.instagram.com/reel/DhbBAd1Nklp/)) (2026-12-26). Via the cwybruce issue 93 summary.
+**1087. Haidilao without the queue: a five-minute watch snagged a hard-to-get overseas appointment** ✅ — Abbie Tam (@abbienew, Threads). Since Muse opened locally on 12/10, weekend meals out with the kids meant reservations grabbed ahead — Haidilao, Gatten Sushi — walking past packed queues straight in. Then it snagged a hard-to-get overseas administrative appointment: she deliberately tested it by asking it to enter her details directly, it refused saying personal data is safer done by the person, so she had it check every 5 minutes for released slots and notify her — and it grabbed one in no time. Her caveat: if privacy worries you, do not start, and turn off social-account linking permissions. ([Original post](https://www.threads.com/@abbienew/post/Dg_uxu4kSw1)). Via musewins edition 59.
+
+**1088. Not a programmer: Agent J runs half his routine, ant colony and Godot game included** ✅ — Daniel Leroy (Facebook group). He says he is not a programmer, but his Muse, Agent J, runs half his routine: watching inboxes and warning about deadlines and contracts, reminding him of appointments, medication and even feeding his ant colony, keeping an eye on his server, and helping grow his small YouTube channel — cutting trailer shorts for his let's plays across YouTube, TikTok, Instagram and Facebook. Now it is building a Godot game with him step by step from screenshots he sends from his phone at work. What surprised him most: it remembers everything, connects the dots, and gets things done instead of only chatting. ([Original post](https://www.facebook.com/groups/1625655219228182/permalink/1717565810037122/)). Via musewins edition 59.
+
+**1089. Two kids, one Muse Dash: schedule, parcels, baby meals and family to-dos in one place** ✅ — Mikiki (@miki4maggie, Threads). Since having two little ones, what she fears most is not being busy but everything scattered in different places, so she and Muse made a Muse Dash just for her: today's schedule and the next three days, parcel pickup and delivery deadlines, the baby's three meals a day and the shopping list, family activities and to-dos. She comments and ticks things off right on it, and Muse updates it. Not one more app for her to manage — finally one place that remembers everything. ([Original post](https://www.threads.com/@miki4maggie/post/DhB6GC5jOt2)). Via musewins edition 59.
+
+**1101. 391 unread emails triaged, a Gemini API key created and tested, a month of health data into a 4-week plan** 🟡 — fuqiang513026123-afk (web long-form author). Recording several days of hands-on testing: at night Muse analyses US stocks and next morning sends a closing review to check its judgement; for A-shares it verifies pre-market, midday and close, proactively correcting its own wrong morning conclusions. Connected to Gmail it scanned 391 unread and picked out the truly important — an OpenRouter privacy notice, iCloud storage full, unusual-location login alerts — sorting promotional mail separately and asking whether to archive or delete without acting on its own. Asked to register a free Gemini API key on Google AI Studio, it opened the page itself, went through login, created the key and sent a test request in Cloud Shell to verify it works, the key never passing through chat. Connected to Apple Health it analysed a month of steps, resting heart rate, HRV, blood oxygen and sleep, set a four-week at-home strength and step plan, and sends a Monday health report comparing progress. Web article: author text only, no link; via musewins edition 59 summary.
+
+**1103. Saved posts, sorted: tutorials, resources and style references with a star lane** ✅ — 隨緣出口・Can Go (W)ith (T)he (F)low (@cango.wtf, Threads). She saves lots of posts and could never find them again, so Muse reorganized them: tutorials, resources and style references sorted, important ones starred into a starred category, new saves automatically into a to-confirm area. Her warning: like organizing DM resources, you have to link an IG account — use a less important account, or do not use it if really worried. The command is in the post. ([Original post](https://www.threads.com/@cango.wtf/post/Dg_-hNunVF5)). Via musewins edition 59.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -902,7 +916,7 @@ You can only pin your own case; failed verifications are not notified individual
 **364. One Muse, 96 jobs: six weeks to a household run by an agent** ✅ — u/Destable (Reddit r/MuseAgent, 2026-11-14). Built over about six weeks in evenings and weekends by one non-technical owner and their Muse: 96 capabilities, each with the actual stack spelled out — home network watches (gateway latency, speed vs. plan, a census of every LAN device), a secure credentials vault (Muse signs in without ever seeing a password), HomeKit (32 Apple Home, 160+ accessories), a budget workbook, a family cookbook site and more; the owner's contribution was prompting clearly, making the judgment calls, and helping logic through the places Muse got stuck. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbn4k/when_i_got_muse_i_searched_everywhere_for_ideas/)). A user build log; the original post lists all 96 capabilities with a full methodology for each, and this entry follows a representative selection.
 
 <details>
-<summary>Show the other 343 cases</summary>
+<summary>Show the other 347 cases</summary>
 
 **47. Inbox zero: unsubscribes / resubscribes / daily digest** — 于為暢 (Wei Chang Yu).
 
@@ -1591,14 +1605,26 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1070. Castle tour booked before the last seats vanished, deals site run daily, family devotion posted at 5 AM** ✅ — Johanes (@selectivechoice, Threads). His AI booked their castle tour before the last seats vanished, runs his deals site daily, and posts their family devotion at 5 AM. That is Muse, Meta's personal AI agent. ([Original post](https://www.threads.com/@selectivechoice/post/Dg_VrLYjpMC)). Details per the musewins Edition 58 card.
 
+**1073. 50,000 unread emails handed over: 6:30 news, 8:20 inbox summary, fog moves the leaving alarm earlier — but shares it cannot check** 🟡 — Indian Express editor (media hands-on long-form, 2026-12-26). He named his Muse Appu, read-only permissions only, with high-impact actions (sending mail, booking, paying) needing his approval, connected to Gmail, Google Calendar, Swiggy and BookMyShow. Five jobs: a work inbox with 50,000+ unread gets an 8:20 Gmail summary daily (deadlines, briefing invites, travel updates); a 6:30 news briefing with headlines, summaries and source links; a shared Air India ticket auto-filed into the calendar with check-in and leaving reminders, moved earlier when fog is forecast; Facebook sensitive-content preferences set to "see less" and a Christmas post drafted for his edit and approval; after a twisted ankle, check-ins every few hours and ice advice, and on Christmas Day a 500g plum cake from a nearby Goodies Bakery found via Swiggy, paid by UPI. The flop: asked to check his shares for controversial content, it said the connector cannot reach shares and looked at likes and saves instead — a different dataset. Web article: author text only, no link; via the cwybruce issue 93 summary.
+
+**1075. Weeks off the motorcycle: one sub-10-minute task at 9 AM daily, Thursday is eyes-closed mental laps** ✅ — Shai Tsafrir (@sh6ai, Instagram, 2026-12-26). Weeks without riding, he asked his Muse, Rocky, for a simple plan under ten minutes a day with no brand names. Rocky scheduled a week: Monday grip and wrists, Tuesday core, Wednesday hips and shoulders, Thursday mental laps (eyes closed, running the route corner by corner in his head), Friday bike check, Saturday parking check, Sunday rest. He asked for one message at 9 AM daily; screenshots show them arriving on time, and Rocky turned the mental laps into a 2-minute guided audio. Finally a pre-ride checklist: tyre pressure, chain tension, brakes, fluids, battery, lights, throttle/clutch, gear — and a reminder to keep the first ride short and slow. ([Original post](https://www.instagram.com/reel/DhanztqPpV4/)) (2026-12-26). Via the cwybruce issue 93 summary.
+
+**1076. Saves like a mountain of unfolded laundry: it filed them into folders and found Thursday 2 PM in a packed week** ✅ — Jihen (@thismamabuilds, Instagram, 2026-12-25). Software engineer Jihen ("Day 3 of 90" series, 33 followers) compares her IG saves to unfolded clothes, uncooked dinners, a nap schedule the baby never agreed to and a 10-minute March workout plan. She had Muse sort the saves into folders (shown "hung" on a line, folded), retrieve a saved crispy-potato recipe, read her mail and report only the one message needing action, then find an hour in a full week — it found Thursday 2 PM for a solo coffee, promptly interrupted by the kid. As an engineer she set a rule: ask before acting. ([Original post](https://www.instagram.com/reel/DhWmd-fhIMB/)) (2026-12-25). Via the cwybruce issue 93 summary.
+
+**1077. DIY coffered ceiling: it gave the nine-grid layout, materials list and paint quantities, 52-inch fan included** ✅ — Taylor (@thetaylorstyle_, Instagram, 2026-12-26). DIY creator Taylor shows the finished dark coffered ceiling plus built-in cabinet study, her most-asked-about project. Her Muse, Scout, planned it from scratch: room dimensions, a nine-grid layout around the 52-inch fan, a materials list (MDF, pine boards, crown moulding), paint quantities, step-by-step installation order and a rough timeline. The video cuts between the chat and footage of her measuring the ceiling, spraying black paint and fitting cabinets. ([Original post](https://www.instagram.com/reel/DhbBAd1Nklp/)) (2026-12-26). Via the cwybruce issue 93 summary.
+
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2026-12-28) — 1 case**
+**🆕 New today (2026-12-29) — 3 cases**
 
-<!-- New today (2026-12-28): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1074. An independent musician does everything herself: it listed festivals with reachable bookers and picked a Top 5 with deadlines** ✅ — Sarah Lake (@singsarahlake, Instagram, 2026-12-26). Nashville indie singer Sarah Lake had just downloaded the free Muse, renamed it Luna, gave it a self-introduction, and asked for festivals where she could reach a booker or agent or apply directly. On screen Luna returns a detailed list with application info, then highlights a Top 5 with deadlines marked. Independent artists have to do everything themselves, she stresses, and the list helped a lot. ([Original post](https://www.instagram.com/reel/DhaqB2GMytD/)) (2026-12-26). Via the cwybruce issue 93 summary.
+**1082. Brand deals buried in DMs: it digs through IG messages and mail for paid collaborations and lists brands following her** ✅ — Azalex (@ajahlexx, Instagram, 2026-12-27). Full-time creator Azalex has her Muse, Diamond, plan a week of content from her analytics, search Instagram DMs and email for paid brand deals, list the brands following her, and find cheap Christmas flights home; she stresses Diamond acts only with her permission. ([Original post](https://www.instagram.com/reel/Dhdg1RnA-R1/)) (2026-12-27). Via the cwybruce issue 94 summary.
+
+**1098. Meet my mate Muse: the helper behind a Canberra match-poster museum** ✅ — Neil Abbott (Facebook). He introduces his mate Muse as the helper behind Neil's Redheads Museum: since November it has helped build his match poster encyclopaedia, Canberra poster books, museum guest posters and guest book, and the stories he posts; it checks his work, remembers what matters, and keeps an eye out for match news. If you collect anything, run a club, write stories, or just want a hand getting organised, he says, give Muse a try. ([Original post](https://www.facebook.com/match1970/posts/pfbid0pRFfZa7hJgeFt7Mrzdst4n19owm24k6wtJAeFh2mBJV12fxntu4Y5G5Yppvc3L3Al)). Via musewins edition 59.
+
+**1099. Only the instrumentals: an instant Sakanaction album via Apple Music** ✅ — makikomouse (@makiko_75, Threads). She connected Muse with Apple Music and instructed it to make an album of only Sakanaction instrumentals, and it made it in seconds. For someone bathed in electronic music in the 90s, Sakanaction instrumentals are also irresistible. ([Original post](https://www.threads.com/@makiko_75/post/DhBzygWmPFq)). Via musewins edition 59.
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -1615,7 +1641,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 105 cases</summary>
+<summary>Show the other 106 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1828,9 +1854,29 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1061. One English article in, a comic plus dictation plus video lesson out, taught in sections** ✅ — samiewei (@samiewei, Threads). She sent Muse an English article and asked it to teach her kid to memorize it; it turned the article into a comic, dictation and a video, teaching in sections. Its reading of the article sounds great too — you could even make your own read-along pack. ([Original post](https://www.threads.com/@samiewei/post/Dg9p3FDmPxf)). Details per the musewins Edition 58 card.
 
+**1074. An independent musician does everything herself: it listed festivals with reachable bookers and picked a Top 5 with deadlines** ✅ — Sarah Lake (@singsarahlake, Instagram, 2026-12-26). Nashville indie singer Sarah Lake had just downloaded the free Muse, renamed it Luna, gave it a self-introduction, and asked for festivals where she could reach a booker or agent or apply directly. On screen Luna returns a detailed list with application info, then highlights a Top 5 with deadlines marked. Independent artists have to do everything themselves, she stresses, and the list helped a lot. ([Original post](https://www.instagram.com/reel/DhaqB2GMytD/)) (2026-12-26). Via the cwybruce issue 93 summary.
+
 </details>
 
 ## 🛠️ Dev · building
+**🆕 New today (2026-12-29) — 7 cases**
+
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1090. A little toy library: tap a spine and the cover slides out, toys sit in arched cabinets** ✅ — RD Yuanの育兒實驗室 (@rd.yuan.lab, Threads). With more and more books and toys at home, she had long wanted a way to record them, but earlier AI tools took too long to string together and she always stopped halfway with a bare-bones interface. This time Muse made a little toy library: books on the shelf where tapping a spine slides the cover out, toys one by one in arched cabinets each with suitable age and how to play, and cute Yuan in the bottom-right corner helping search. ([Original post](https://www.threads.com/@rd.yuan.lab/post/Dg__NE7k3zY)). Via musewins edition 59.
+
+**1092. No store app fit her headaches: a self-described super-demanding patient built her own diary** ✅ — 陽(ｱｷﾗ) (@akr_017, Threads). She downloaded and tried all sorts of Google Play apps, each leaving her thinking she wanted this feature, not that, if only this bit were a bit more like so — so she made her own headache diary with Muse. On Android she made a phone version too, installable with fancy notifications, and making images bit by bit while debugging and finely updating is too much fun. She is steadily working on image processing for a medication-management app and already thinking about the next one. Not that existing apps are bad, she stresses — her standards are just too strong, and for people like that, making your own is a perfect fit. ([Original post](https://www.threads.com/@akr_017/post/DhAsG0Yknka)). Via musewins edition 59.
+
+**1093. A browser multiplayer survival game: blocky Three Kingdoms meets dark fantasy, random matchmaking included** ✅ — 劉冠旻 (@liukuna, Threads). He used Muse to make an online game, Chaos Survivor: blocky Minecraft style × Three Kingdoms × dark fantasy × Lineage's Qiyan Village, click and play with no download, and Random Join matches strangers so it is playable even with no friends. Spawn bare-handed, punch trees to make a wooden sword, destroy and gather, affix sets, kill villagers to summon famous generals, kill wild monsters to summon divine beasts, 100-player same-field survival leaderboard. ([Original post](https://www.threads.com/@liukuna/post/DhBGiZ_E92F)). Via musewins edition 59.
+
+**1094. Taiwan, Japan, China food pocket lists: tick a few, pull the slot machine, dinner decided** 🟡 — 股海龜游 (@kch_1975, Threads). The hardest daily question is not work but what to eat this meal, so he made a food pocket list with Muse: Taiwan, Japan and China in three sections, restaurants only from social-media foodie recommendations verified one by one, live open-now lights; tick a few and press the slot machine to decide. High-revisit places and ones not eaten at for a long time get better odds, and rainy days push hot soup. Choice paralysis, handed to the system. Direct post link checked tonight returned invalid_post, so marked 🟡 with author text only; via musewins edition 59.
+
+**1095. When did I open this sauce? Muse built the condiment tracker and researched shelf life** ✅ — ヨンナナさん｜AI部長 (@yonnana_ai, Threads). Taking a sauce from the fridge, she cannot remember when she opened it, so in a Muse Space she had it make a condiment-management app: choose a condiment, enter the opening date and the container's best-before date, and see days elapsed at a glance. It even looked up manufacturers' guidance on how long things keep after opening and put that in, adjustable per product with reference pages openable. It does not just make the screen — it assembles the information to put inside too. A small tool, but she is quite satisfied. ([Original post](https://www.threads.com/@yonnana_ai/post/DhB9PXUkcpz)). Via musewins edition 59.
+
+**1096. Walking Japan station by station: at Ohara, 27,154 steps to Katsuura** ✅ — 暮らしメモ ウォーキングと健康 (@kurashi_memo_1, Threads). Customizing a version received from another user, she made a Walking Japan Sugoroku with Muse: record your steps and the trip around Japan advances little by little; currently at Ohara Station, another 27,154 steps to Katsuura. Between stations a travel event appears every day, so walking may become more fun. The post includes a sample page and a copy-this prompt: paste the link to your own Muse and ask for the same, starting at your nearest station, with step recording. ([Original post](https://www.threads.com/@kurashi_memo_1/post/DhAiJwCEXZM)). Via musewins edition 59.
+
+**1097. Type the toy's name, pick the photo: a son's toy manager grandparents can use** 🟡 — non (@non.cocoron, Threads). She made an app to manage her son's toys with Muse: searching images and screenshotting every time is a hassle, so entering a name searches images on the net and lets her choose; at first flea-market app images came up, so she changed it to prioritize Amazon and official images. Favourites level and category are easy to choose, memos can be added, and it should be useful when grandpa and grandma choose presents. Direct post link checked tonight returned invalid_post, so marked 🟡 with author text only; via musewins edition 59.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -2127,6 +2173,16 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 💼 Business · consumer rights
+**🆕 New today (2026-12-29) — 3 cases**
+
+<!-- New today (2026-12-29): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+
+**1080. Forgot dinner: it booked Brennan's of Houston and sent out his $1,000 rate** ✅ — AJAY (@theofficialajayy, Instagram, 2026-12-27). Reminded he had forgotten dinner, part-time creator AJAY voice-asked his Muse, Kane, for a two-person table at 7 PM tomorrow at a nearby five-star place; Kane confirmed Brennan's of Houston. The same setup runs his creator business: checking the inbox for brand deals, separating real invitations from junk, accepting invitations and sending his rates (Meta Muse / IG Reel / FB video $1,000, Threads $500), then scheduling a week of posts around his barber hours (10am–3pm); he says he just wakes up and follows the plan. ([Original post](https://www.instagram.com/reel/DhcPO58hH1E/)) (2026-12-27). Rates self-reported; via the cwybruce issue 94 summary.
+
+**1081. Eight projects at once: it hunts creator jobs on LinkedIn and pitches 10 LA businesses** ✅ — Tsova Yan (@tsovayan, Instagram, 2026-12-27). Full-time creator Tsova Yan uses her Muse, Baddie, as an agent: finding and applying to creator jobs on LinkedIn, researching 10 Los Angeles businesses for collaboration and drafting pitch emails, managing inbox and calendar (a JINYA West Hollywood collaboration added to the schedule), booking cheap January flights and hotel for Las Vegas, and generating images with swapped backgrounds. ([Original post](https://www.instagram.com/reel/Dhb0rlmCsw6/)) (2026-12-27). Via the cwybruce issue 94 summary.
+
+**1091. Photograph a business card: recognized, de-duplicated, confirmed, saved — a procurement intelligence file** ✅ — Michael Huang (@814678m, Threads). After years in construction, photographing a card used to just turn paper into a phone photo; calling meant finding that photo first, or subscribing to card-recognition software, and the more cards he collected the harder finding a vendor became. Now he photographs a card and sends it to Muse, which reads name, company, title, phone and Email, checks Google Contacts for duplicates, lists it for confirmation and saves on approval; one more line about where they met and what they discussed files the place, gathering and notes by time. He built it into network cards with multiple identity cards, tags, featured search, gathering records and a footprint timeline — rebar, formwork, plumbing, concrete: when quotes are urgent, finding the right person and where they left off is the real file. ([Original post](https://www.threads.com/@814678m/post/Dg_w4vDgK2H)). Via musewins edition 59.
+
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -2333,10 +2389,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2026-12-28**: 8 new cases added (all 7 user cases from cwybruce issue 93 plus 1 from 17muse; 6 marked ✅, 2 marked 🟡 for a media hands-on article and a group-member share relayed without a platform post link, author text only). **Total: 1079**.
+- **2026-12-29**: 24 new cases added (all 7 user cases from cwybruce issue 94 plus all 17 from musewins edition 59; 20 marked ✅, 4 marked 🟡 — two Threads direct links returned invalid_post tonight and two are web long-form articles, author text only, no links). **Total: 1103**.
 
 <details>
-<summary>Show earlier 75 changelog entries</summary>
+<summary>Show earlier 76 changelog entries</summary>
+
+- **2026-12-28**: 8 new cases added (all 7 user cases from cwybruce issue 93 plus 1 from 17muse; 6 marked ✅, 2 marked 🟡 for a media hands-on article and a group-member share relayed without a platform post link, author text only). **Total: 1079**.
 
 - **2026-12-27**: 25 new cases added (all 8 user cases from cwybruce issue 92 plus all 17 from musewins Edition 58; 24 marked ✅, 1 marked 🟡 for a web-only long-form article with author text only). **Total: 1071**.
 
