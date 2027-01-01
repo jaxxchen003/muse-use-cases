@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1133 cases** ｜ 🕐 **Last updated: 2027-01-01** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **1143 cases** ｜ 🕐 **Last updated: 2027-01-02** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
 
@@ -57,13 +57,6 @@ You can only pin your own case; failed verifications are not notified individual
 ---
 
 ## 💰 Money saving · bills · claims
-**🆕 New today (2027-01-01) — 1 case**
-
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1130. Hungry but not spending: one fridge photo, it spots chicken, spinach and mozzarella, back comes a 20-minute recipe** ✅ — Louie Bello (@louiebello, Instagram, 2026-12-30). Hungry and trying not to spend on takeout, Louie Bello opens Cosmo in Muse and sends a photo of his open fridge, noting there is chicken in a container. Cosmo identifies the ingredients — chicken, baby spinach, shredded mozzarella, Fage Greek yogurt, butter and mustard — and returns a detailed creamy chicken spinach mozzarella skillet recipe, about 20 minutes, plus a quick fruit salad suggestion. His reaction: that is crazy. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhkzhbnuCye/)) (2026-12-30).
-
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -79,7 +72,7 @@ You can only pin your own case; failed verifications are not notified individual
 **359. He calls his Muse Sparx — it dug up 17 forgotten subscriptions and cancelled them, saving him over $4,000 a year** ✅ — u/AdEvening6998 (Reddit r/MuseAgent, 2026-11-14). He asked his Muse, Sparx, to go looking for subscriptions he had signed up for and forgotten over the years; it found more than 17 he no longer needed, and — with his permission — cancelled them, including accounts that used to send him on a wild goose chase when he tried to cancel himself. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbe6p/muse_has_saved_me_over_4000_a_year/)). A user self-report; the $4,000-a-year figure appears only in the post's title, and the body lists no amounts.
 
 <details>
-<summary>Show the other 135 cases</summary>
+<summary>Show the other 136 cases</summary>
 
 **4. AT&T broadband $80 → $30/mo + 3 months free + doubled speed** ✅ — [@NoSaberNiPapa](https://x.com/NoSaberNiPapa). [Original post](https://x.com/NoSaberNiPapa/status/2099947510349316129).
 
@@ -353,18 +346,12 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1121. $750 holiday budget split $200 travel, $300 gifts, $250 activities — warn me at 80%** ✅ — Cristian Lager (@cristianlager, Instagram, 2026-12-29). Actor and model Cristian Lager is on the road year-round and put Muse in charge of the holidays. On screen they build a $750 budget together — $200 travel, $300 gifts, $250 activities and eating out — with a warning requested at 80% spent, plus gift ideas for parents and grandparents within budget (framed photos, Chicago show and museum tickets, a digital frame). The video then shows him booking a January 3 Delta flight, Chicago ORD to Los Angeles LAX, for $172.78. ([Original post](https://www.instagram.com/reel/DhjH4U0Ojwg/)) (2026-12-29). Amounts from the screen recording; via the cwybruce issue 96 summary.
 
+
+**1130. Hungry but not spending: one fridge photo, it spots chicken, spinach and mozzarella, back comes a 20-minute recipe** ✅ — Louie Bello (@louiebello, Instagram, 2026-12-30). Hungry and trying not to spend on takeout, Louie Bello opens Cosmo in Muse and sends a photo of his open fridge, noting there is chicken in a container. Cosmo identifies the ingredients — chicken, baby spinach, shredded mozzarella, Fage Greek yogurt, butter and mustard — and returns a detailed creamy chicken spinach mozzarella skillet recipe, about 20 minutes, plus a quick fruit salad suggestion. His reaction: that is crazy. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhkzhbnuCye/)) (2026-12-30).
+
 </details>
 
 ## ✈️ Travel
-**🆕 New today (2027-01-01) — 2 cases**
-
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
-
-**1128. Not in Singapore, must fly to Tokyo tomorrow: Haneda vs Narita compared, SGD 1,864 return, saved places routed in order** ✅ — Novita Lam (@novitalam, Instagram, 2026-12-30). At the airport Novita Lam gets word she is not in Singapore and must fly to Japan tomorrow, so she books on the spot with Muse — comparing December 21–23 economy returns to Haneda and Narita and hotels near Shimbashi/Ginza, including Karaksa Hotel Premier. On screen Muse gives flight times, fares (SGD 1,864 total), baggage details and hotel prices with cancellation terms while she packs a pink suitcase and approves. She then shows Muse saving her Instagram-saved places into a geographically routed itinerary with map, bookings and finance tabs ("Tokyo Trip 21-23 Dec"). Amount from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhkzBaYTeN5/)) (2026-12-30).
-
-**1132. Impulse road trip to Nashville with her daughter: packing list split by bag and a low-chaos day-by-day plan** ✅ — ABBY BILINSKI (@itsabbysworldafterall, Instagram, 2026-12-30). Full-time creator and business owner ABBY BILINSKI shares that her working-mom secret is planning less — this time an impulse drive to Nashville with her daughter, through the 28th, with Muse supplying the packing list and low-chaos plan. On screen Muse returns a detailed itinerary: weather, packing notes split by bag type, a house-closing checklist, and day-by-day stops that are kid-friendly. Later clips show the actual road: a Wally's gas stop, a sunset bridge, a Nashville hotel that takes kids and dogs, and sights in Franklin and Nashville. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlhZzNhxzB/)) (2026-12-30).
-
-
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
 <!-- Top 5 rule: ✅ direct source link + ⭐⭐⭐⭐/⭐⭐⭐⭐⭐ replicability + clear outcome; change only on owner request or a clearly stronger new case; new cases go into the collapsed section below. -->
@@ -380,7 +367,7 @@ You can only pin your own case; failed verifications are not notified individual
 **360. The day every plane was grounded, her Muse Pip tried three times: $419 sold out, $425 sold out, $325.40 booked** ✅ — Rachel Gainsbrugh (@drrachelgainsbrugh, co-authored with @short.term.gems, Instagram, 2026-11-15). The FAA had grounded every plane in America the day before, and she was stranded in Florida with her son's homecoming that night; packing her suitcase, she talked out loud to her Muse Pip: it found a Miami seat for $419 — she said yes and it sold out — then $425, sold out again — then Miami to Atlanta for $325.40, booked. She paid on a secure link, so Pip never saw her card number, and Pip texted her admin the date, time and confirmation number; the best seat her admin found searching at the same time was $2,000 one way. ([Original post](https://www.instagram.com/reel/DfviPJDEjzn/)). A user self-report; Pip first put her in a last-row middle seat, and her admin moved her to a front window seat — fast AI, human finishing touches.
 
 <details>
-<summary>Show the other 124 cases</summary>
+<summary>Show the other 126 cases</summary>
 
 **29. 7-hour delay → $250 Delta credit in 5 min** 🟡 — Ejaaz ([@cryptopunk7213](https://x.com/cryptopunk7213)). Muse filed the complaint, rebooked an alternative flight, replied to support emails. [Original post](https://x.com/cryptopunk7213/status/2102179999122153690) (2026-09-21).
 
@@ -631,14 +618,19 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1119. Cross-state road trip with her dog: planned around the dog's 50-pound limit and her Marriott preference** ✅ — Alysson Bluhm (@alysson.bluhm, Instagram, 2026-12-28). Her Muse, Karen, planned driving with dog Margo from San Diego, California to McKinney, Texas via Flagstaff, Sedona and Palo Duro, finding dog-friendly hotels and healthier restaurants. On screen Karen suggests swapping the stop order and plans around Margo's roughly 50-pound weight limit and her Marriott/Bonvoy preference. What would have been two hours of her own tabs, she says, Karen handled: day-by-day driving plan, hotel options, restaurant picks and trail info in one go. ([Original post](https://www.instagram.com/reel/DhgabfiSTQW/)) (2026-12-28). Time comparison self-reported; via the cwybruce issue 96 summary.
 
+
+**1128. Not in Singapore, must fly to Tokyo tomorrow: Haneda vs Narita compared, SGD 1,864 return, saved places routed in order** ✅ — Novita Lam (@novitalam, Instagram, 2026-12-30). At the airport Novita Lam gets word she is not in Singapore and must fly to Japan tomorrow, so she books on the spot with Muse — comparing December 21–23 economy returns to Haneda and Narita and hotels near Shimbashi/Ginza, including Karaksa Hotel Premier. On screen Muse gives flight times, fares (SGD 1,864 total), baggage details and hotel prices with cancellation terms while she packs a pink suitcase and approves. She then shows Muse saving her Instagram-saved places into a geographically routed itinerary with map, bookings and finance tabs ("Tokyo Trip 21-23 Dec"). Amount from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhkzBaYTeN5/)) (2026-12-30).
+
+**1132. Impulse road trip to Nashville with her daughter: packing list split by bag and a low-chaos day-by-day plan** ✅ — ABBY BILINSKI (@itsabbysworldafterall, Instagram, 2026-12-30). Full-time creator and business owner ABBY BILINSKI shares that her working-mom secret is planning less — this time an impulse drive to Nashville with her daughter, through the 28th, with Muse supplying the packing list and low-chaos plan. On screen Muse returns a detailed itinerary: weather, packing notes split by bag type, a house-closing checklist, and day-by-day stops that are kid-friendly. Later clips show the actual road: a Wally's gas stop, a sunset bridge, a Nashville hotel that takes kids and dogs, and sights in Franklin and Nashville. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlhZzNhxzB/)) (2026-12-30).
+
 </details>
 
 ## 🛒 Shopping
-**🆕 New today (2027-01-01) — 1 case**
+**🆕 New today (2027-01-02) — 1 case**
 
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2027-01-02): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1126. Hot tub under $4,000 that seats 5: it compared prices, then called the store and had one held** ✅ — Jade Hooper (@thejadehooper, Instagram, 2026-12-30). Jade Hooper named her Muse Marley and asked for a nearby hot tub under $4,000 that seats 5, on a good promo with good reviews. On screen Marley returns specific models and prices ($3,099, $3,224.99, an inflatable at $428) and offers to call the local spa store in Franklin to check stock; she approves and chooses not to share her number. Minutes later the agent reports the store has one held for her. She calls it a busy mom's dream. Prices from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/Dhlnc4EJ6Vh/)) (2026-12-30).
+**1139. Christmas gift for his sister, $200-300 budget: a full $207 outfit, reviewed before buying** ✅ — NUK3S Santana (@theboisantana, Instagram, 2026-12-31). NUK3S Santana gave Muse a $200-300 budget, his sister's loose streetwear style, size M, and a preference for neutrals and camo. Muse browsed Urban Outfitters and other retailers and assembled a full outfit for $207: dark-wash hoodie $35, khaki balloon cargo pants $79, camo long-sleeve tee $29, and two grey fleece sweatpants at $25 and $39. He said he would look it over himself before buying. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/Dhl647aJdk3/)) (2026-12-31).
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -655,7 +647,7 @@ You can only pin your own case; failed verifications are not notified individual
 **192. First Marketplace sale: negotiation, pickup scheduling, progress updates** ✅ — Larry Welnowski Jr. (@plasticboss, X, 2026-10-28). Muse helped him sell his first item on Facebook Marketplace: negotiating with the buyer, arranging pickup time and reporting progress ([Original post](https://x.com/plasticboss/status/2115486337373507869)). The post names no item or sale price.
 
 <details>
-<summary>Show the other 123 cases</summary>
+<summary>Show the other 124 cases</summary>
 
 **39. Photo → Marketplace listing (pricing + copy in one shot)** — 于為暢 (Wei Chang Yu).
 
@@ -904,19 +896,23 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1108. Selling an idle light: photos in, $75 price, copy written, Marketplace listing up** ✅ — Kate (@mikituka, Instagram, 2026-12-28). Los Angeles creator Kate first had Muse manage her calendar, answer email and give a daily overview; Muse confirmed it would review mail and build a My Life Organizer space. Then she sold a Neewer SL60W LED light: photos and specs sent over, Muse suggested $75, wrote the description and created the Facebook Marketplace post (Neewer SL60W LED Video Light with Beauty Dish, $75, Calabasas). ([Original post](https://www.instagram.com/reel/Dhf_XkZK4GJ/)) (2026-12-28). Sale not independently verified; via the cwybruce issue 95 summary.
 
+
+**1126. Hot tub under $4,000 that seats 5: it compared prices, then called the store and had one held** ✅ — Jade Hooper (@thejadehooper, Instagram, 2026-12-30). Jade Hooper named her Muse Marley and asked for a nearby hot tub under $4,000 that seats 5, on a good promo with good reviews. On screen Marley returns specific models and prices ($3,099, $3,224.99, an inflatable at $428) and offers to call the local spa store in Franklin to check stock; she approves and chooses not to share her number. Minutes later the agent reports the store has one held for her. She calls it a busy mom's dream. Prices from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/Dhlnc4EJ6Vh/)) (2026-12-30).
+
 </details>
 
 ## ⚡ Productivity · automation
-**🆕 New today (2027-01-01) — 3 cases**
+**🆕 New today (2027-01-02) — 4 cases**
 
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2027-01-02): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1124. Independent artist keeps AI off the music: 50 emails per inbox scanned, 69 junk flagged, 3 missed important ones rescued** ✅ — Austin Michael (@itsaustinmichael, Instagram, 2026-12-30). Independent artist Austin Michael draws the line first — no AI on songwriting or production, admin is fair game. He has Muse sweep his inboxes, delete junk and flag what needs a reply. On screen Muse reports scanning the latest 50 emails per inbox, finding 69 obvious junk/promo messages (Amazon, MoneyLion, SHEIN, Credit Karma and the like) awaiting deletion — asking permission before deleting — and rescuing 3 important emails he had missed, including a Ditto Music royalty-split confirmation and a note from Justin at Nebula about catalog earnings. Numbers are from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlHki7Ru4J/)) (2026-12-30).
+**1134. 25,000 saved posts, never findable: magnetic-tile saves turned into a 10-build PDF playbook** ✅ — Aimee Song (@aimeesong, Instagram, 2026-12-30). Creator Aimee Song says she has saved 25,000 Instagram posts and can never find them when needed. She named her Muse "Dolly" and had it dig through her saved magnetic-tile build posts; Dolly turned them into a "Magnet Tiles Playbook" PDF — 10 builds sorted easy to hard, with step-by-step instructions and links to the original reels. She only approved the picks while Dolly did the scrolling, so she could play with her kids. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/Dhk2xh8K7jq/)) (2026-12-30).
 
-**1127. 2001 Corvette battery dead 4 days: one shelf photo and it rules out the whole row — needs a Group 75 side-terminal** ✅ — Rojyar (@rojyarshi, Instagram, 2026-12-30). Rojyar's black C5 Corvette convertible sat with a dead battery for four days and she did not trust herself to pick the replacement. She named her Muse V8, after the engine, and sent a photo of the store shelf. V8 replies that none of the visible Duralast Gold batteries (35-DL, 24-DLG, 24F-DLG, 34-DLG) fit a 2001 Corvette — it needs a side-terminal Group 75, such as the 75-DLG, 78-DLG, OPTIMA 75/25 or OPTIMA 34/78 — and asks for a photo of the right section. The video then shows the battery being swapped under the open hood. Model call from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlZtdVpbF7/)) (2026-12-30).
+**1137. "I am not opening these 3,644 emails": it says only 3 things truly need you today** ✅ — Sonam Makharia (@sonamjainmakharia, Instagram, 2026-12-31). Skincare creator Sonam Makharia named her Muse "Moo" and typed: "I am not opening these 3,644 emails, tell me what actually needs me today." On screen Muse replies that only three things need her — approving a media pitch, confirming a Friday appointment, following up a brand call — the rest is newsletters; a following screen shows replies already drafted for her approval. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhnwOG6pr_J/)) (2026-12-31).
 
-**1131. Forgot 10 people are coming for Christmas dinner tonight: it lists and orders, she crochets gifts all morning** ✅ — Olivia Cella (@oliviacella, Instagram, 2026-12-30). Olivia Cella wakes up remembering she is hosting Christmas dinner tonight with nothing prepared. She named her Muse Cookie and has it build a shopping list for 10, disposable tableware included; Cookie finds deliverable items online. While waiting she crochets family Christmas gifts and asks Cookie for ideas (back comes a cute bunny-hat photo). Groceries arrive and the video shows the finished spread — turkey, mac and cheese, corn, sweet potato casserole — on a set table. Because Cookie handled procurement, her morning stayed free for crafts. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlfKrUPE7L/)) (2026-12-30).
+**1140. Flying back to New York to host Christmas Eve amid work and football season: messages the planner, loads the Walmart cart** ✅ — Kristin Juszczyk (@kristinjuszczyk, Instagram, 2026-12-31). Kristin Juszczyk flew back to New York to host Christmas Eve for family while juggling work and football season. She handed her to-do list to Muse ("Tony" on screen): it drafted and sent a message to event planner Amanda, helped plan an "epic kids table" — personalized gingerbread houses plus a hot chocolate bar — and put all the ingredients into her Walmart cart. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhmO9NkTWyq/)) (2026-12-31).
 
+**1141. Toy drive collected, Christmas deadline looming: Long Beach fire station drop-off points in seconds, walkable** ✅ — Paris Nicole (@theparis_nicole, Instagram, 2026-12-30). Paris Nicole hosted a holiday open mic where attendees brought toy donations. She voice-asked her Muse ("twin"): "I did a toy drive, I need places in Long Beach to drop off today, before Christmas." Seconds later Muse returned the Long Beach Fire Department Spark of Love program info, listing fire stations collecting new unwrapped toys before Christmas Eve — walkable from her. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhlJxsJyhNQ/)) (2026-12-30).
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -933,7 +929,7 @@ You can only pin your own case; failed verifications are not notified individual
 **364. One Muse, 96 jobs: six weeks to a household run by an agent** ✅ — u/Destable (Reddit r/MuseAgent, 2026-11-14). Built over about six weeks in evenings and weekends by one non-technical owner and their Muse: 96 capabilities, each with the actual stack spelled out — home network watches (gateway latency, speed vs. plan, a census of every LAN device), a secure credentials vault (Muse signs in without ever seeing a password), HomeKit (32 Apple Home, 160+ accessories), a budget workbook, a family cookbook site and more; the owner's contribution was prompting clearly, making the judgment calls, and helping logic through the places Muse got stuck. ([Original post](https://www.reddit.com/r/MuseAgent/comments/1xwbn4k/when_i_got_muse_i_searched_everywhere_for_ideas/)). A user build log; the original post lists all 96 capabilities with a full methodology for each, and this entry follows a representative selection.
 
 <details>
-<summary>Show the other 363 cases</summary>
+<summary>Show the other 366 cases</summary>
 
 **47. Inbox zero: unsubscribes / resubscribes / daily digest** — 于為暢 (Wei Chang Yu).
 
@@ -1662,17 +1658,25 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1123. My biggest project is my dog: a walks-and-feeding tracker space, checkboxes and dark mode added** ✅ — Norman Towns (@normantowns, Instagram, 2026-12-29). Of all his projects, he says, his Doberman Ronan is the biggest. His Muse, Ace, built a space tracking Ronan's morning and evening walks and feeding times, with the exact times sent over; from the couch he added requests — checkboxes to mark completion, dark mode on. The video ends on the finished Ronan's Walks & Feeding tracker with all four daily tasks checked, then him and Ronan walking the hallway and apartment. ([Original post](https://www.instagram.com/reel/DhhA1hyRYdY/)) (2026-12-29). Via the cwybruce issue 96 summary.
 
+
+**1124. Independent artist keeps AI off the music: 50 emails per inbox scanned, 69 junk flagged, 3 missed important ones rescued** ✅ — Austin Michael (@itsaustinmichael, Instagram, 2026-12-30). Independent artist Austin Michael draws the line first — no AI on songwriting or production, admin is fair game. He has Muse sweep his inboxes, delete junk and flag what needs a reply. On screen Muse reports scanning the latest 50 emails per inbox, finding 69 obvious junk/promo messages (Amazon, MoneyLion, SHEIN, Credit Karma and the like) awaiting deletion — asking permission before deleting — and rescuing 3 important emails he had missed, including a Ditto Music royalty-split confirmation and a note from Justin at Nebula about catalog earnings. Numbers are from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlHki7Ru4J/)) (2026-12-30).
+
+**1127. 2001 Corvette battery dead 4 days: one shelf photo and it rules out the whole row — needs a Group 75 side-terminal** ✅ — Rojyar (@rojyarshi, Instagram, 2026-12-30). Rojyar's black C5 Corvette convertible sat with a dead battery for four days and she did not trust herself to pick the replacement. She named her Muse V8, after the engine, and sent a photo of the store shelf. V8 replies that none of the visible Duralast Gold batteries (35-DL, 24-DLG, 24F-DLG, 34-DLG) fit a 2001 Corvette — it needs a side-terminal Group 75, such as the 75-DLG, 78-DLG, OPTIMA 75/25 or OPTIMA 34/78 — and asks for a photo of the right section. The video then shows the battery being swapped under the open hood. Model call from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlZtdVpbF7/)) (2026-12-30).
+
+**1131. Forgot 10 people are coming for Christmas dinner tonight: it lists and orders, she crochets gifts all morning** ✅ — Olivia Cella (@oliviacella, Instagram, 2026-12-30). Olivia Cella wakes up remembering she is hosting Christmas dinner tonight with nothing prepared. She named her Muse Cookie and has it build a shopping list for 10, disposable tableware included; Cookie finds deliverable items online. While waiting she crochets family Christmas gifts and asks Cookie for ideas (back comes a cute bunny-hat photo). Groceries arrive and the video shows the finished spread — turkey, mac and cheese, corn, sweet potato casserole — on a set table. Because Cookie handled procurement, her morning stayed free for crafts. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlfKrUPE7L/)) (2026-12-30).
+
 </details>
 
 ## 🎨 Content · creation
-**🆕 New today (2027-01-01) — 2 cases**
+**🆕 New today (2027-01-02) — 3 cases**
 
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2027-01-02): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1129. Cooking is easy, planning is not: this week's 3 shoot dishes split by shopping, prep and shoot-readiness** ✅ — Desmond Scott (@desmondscott, Instagram, 2026-12-30). Food creator Desmond Scott (1.9M followers) named his Muse Mocha, after his brown poodle, and on a tablet has it organize the three dishes he is shooting this week — by shopping needs, advance prep and shoot-readiness. Mocha breaks down steak, French toast and crispy chicken orzo in a synthesized voice. He then cooks: garlic and lemon, seared seasoned chicken thighs, cream sauce, lemon slices to plate. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlWuK4KGeu/)) (2026-12-30).
+**1138. Hunting flippable samples in thousands of saves: 25 picked, 12 ready to flip, with BPM and key** ✅ — The Phronetic (@thephronetic, Instagram, 2026-12-31). Music producer The Phronetic had a drum loop and wanted to flip a sample he had saved on Instagram, buried among thousands of saves. He had his Muse "Cypher" build a "sample this" collection — posts where creators drop snippets for producers to flip. Cypher scanned his account and found 25 relevant posts (12 ready to flip, 13 in the crate), shown with BPM, key, genre and creator info; he picked a 100bpm, E major, melancholy vocal sample and went back to his MPC. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/Dhn6fgiP_2k/)) (2026-12-31).
 
-**1133. Back from tour, no appetite for social: it confirms tonight's 6 pm post is ready and schedules only on his nod** ✅ — Stars Go Dim (@starsgodim, Instagram, 2026-12-29). Musician Stars Go Dim is back from tour and does not want to spend time on social media. He named his Muse Buck and has it check the content calendar; Buck confirms tonight's post is "Christmas choir day 2: Joy to the World", ready for 6 pm, and once he approves, schedules the Facebook post. Guitar in hand he explains Muse plans his content and guards the calendar — nothing posts without his approval. In the comments he adds this reel itself was AI-written, planned, directed, edited, scheduled and posted; he only recorded and uploaded raw footage — his own account. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhhEQyhNcu2/)) (2026-12-29).
+**1142. Full-time job, marketing contracts, her own business and motherhood: read-only IG data auto-fills the brand-proof sheet** ✅ — Bree (@bree.faithfullyfitt, Instagram, 2026-12-31). Bree says she has used "Kai" in Muse for weeks. Juggling a full-time job, marketing contracting, her own business and motherhood, she connected her Facebook and Instagram accounts to Kai. On screen Kai pulls Instagram data into a sheet, retries a third Trybe list, and compiles a brand ranking list. She gave Kai read-only access to auto-fill a "brand-proof sheet" for pitching brands, saying it replaces a human assistant and saves money, and Kai cannot post or change her profile. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhoKLTApquF/)) (2026-12-31).
 
+**1143. "Write my first film" unchecked in 2024, 2025 and 2026: first five pages, Tuesday and Thursday mornings locked in** ✅ — Ana Carolina Grajales (@anacarolinasway, Instagram, 2026-12-30). Ana Carolina Grajales wrote "write my first film" on her goals list every year, unchecked in 2024, 2025 and 2026. Trying Muse for 2027, she built a Frida Kahlo-inspired avatar "Frida" and asked what her first step was. Muse said write the first five pages and proposed locking Tuesday and Thursday mornings into her calendar; she accepted. Days later she announced the first five pages done and the December task complete — the goal felt real for the first time. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhjZPy1T3bb/)) (2026-12-30).
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -1689,7 +1693,7 @@ You can only pin your own case; failed verifications are not notified individual
 **390. 21 rivals scanned every morning, 3 reels out by 5 PM** ✅ — Shaz Mathew ([@theshazm](https://www.instagram.com/theshazm)) (Instagram, 2026-11-14). Muse and Claude run his content system via Notion: at 6:15 AM Claude writes an "Engine Brief"; Muse scans 21 competitors for viral hooks, topics and research into a Muse Inbox; Claude turns it into scripts, edited and auto-posted at 11:00 AM, 2:30 PM and 5:00 PM Central — three reels a day. [Original post](https://www.instagram.com/reel/DfvVr9BDTIh/) (2026-11-14).
 
 <details>
-<summary>Show the other 115 cases</summary>
+<summary>Show the other 117 cases</summary>
 
 **59. Daily 8am AI-news podcast** — 于為暢 (Wei Chang Yu).
 
@@ -1921,6 +1925,11 @@ You can only pin your own case; failed verifications are not notified individual
 **1110. Meditation and devotion used to cost an app each: now a personal podcast every morning** ✅ — Angie Bojorquez (@mymidlifepassport, Instagram, 2026-12-28). Midlife travel and golf creator Angie Bojorquez gets a personal podcast from Muse every morning. It used to be a 5-minute Monday recap of the past week; she recently switched to a daily edition: weather forecast, a 3–5 minute guided meditation, daily devotion, plus 3 content ideas to grow her account — the first revamped episode was exactly what she wanted. Meditation and devotion used to mean paying for an app each; now one episode covers all. ([Original post](https://www.instagram.com/reel/Dhglv-mtwZh/)) (2026-12-28). Via the cwybruce issue 95 summary.
 
 **1116. Posting a Story by hand every half hour: it filled the day with 48, per-post approval switched off** ✅ — 617行銷筆記 (Facebook, 2026-12-29). He used to post an Instagram Story manually every half hour, too time-consuming, so Muse took over. Muse repurposed his existing content — two text Q&A cards plus one video card filling a 24-hour cycle, 48 a day (32 image posts, 16 videos). At first Muse waited for his approval on each; annoyed, he asked about scheduling, and once confirmed he queued all 48 at once and turned per-post approval off. Running, he says, the Stories stay full and accurate. ([Original post](https://www.facebook.com/reel/29519662931061063/)) (2026-12-29). Via the cwybruce issue 96 summary.
+
+
+**1129. Cooking is easy, planning is not: this week's 3 shoot dishes split by shopping, prep and shoot-readiness** ✅ — Desmond Scott (@desmondscott, Instagram, 2026-12-30). Food creator Desmond Scott (1.9M followers) named his Muse Mocha, after his brown poodle, and on a tablet has it organize the three dishes he is shooting this week — by shopping needs, advance prep and shoot-readiness. Mocha breaks down steak, French toast and crispy chicken orzo in a synthesized voice. He then cooks: garlic and lemon, seared seasoned chicken thighs, cream sauce, lemon slices to plate. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlWuK4KGeu/)) (2026-12-30).
+
+**1133. Back from tour, no appetite for social: it confirms tonight's 6 pm post is ready and schedules only on his nod** ✅ — Stars Go Dim (@starsgodim, Instagram, 2026-12-29). Musician Stars Go Dim is back from tour and does not want to spend time on social media. He named his Muse Buck and has it check the content calendar; Buck confirms tonight's post is "Christmas choir day 2: Joy to the World", ready for 6 pm, and once he approves, schedules the Facebook post. Guitar in hand he explains Muse plans his content and guards the calendar — nothing posts without his approval. In the comments he adds this reel itself was AI-written, planned, directed, edited, scheduled and posted; he only recorded and uploaded raw footage — his own account. Self-reported; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhhEQyhNcu2/)) (2026-12-29).
 
 </details>
 
@@ -2235,11 +2244,13 @@ You can only pin your own case; failed verifications are not notified individual
 </details>
 
 ## 💼 Business · consumer rights
-**🆕 New today (2027-01-01) — 1 case**
+**🆕 New today (2027-01-02) — 2 cases**
 
-<!-- New today (2027-01-01): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
+<!-- New today (2027-01-02): shown only on the day; next daily run moves these entries to the end of the details block below and deletes this block (header + comment + entries). -->
 
-**1125. Musician turned manager: two businesses, music and a video agency, merged into one tracker with a $10,500 pipeline** ✅ — The Phronetic (@thephronetic, Instagram, 2026-12-30). Musician The Phronetic says he spends more time being a manager than making music — still getting chased for files at 10:06 pm. He named his Muse Cypher and had it pull from his spreadsheets to build one master project tracker. The result puts both businesses (Music and Agency) on a single dashboard: open projects, overdue items, a $10,500 pipeline, tasks like "Baila Conmigo - crossover collab". What used to live in his head now lives in the tracker, and he goes back to the MPC to make beats. Amount from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlNhT8PfXO/)) (2026-12-30).
+**1135. Realtor with 100+ replies due weekly: 16 hours organized more than the past two years** ✅ — Sean Cochran (@thecowboyofrealestate, Instagram, 2026-12-30). Realtor Sean Cochran juggles Facebook personal and business pages, Instagram and email inboxes, with 100+ messages to reply to and follow up weekly. He tried Muse around 8 pm one night and says that in 16 hours it organized more than he had in the past two years: learning his situation, writing personalized replies, sending his pre-approval link, and handling responses so nothing sat unanswered — not canned text. He stresses Muse did not pay him and the tool is free. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhlMsB_oF3b/)) (2026-12-30).
+
+**1136. Shop with 170 orders, 98 unfulfilled: read-only audit, then 89 clean old orders marked done** ✅ — Edward Granger (@edward__granger, Instagram, 2026-12-30). Artist Edward Granger named his Muse "Andy" and had it tidy his online art shop. On screen, Andy confirms the Shopify connection and runs a read-only audit: 170 orders (98 unfulfilled), 225 products, plus a cleanup plan. He approved marking 89 clean pre-December old orders as fulfilled, without notifying customers. Self-reported; via the cwybruce issue 98 summary. ([Original post](https://www.instagram.com/reel/DhjUmZRy8Nx/)) (2026-12-30).
 
 > ⭐ Top 5 picks: the most verifiable, highest-impact cases in this category; the rest are in the collapsed section below.
 
@@ -2256,7 +2267,7 @@ You can only pin your own case; failed verifications are not notified individual
 **401. Muse took over Facebook ads: 2,000 subscribers in two weeks at $1.62 each** ✅ — [@infanodes](https://www.threads.com/@infanodes) (Threads, 2026-11-15). A case study the account shared: a person let Muse take over their Facebook ad campaigns; Muse fixed a long-standing tracking problem in one session and replaced the human ad manager — 2,000 new subscribers in two weeks at $1.62 each. [Original post](https://www.threads.com/@infanodes/post/DfxfEWujw1C) (2026-11-15). A third-party case-study retelling; the person involved is unnamed.
 
 <details>
-<summary>Show the other 84 cases</summary>
+<summary>Show the other 85 cases</summary>
 
 **70. Plumbing company morning ops on autopilot** 🟡 — Jon ONeill (@HouseHackerJon). One 6am message from bed: job board updated, customer texted, office manager briefed on Slack before 8am.
 
@@ -2427,6 +2438,9 @@ You can only pin your own case; failed verifications are not notified individual
 
 **1091. Photograph a business card: recognized, de-duplicated, confirmed, saved — a procurement intelligence file** ✅ — Michael Huang (@814678m, Threads). After years in construction, photographing a card used to just turn paper into a phone photo; calling meant finding that photo first, or subscribing to card-recognition software, and the more cards he collected the harder finding a vendor became. Now he photographs a card and sends it to Muse, which reads name, company, title, phone and Email, checks Google Contacts for duplicates, lists it for confirmation and saves on approval; one more line about where they met and what they discussed files the place, gathering and notes by time. He built it into network cards with multiple identity cards, tags, featured search, gathering records and a footprint timeline — rebar, formwork, plumbing, concrete: when quotes are urgent, finding the right person and where they left off is the real file. ([Original post](https://www.threads.com/@814678m/post/Dg_w4vDgK2H)). Via musewins edition 59.
 
+
+**1125. Musician turned manager: two businesses, music and a video agency, merged into one tracker with a $10,500 pipeline** ✅ — The Phronetic (@thephronetic, Instagram, 2026-12-30). Musician The Phronetic says he spends more time being a manager than making music — still getting chased for files at 10:06 pm. He named his Muse Cypher and had it pull from his spreadsheets to build one master project tracker. The result puts both businesses (Music and Agency) on a single dashboard: open projects, overdue items, a $10,500 pipeline, tasks like "Baila Conmigo - crossover collab". What used to live in his head now lives in the tracker, and he goes back to the MPC to make beats. Amount from the screen recording; via the cwybruce issue 97 summary. ([Original post](https://www.instagram.com/reel/DhlNhT8PfXO/)) (2026-12-30).
+
 </details>
 
 ## 🤝 Contribute
@@ -2453,10 +2467,12 @@ Auto-updated daily at 00:00 (Beijing time).
 ---
 
 ## 🗒️ Changelog
-- **2027-01-01**: 10 new cases added (all 10 user cases from cwybruce issue 97; all 10 marked ✅). **Total: 1133**.
+- **2027-01-02**: 10 new cases added (all 10 user cases from cwybruce issue 98; all 10 marked ✅). **Total: 1143**.
 
 <details>
-<summary>Show earlier 79 changelog entries</summary>
+<summary>Show earlier 80 changelog entries</summary>
+
+- **2027-01-01**: 10 new cases added (all 10 user cases from cwybruce issue 97; all 10 marked ✅). **Total: 1133**.
 
 - **2026-12-31**: 10 new cases added (all 10 user cases from cwybruce issue 96; 9 marked ✅, 1 marked 🟡). **Total: 1123**.
 
